@@ -1,0 +1,70 @@
+# Proje mimarisi ve araştırma tasarımı
+
+Tarih: 27 Kasım 2026 — sürüm 0.1 — araştırma önerisi.
+
+## Amaç ve araştırma problemi
+
+Tüketici ambalajlı bir gıdanın hangi partilerden üretildiğini, hangi kuruluşlardan geçtiğini, içerik bakımından hangi uyarıları taşıdığını ve gördüğü kaydın bütünlüğünü kiosk üzerinden anlayabilmelidir. Üretici/denetçi de kaynak ve etkilenen partileri bulabilmelidir.
+
+Araştırma sorusu önerisi: **Parti bazlı olay grafı, açıklanabilir içerik uyarıları ve izinli blockchain kanıtları birlikte kullanıldığında, ürün geçmişini bulma ve kayıtlardaki değişiklikleri fark etme başarısı nasıl değişir?**
+
+“Blockchain kullanıyoruz” tek başına bilimsel katkı veya özgünlük kanıtı değildir. Literatür/önceki proje taraması ayrıca yapılmalı; olası katkı iddiası çoktan çoğa parti geçmişi, kaynak/kanıt ayrımı, bilinmeyen veri gösterimi ve kiosk üzerinden açıklanabilir uyarıların birlikte değerlendirilmesidir. Dünyada ilk olduğu iddia edilmez.
+
+## Kapsam
+
+İlk prototip önerisi: bir ana ürün ailesi, sentetik ama tutarlı parti grafı, sınırlı yetkili kurum rolleri, ürün/lot QR okuma, içerik ve besin bilgisi, gerekçeli alerjen/gluten uyarısı, geri çağırma sorgusu, gerçek izinli ağda özet kaydı ve kurcalama deneyi. Soğuk zincir için küçük ikinci senaryo eklenebilir.
+
+İlk sürüm bütün Türkiye tedarik zincirini, bütün hastalıkları, klinik uygunluk kararlarını veya her üretici ERP entegrasyonunu kapsamaz. Gerçek üretici katılımı bulunmazsa sistem açıkça sentetik veri prototipi olarak raporlanır.
+
+## Çalışma paketleri
+
+| Paket | Çıktı | Tamamlanma ölçütü |
+|---|---|---|
+| WP1 Gereksinim ve kaynak | pilot ürün, veri sahibi listesi, literatür ve kaynak matrisi | veri edinimi ve araştırma kapsamı belli |
+| WP2 Veri modeli | alan sözlüğü, parti/olay ilişkileri, sentetik senaryo seti | girdiden çıktıya ve geriye sorgu tutarlı |
+| WP3 Çekirdek prototip | yetkili veri girişi, okuma API'si, kayıt sürümleri | temel senaryolar uçtan uca çalışıyor |
+| WP4 Blockchain | izinli ağ, kayıt adaptörü, kanıt doğrulama | bekleyen/kesinleşen/değişmiş durumları ayrılıyor |
+| WP5 Kiosk ve uyarı | okuma, katmanlı geçmiş, açıklanabilir kurallar | kritik uyarı ve veri eksikleri anlaşılabiliyor |
+| WP6 Deneyler | karşılaştırmalar, saldırı/arıza testleri, ölçümler | tekrar üretilebilir ham sonuç ve analiz mevcut |
+| WP7 Rapor ve sergi | yöntem, sınırlılıklar, sonuçlar, sunum | iddialar ölçüm ve kaynaklara bağlı |
+
+Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve gerçek veri erişimi bilinmiyor. 2204-A resmî sayfasında 2026–2027 dönemi çağrısı bulunmaktadır; A/B seçimi kullanıcıdan henüz gelmedi. Başvuru koşulları ve öğrenci özgün katkısı güncel rehberle ayrıca kontrol edilir. [S11]
+
+## Ölçülebilir hipotezler ve deneyler
+
+| Hipotez / soru | Deney | Ölçüm |
+|---|---|---|
+| Parti grafı kaynak/etkilenen ürün bulmayı destekler | elle hazırlanmış referans grafla ileri/geri sorguları karşılaştır | precision, recall, yanlış/eksik bağlantılar |
+| Zincire sabitlenmiş özet değişikliği ortaya çıkarır | aynı kaydı sonradan DB'de değiştir; değiştirilmemiş kontrolle kıyasla | tespit edilen değişiklik, yanlış alarm, doğrulama süresi |
+| Blockchain'in ek maliyeti ölçülebilir | aynı veri ve donanımda DB günlük ve zincirli kayıt | yazma/okuma p50-p95, kesinleşme süresi, kaynak tüketimi |
+| Belirsizlik gösterimi yanlış güveni azaltır | eksik/çelişkili veri senaryoları ve beklenen çıktılar | yanlış güvenli sonucu sayısı, açıklama doğruluğu |
+| Kiosk bilgisi bulunabilir | izinler tamamlanırsa kontrollü görev çalışması | görev süresi, doğruluk, kritik uyarıyı fark etme |
+| Sistem kısmi arızada doğru durum bildirir | düğüm/bağlantı kapatma, outbox tekrar denemesi | veri kaybı, mükerrer olay, bekleme ve toparlanma süresi |
+
+Önerilen başlangıç veri büyüklüğü: 3–5 ürün sürümü, 20–30 lot, 100–200 olay; birleşme, bölünme, düzeltme, eksik kayıt ve geri çağırma alt kümeleri. Bunlar hedef veri miktarlarıdır; deney sonucu değildir. Daha büyük yük testleri ayrı veri setiyle yürütülür.
+
+Her deneyde veri seti sürümü, tohum, donanım, yazılım sürümü, ağ düğümleri, yük, tekrar sayısı ve hata koşulu kaydedilir. Aynı deney koşulları karşılaştırmalarda korunur. Ortalama yanında dağılım ve başarısız denemeler raporlanır. Örneklem büyüklüğü kesinleşmeden istatistiksel anlamlılık iddiası yapılmaz.
+
+Sağlık kurallarının testi için beklenen sonuçlar geliştirme kodundan bağımsız hazırlanır; kaynak ve mümkünse uzman incelemesiyle sabitlenir. Kendi yazdığımız motorun ürettiğini referans doğru cevap kabul etmek döngüsel doğrulama olur. Bu testler klinik etkinlik veya hasta güvenliği çalışması değildir.
+
+## İnsan katılımcı ve veri edinimi
+
+İlk teknik deneylerde gerçek hasta verisi ve sağlık teşhisi toplanmaz. Kullanılabilirlik araştırması yapılacaksa yaş grubu, okul/kurum izinleri, bilgilendirme/onam ve gereken veli izni güncel yarışma kuralları ve ilgili süreçle belirlenir; veri toplamadan önce tamamlanır. Sentetik kullanıcı profilleriyle işlev denemesi bu araştırmadan ayrı tutulur.
+
+Üreticiden veri alınacaksa hangi alanların gerçek, beyan, gözlem veya belgeyle destekli olduğu kaydedilir. Ticari sırlar ve kişisel veriler rapora/depo geçmişine taşınmaz. Kuruluş izni, laboratuvar raporu ve belge yayımlama izni birbirinin yerine geçmez.
+
+## Riskler ve kapsam yönetimi
+
+| Risk | Etki | Yanıt |
+|---|---|---|
+| Gerçek veri bulunamaması | fiziksel zincir doğruluğu değerlendirilemez | sentetik kapsamı açıkla; küçük veri ortağı pilotu ara |
+| Kapsamın büyümesi | bitmeyen prototip | P0 alan ve tek ana ürünle başla |
+| Blockchain'in yanlış yorumlanması | yanıltıcı güvenlik iddiası | beyan, bütünlük ve fiziksel doğruluğu ayrı göster |
+| Tıbbi aşırı iddia | yanlış kullanıcı kararı | açıklanabilir içerik uyarısı, uzman incelemesi, belirsizlik |
+| Tek makinede çok düğüm | bağımsızlık iddiası zayıf | demo ve saha dağıtımını ayır |
+| QR/lot eksikliği | yanlış parti geçmişi | lot bilinmiyor çıktısı ve doğrulanmış elle giriş |
+| Ekip öğrenme yükü | teslim gecikmesi | ortak dil, az servis, küçük sözleşme |
+
+## Başarı tanımı
+
+Koddan doğru ürün/lotu bulmak; kaynak ve etkilenen partileri referans senaryolara göre doğru sorgulamak; uyarıyı kaynağıyla açıklamak; eksik bilgiyi saklamamak; sonradan veri değişimini tespit etmek; yetkili düzeltmeyi geçmişi koruyarak sunmak; ölçüm sonuçlarını tekrar üretilebilir biçimde raporlamak. Başarı “gıdanın güvenli olduğunu blockchain ile kanıtlamak” olarak tanımlanmaz.

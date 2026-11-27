@@ -1,0 +1,28 @@
+# Kaynaklar ve doğrulama sınırları
+
+Erişim/inceleme tarihi: 27 Kasım 2026. Öncelik birincil kaynaklara verilmiştir. Bu kayıt bir mevzuata uygunluk veya klinik onay belgesi değildir. Uygulamadaki sayısal sağlık eşikleri henüz tanımlanmamıştır.
+
+| Kod | Kaynak | Desteklediği konu |
+|---|---|---|
+| S1 | [GS1 EPCIS 2.0](https://ref.gs1.org/standards/epcis/) | Kuruluşlar arası görünürlük olayları ve izlenebilirlik için standart referansı |
+| S2 | [GS1 Digital Link URI Syntax 1.7.0](https://ref.gs1.org/standards/digital-link/uri-syntax/1.7.0/) | Ürün tanımlayıcılarının lot/seri niteleyicileriyle URI'de gösterimi |
+| S3 | [Tarım ve Orman Bakanlığı: Kodeks](https://www.tarimorman.gov.tr/Konular/Gida-Ve-Yem-Hizmetleri/Gida-Hizmetleri/Kodeks) | Alerjen grupları ve gıda etiketleme kaynaklarına başlangıç |
+| S4 | [NIDDK: Treatment for Celiac Disease](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/treatment) | Çölyakta gluten içermeyen beslenme ve devam eden gluten maruziyeti |
+| S5 | [CDC: Carb Counting](https://www.cdc.gov/diabetes/healthy-eating/carb-counting-manage-blood-sugar.html) | Diyabette karbonhidrat miktarı ve porsiyon bilgisinin önemi |
+| S6 | [KVKK: Özel Nitelikli Kişisel Verilerin İşlenmesine İlişkin Rehber](https://www.kvkk.gov.tr/Icerik/8184/Ozel-Nitelikli-Kisisel-Verilerin-Islenmesine-Iliskin-Rehber?trk=public_post_comment-text) | Sağlık verisi ve özel nitelikli veri işleme çerçevesi |
+| S7 | [TypeScript: React](https://www.typescriptlang.org/docs/handbook/react.html) | TypeScript ve React kullanım desteği |
+| S8 | [React Native: Using TypeScript](https://reactnative.dev/docs/typescript) | Mobil geliştirmede TypeScript desteği |
+| S9 | [Hyperledger Fabric: Introduction](https://hyperledger-fabric.readthedocs.io/en/latest/whatis.html), [Private Data](https://hyperledger-fabric.readthedocs.io/en/release-2.5/private-data-arch.html) | İzinli kurum ağı ve özel veri yaklaşımı; sürümleri aynı kabul etmeden uygulamada yeniden doğrulanacak |
+| S10 | [Besu: QBFT](https://docs.besu-eth.org/private-networks/how-to/configure/consensus/qbft) | İzinli doğrulayıcılar, QBFT ve doğrulayıcı kaybı sınırı |
+| S11 | [TÜBİTAK 2204-A resmî program sayfası](https://tubitak.gov.tr/tr/yarismalar/2204-lise-ogrencileri-arastirma-projeleri-yarismasi), [2204-B](https://tubitak.gov.tr/tr/yarismalar/2204-b-ortaokul-ogrencileri-arastirma-projeleri-yarismasi) | Dönem ve okul düzeyine göre resmî başvuru kaynağı |
+
+## Henüz doğrulanmayan noktalar
+
+- 2027 2204-A proje rehberinin PDF bağlantısı resmî sayfada bulundu; bu oturumda PDF getirme zaman aşımı nedeniyle tamamı incelenemedi. Rehberin tamamı incelenmiş veya bütün kurallar doğrulanmış değildir.
+- Belirli bir ürünün güncel sayısal gluten, kalıntı, mikrobiyoloji, sıcaklık veya etiketleme sınırları uygulama kuralına dönüştürülmedi. Alan sözlüğündeki limit/kaynak/sürüm alanları bunun içindir.
+- Türkiye/AB ve başka ülke etiket tanımları otomatik eşdeğer sayılmadı. Özellikle karbonhidrat temeli uygulamada eşleştirilecek.
+- Tam EPCIS/Digital Link uygunluğu, gerçek GTIN yetkisi ve gerçek okuyucu uyumluluğu test edilmedi.
+- Pilot üretici, gerçek laboratuvar, klinik içerik uzmanı veya bağımsız düğüm işletmecisi henüz yok.
+- Özgünlük için sistematik literatür ve önceki TÜBİTAK proje taraması ayrıca yapılacak. Bu inceleme teknik veri analizi için başlangıç araştırmasıdır.
+
+Kaynaklarda bulunan yetenekler ile projeye önerdiğimiz tasarım kararları ayrıdır. Veritabanı alanları, prototip sayıları, bileşen seçimi ve deney önerileri araştırma sonucunda hazırlanmış mühendislik önerileridir.
