@@ -34,3 +34,12 @@ Kaynaklarda bulunan yetenekler ile projeye önerdiğimiz tasarım kararları ayr
 - **S14:** [web3.py resmî dokümantasyonu](https://web3py.readthedocs.io/en/stable/) — Python'dan Ethereum işlemleri ve sözleşmelerle etkileşim; ağ/sürüm uyumluluğu henüz test edilmedi.
 
 Python önerisi hız karşılaştırması veya kullanıcının kesin seçimi değildir. Sentetik kapsam artık kullanıcı gereksinimidir; gerçek üretici, laboratuvar ve sensör verisi demo için gerekli değildir.
+
+## 30 Kasım 2026: GraphRAG araştırması ve ekip metni
+
+- **S15:** [Microsoft GraphRAG: Local Search](https://microsoft.github.io/graphrag/query/local_search/) — graf verisiyle ilgili belge parçalarını birlikte kullanma.
+- **S16:** [Microsoft GraphRAG: Indexing Overview](https://microsoft.github.io/graphrag/index/overview/) — metin çıkarımı, topluluk raporları, embedding ve Python API.
+- **S17:** [NetworkX: MultiDiGraph](https://networkx.org/documentation/stable/reference/classes/multidigraph.html) — yönlü, özellikli ve paralel kenarlı graf temsili.
+- **S18:** Kullanıcının yapıştırdığı RAG/GraphRAG açıklaması ve GıdaAtlas AI başlıkları metni — proje niyeti ve ekip yaklaşımı için incelendi; bağımsız teknik/klinik doğrulama kaynağı değildir. [İlgili paylaşım](https://chatgpt.com/share/6b0d226d-8d08-83ed-aad5-bf19926f1d40?ogimg=plain). Paylaşım sayfasında kullanıcı mesajları görüldü; asistan yanıtları yüklenmedi. Sonradan verilen metin tamamen okundu; bütün sohbet okunmuş sayılmaz.
+
+Paylaşılan metinde FoodGraph için ayrı araç/depo/API bulunmuyor; bu isim projeye ait bilgi grafı için önerilen çalışma adıdır. Microsoft GraphRAG paketi ile önerilen özel graf destekli RAG uygulaması aynı şey değildir. Kaynak metindeki çok modluluk ve ontoloji başlıkları otomatik özellik kabul edilmedi.

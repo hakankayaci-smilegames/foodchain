@@ -17,6 +17,8 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | R09 | İlk aşamada ayrıntılı veri analizi, yazılım daha sonra | ilk analiz tamamlandı; uygulama başlamadı |
 | R10 | Ürünler ve geçmişler hayalî/sentetik, çalışan gösterim yeterli | kullanıcı netleştirmesi, 30 Kasım 2026 |
 | R11 | TypeScript karmaşıklığı nedeniyle Python/Rust değerlendirilsin | kullanıcı değerlendirme talebi; kesin dil seçimi değil |
+| R12 | Mevcut kapsam korunarak GraphRAG entegrasyonu | kullanıcı gereksinimi, 30 Kasım 2026 |
+| R13 | Ekip sohbetinin RAG/GraphRAG açıklaması incelensin | kullanıcının yapıştırdığı ilgili metin okundu; bağlantıdaki tüm asistan yanıtlarına erişilemedi |
 
 ## Teknik karar önerileri
 
@@ -31,6 +33,9 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D07 | Deterministik açıklanabilir kurallar | neden/kaynak gösterimi ve tekrar üretilebilirlik | mimari öneri |
 | D08 | Python + FastAPI + HTML/CSS/az JavaScript | sentetik çalışan demo ve geliştirmenin anlaşılabilirliği | 30 Kasım asistan önerisi; kullanıcı henüz kesinleştirmedi |
 | D09 | Tek makine demosunda SQLite ve yerel örnek belgeler | dış hizmet ve kurulum yükünü azaltmak | 30 Kasım asistan önerisi; blockchain ayrı bileşen kalır |
+| D10 | FoodGraph: kaynaklı gıda bilgi grafı | ürün/parti/olay/hat/alerjen/belge ilişkileri | asistan bileşen adı önerisi; dış FoodGraph aracı henüz tanımlanmadı |
+| D11 | Graf + belge erişimi + LLM açıklaması | çok adımlı ve kanıtlı soru-cevap | GraphRAG gereksinimi kabul; yöntem/model henüz seçilmedi |
+| D12 | Uyarı ve bütünlük sonuçları LLM dışında hesaplanır | kaynak, kural ve blockchain sorumluluklarını korumak | mimari öneri |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
@@ -40,6 +45,7 @@ Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli ekl
 - Bileşen, API sınırı, veri akışı veya güven modeli değişirse `02-yazilim-mimarisi.md` güncellenir.
 - Amaç, deney, kapsam, ürün veya başarı ölçütü değişirse `03-proje-mimarisi.md` güncellenir.
 - Kaynak ve sağlık kuralı değişirse kaynak tarihi ve kapsamı `04-kaynaklar.md` içinde yenilenir.
+- FoodGraph şeması, retrieval, LLM veya değerlendirme değişirse `06-foodgraph-ve-graphrag.md` güncellenir.
 - Teknik karar ve kullanıcı gereksinimi değişirse bu kayıt güncellenir.
 - Her anlamlı teslimde `CHANGELOG.md` içine gerçekte yapılan ve yapılmayan doğrulamalar yazılır.
 

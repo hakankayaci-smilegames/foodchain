@@ -298,7 +298,19 @@ Bütün ayrıntıyı ilk ekrana yığmak yerine kullanıcı açtıkça ayrıntı
 | Zincir kapalı/işlem bekliyor | kesinleşme ayrımı | doğrulandı rozeti verilmez |
 | Oturumun bitmesi | ortak cihaz mahremiyeti | önceki filtrenin izi sonraki kullanıcıya kalmaz |
 
-## 20. Demo öncesinde netleştirilecekler
+## 20. GraphRAG için ek veriler
+
+Kullanıcı GraphRAG entegrasyonu istedi. Mevcut veri alanları korunur; FoodGraph ilişkileri ve belge erişimi için ek kayıtlar gerekir. Ayrıntı: [FoodGraph ve GraphRAG](06-foodgraph-ve-graphrag.md).
+
+- Belge parçaları: belge/sürüm kimliği, parça kimliği, sayfa/bölüm veya metin aralığı, içerik özeti, ürün/lot/reçete kapsamı.
+- İlişki kanıtı: kaynak olay, geçerlilik zamanı, erişim sınıfı, beyan/çıkarım ayrımı, inceleme durumu.
+- İndeks: graf snapshot, kaynak veri seti, embedding/indeksleme yöntemi ve sürümü, oluşturulma zamanı ve güncellik durumu.
+- Cevap izi: genel soru türü, ilgili lot, bulunan kayıt/parça kimlikleri, graf yolu, model/prompt/kural sürümü, cevap destek kontrolü, gecikme ve maliyet. Sağlık filtresi ve kişisel sohbet geçmişi kaydedilmez.
+- Üretim hattı: olay-hat bağı, üretim sırası/zamanı, temizlik kaydı ve doğrulama kapsamı. Aynı hatta üretim tek başına alerjen varlığının kanıtı olmaz.
+
+Bu alanlar öneridir; gerçek LLM veya embedding seçimi yapılmadı.
+
+## 21. Demo öncesinde netleştirilecekler
 
 - Hayalî bisküvi çeşitleri ve gösterilecek temel lot senaryoları hangileri olacak?
 - Sentetik veri setinin boyutu, sabit başlangıç durumu ve demo sıfırlama davranışı ne olacak?

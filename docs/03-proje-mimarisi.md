@@ -1,6 +1,6 @@
 # Proje mimarisi ve araştırma tasarımı
 
-Tarih: 30 Kasım 2026 — sürüm 0.2 — araştırma önerisi.
+Tarih: 30 Kasım 2026 — sürüm 0.3 — araştırma önerisi.
 
 ## Amaç ve araştırma problemi
 
@@ -18,6 +18,8 @@ Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayal�
 
 İlk sürüm bütün Türkiye tedarik zincirini, bütün hastalıkları, klinik uygunluk kararlarını veya her üretici ERP entegrasyonunu kapsamaz. Sistem açıkça sentetik veri prototipi olarak raporlanır. Hayalî veriyle fiziksel ürün geçmişinin doğruluğu ölçülmez; yazılım akışı, sorgu doğruluğu ve kayıt bütünlüğü gösterilir.
 
+GraphRAG entegrasyonu yeni kullanıcı gereksinimidir. Ek araştırma sorusu: aynı model ve veriyle, graf + belge erişimi yalnız belge RAG yaklaşımına göre çok adımlı kaynak sorgularında doğruluk ve kanıt desteğini nasıl değiştirir? [FoodGraph analizi](06-foodgraph-ve-graphrag.md) seçenekleri ve deneyleri tanımlar.
+
 ## Çalışma paketleri
 
 | Paket | Çıktı | Tamamlanma ölçütü |
@@ -27,6 +29,7 @@ Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayal�
 | WP3 Çekirdek prototip | yetkili veri girişi, okuma API'si, kayıt sürümleri | temel senaryolar uçtan uca çalışıyor |
 | WP4 Blockchain | izinli ağ, kayıt adaptörü, kanıt doğrulama | bekleyen/kesinleşen/değişmiş durumları ayrılıyor |
 | WP5 Kiosk ve uyarı | okuma, katmanlı geçmiş, açıklanabilir kurallar | kritik uyarı ve veri eksikleri anlaşılabiliyor |
+| WP5b FoodGraph/GraphRAG | graf ilişkileri, belge indeksi, kaynaklı cevap, hata durumları | cevapta doğru lot/sürüm, kanıt yolu ve bilgi eksikliği bulunur |
 | WP6 Deneyler | karşılaştırmalar, saldırı/arıza testleri, ölçümler | tekrar üretilebilir ham sonuç ve analiz mevcut |
 | WP7 Rapor ve sergi | yöntem, sınırlılıklar, sonuçlar, sunum | iddialar ölçüm ve kaynaklara bağlı |
 
@@ -36,6 +39,7 @@ Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve donanım bilinmiyor.
 
 | Hipotez / soru | Deney | Ölçüm |
 |---|---|---|
+| GraphRAG katkısı ölçülebilir | şablonlu graf sorgusu, belge RAG ve graf+belge RAG aynı sorularla kıyaslanır | doğru kaynak yolu, desteklenen iddia, eksikte kaçınma, gecikme/maliyet |
 | Parti grafı kaynak/etkilenen ürün bulmayı destekler | elle hazırlanmış referans grafla ileri/geri sorguları karşılaştır | precision, recall, yanlış/eksik bağlantılar |
 | Zincire sabitlenmiş özet değişikliği ortaya çıkarır | aynı kaydı sonradan DB'de değiştir; değiştirilmemiş kontrolle kıyasla | tespit edilen değişiklik, yanlış alarm, doğrulama süresi |
 | Blockchain'in ek maliyeti ölçülebilir | aynı veri ve donanımda DB günlük ve zincirli kayıt | yazma/okuma p50-p95, kesinleşme süresi, kaynak tüketimi |

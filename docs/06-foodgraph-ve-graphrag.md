@@ -1,0 +1,123 @@
+# FoodGraph ve GraphRAG entegrasyon analizi
+
+Tarih: 30 Kasım 2026 — sürüm 0.1 — uygulanmamış öneri ve kaynak değerlendirmesi.
+
+## 1. İncelenen içerik ve kapsam
+
+Kullanıcı GraphRAG entegrasyonu istedi ve ekip arkadaşının paylaşılan sohbetini incelemeye yönlendirdi. Paylaşılan sayfada kullanıcı mesajları okunabildi; asistan yanıtları yüklenmedi ve sonraki tarayıcı erişimi zaman aşımına uğradı. Kullanıcının sonradan verdiği **RAG/GraphRAG açıklaması ve proje başlıkları metninin tamamı** okundu. Bu analiz o metne ve mevcut proje belgelerine dayanır; bağlantıdaki bütün konuşmanın incelendiği iddia edilmez.
+
+Metinde ürün, hammadde, üretici, tesis, alerjen ve parti ilişkileriyle desteklenen bilgi erişimi tarif ediliyor. Ayrı bir “FoodGraph” yazılımının API'si, şeması veya deposu verilmemiştir. Bu belgede **FoodGraph**, projeye ait gıda bilgi grafı bileşeni için önerilen çalışma adıdır; dış ürün entegrasyonu veya kesin proje adı değildir. Metindeki GıdaAtlas AI adı da mevcut FoodChain deposunu otomatik yeniden adlandırmaz.
+
+Korunan gereksinimler: TÜBİTAK prototipi, hayalî ürün/üretim geçmişi, kiosk önceliği, sonradan mobil, bisküvi örneği, gerçek çalışan blockchain doğrulaması ve yalnız main üzerinde GitHub. Python güncel öneridir; henüz kullanıcının kesin dil kararı değildir. Ekip metnindeki 30 ürün bir ölçek örneğidir; bu sohbetin kesin teslim sayısı yapılmaz.
+
+## 2. Metinden alınan ve netleştirilen fikirler
+
+| Metindeki fikir | Projedeki karşılığı / sınırı |
+|---|---|
+| RAG kayıtlı belgelere dayanır | ürün/lot kapsamında belge parçaları ve kaynak gösterimi; modelin yalnız bu bilgilere dayanması ayrıca test edilir |
+| GraphRAG ilişkileri de araştırır | parti grafı ve belge erişimi birlikte kullanılır; ilişkiler kaynaksız üretilmez |
+| Yeni ürün için yeniden eğitim gerekmez | kayıt ekleme, indeksleme ve sürüm güncellemesi gerekir; model fine-tuning ilk gereksinim değildir |
+| Ortak hammadde ve hat sorgulanır | lot, zaman ve olay kapsamıyla çok adımlı sorgu yapılır |
+| Blockchain belge bütünlüğünü doğrular | özgün kaynağın/ölçümün fiziksel doğruluğunu değil sabitlenmiş içeriğin özet eşleşmesini gösterir |
+| Aynı hatta alerjenli ürün üretimi | inceleme ve ek kanıt ihtiyacı doğurabilir; tek başına bulaşma veya tüketim yasağı kanıtı değildir |
+| İki ayrı yapay zekâ gerekmez | belge araması ve graf getirmesi aynı cevaplama servisinde birleşebilir |
+| Çok modlu / nöro-sembolik / ontoloji başlıkları | gerçek uygulama ve değerlendirme olmadan proje yeteneği olarak yazılmaz |
+
+GraphRAG yöntem ailesi ile Microsoft'un `graphrag` paketi aynı tercih değildir. Microsoft yaklaşımında metinden graf çıkarımı ve topluluk özetleri gibi adımlar vardır; yerel arama, graf verileriyle ilgili belge parçalarını birleştirir. [S15, S16] Bizim yapılandırılmış sentetik kayıtlarımız için aynı paket ve bütün indeksleme hattı zorunlu değildir.
+
+## 3. Bileşen sorumlulukları
+
+| Bileşen | Sorumluluk |
+|---|---|
+| Ana veri deposu | sürümlü ürün/lot/olay ve belgeleri saklamak; otorite kayıt kaynağı |
+| FoodGraph | bu kayıtlardan türetilen, kaynaklı ve zaman kapsamlı ilişkiler; ileri/geri izleme |
+| Belge erişimi | ürün etiketi, reçete özeti, örnek analiz ve hat kayıtlarının ilgili parçalarını bulmak |
+| GraphRAG orkestrasyonu | soru ve okutulan lot için ilgili graf yollarını ve belge kanıtlarını birleştirmek |
+| Uyarı motoru | sürümlü kurallardan gerekçeli içerik/eksiklik/çelişki sonuçları üretmek |
+| Büyük dil modeli | getirilen kanıtı anlaşılır Türkçeyle açıklamak; kayıt veya tıbbi karar üretmemek |
+| Blockchain doğrulayıcı | kaynak kayıt/belge için özet, işlem ve kesinleşme durumunu bağımsız kontrol etmek |
+| Kiosk | cevapla birlikte kaynak, ilişki yolu, demo ve bütünlük durumunu göstermek |
+
+LLM, FoodGraph ve blockchain aynı şeyi doğrulamaz. Zincire sabitlenmiş metnin model tarafından doğru yorumlanması veya cevabın kanıtlarla desteklenmesi ayrıca denetlenir.
+
+## 4. FoodGraph veri modeli
+
+Mevcut veri sözlüğü korunur. Başlangıç düğümleri: Product, ProductVersion, Lot, Ingredient, Organization, Site, ProductionLine, TraceEvent, EvidenceDocument, DocumentChunk, Allergen, RuleVersion, Recall.
+
+Önerilen ilişkiler:
+
+| İlişki | Anlam / bağlam |
+|---|---|
+| PRODUCT_HAS_VERSION, VERSION_HAS_LOT | ürün çeşidini reçete/etiket sürümü ve partiden ayırır |
+| LOT_INPUT_TO_EVENT, EVENT_OUTPUTS_LOT | gerçek girdi/çıktı ilişkisi; karışım ve bölünme korunur |
+| VERSION_HAS_INGREDIENT | sürümlü bileşen ağacı; alt bileşenler kaybolmaz |
+| EVENT_AT_LINE, LINE_IN_SITE | üretim olayının hattı ve tesisi; zaman kayıttan gelir |
+| EVENT_BY_ORGANIZATION | olayın beyan eden/sorumlu kuruluşu |
+| TRANSFER_FROM, TRANSFER_TO | mülkiyet ve fiziksel muhafaza ayrı olay türleridir |
+| DOCUMENT_SUPPORTS_RECORD | belgenin tam olarak hangi kayıt ve iddiayı desteklediği |
+| CHUNK_IN_DOCUMENT, CHUNK_MENTIONS_ENTITY | parça-belge sürümü ve varlık bağlantısı |
+| DECLARED_CONTAINS, DECLARED_MAY_CONTAIN | kesin içerik beyanı ile olası çapraz temas beyanı ayrıdır |
+| RECALL_TARGETS_LOT | geri çağırmanın kaynak lot kapsamı |
+| CORRECTS_RECORD | düzeltme ve önceki kayıt ilişkisi |
+
+Her kenarda: edgeId, kaynak kayıt/sürümü, belge/parça referansı varsa, geçerlilik zamanı, erişim sınıfı, sentetik işareti, ilişki türü ve inceleme durumu. İlişki çıkarılmışsa yöntem/model sürümü ve inceleme sonucu da saklanır. Sayısal bir model skoru doğruluk olasılığı olarak sunulmaz.
+
+Bütün bilgi grafı döngüsüz olmak zorunda değildir. Döngüsüzlük kısıtı fiziksel lot soy ağacına uygulanır; kurum/tesis/belge ilişkilerinin döngü içermesi farklı bir durumdur.
+
+İlk graf kayıtlı yapılandırılmış veriden deterministik kurulur. Dil modelinin belgeden önerdiği yeni bir ilişki inceleme olmadan otorite kayda veya sağlık kurallarına girmez.
+
+## 5. Yaklaşım seçenekleri
+
+| Seçenek | Avantaj | Maliyet / konum |
+|---|---|---|
+| SQLite + Python grafı + belge indeksi | mevcut demo sadeliğini korur, kayıtlar ve graf yeniden üretilebilir | küçük veri seti için öneri; algoritmalar ve sürüm eşleşmesi bizim sorumluluğumuzda |
+| Neo4j merkezli bilgi grafı | ilişkiler için ayrı sorgu/görselleştirme yaklaşımı | ilave servis ve senkronizasyon; ilk demo için zorunlu değil |
+| Microsoft GraphRAG indeksleme hattı | metin merkezli graf ve topluluk araması deneyleri | yapılandırılmış kayıtların yeniden çıkarımı ve maliyet; geniş belge koleksiyonu için alternatif |
+
+Öneri: **Python/FastAPI + SQLite + NetworkX graf görünümü + metin/vektör belge erişimi + LLM adaptörü**. NetworkX MultiDiGraph yönlü, özellikli paralel kenarları temsil edebilir. [S17] Bu, özel graf destekli RAG önerisidir; Microsoft paketinin uygulanmış hali diye adlandırılmaz. Vektör deposu ve embedding modeli henüz seçilmedi; az veri için yerel indeks değerlendirilir. Topluluk özetleri ilk sürümün ön koşulu değildir.
+
+GraphRAG yalnız grafı görselleştirmek değildir: getirilen ilişkiler ve belge parçaları cevap bağlamına gerçekten girmeli, bunun cevaba katkısı karşılaştırmalı ölçülmelidir.
+
+## 6. Önerilen soru-cevap akışı
+
+1. Koddan ürün sürümü ve lot çözülür. Lot yoksa kullanıcıya açıkça bildirilir.
+2. Genel soru niyeti ve ilgili varlık belirlenir. İlk demo için sınırlı hazır soru türleri kullanılabilir.
+3. Soru türüne göre graf yolu, zaman ve lot kapsamı seçilir; yalnız izinli veriler getirilir.
+4. Lot/ürün/sürüm filtresi uygulanmış belge araması yapılır. Benzer isimli başka ürünün belgesi karışmaz.
+5. Kaynak kayıtlar, ilişki yolları, belge parçaları, sürümler ve bağımsız bütünlük sonuçları bir kanıt paketine alınır.
+6. Gerekli yerde deterministik uyarı/geri çağırma sorgusu çalışır. Bütün etkilenen lotların bulunması top-k belge aramasına bırakılmaz.
+7. LLM bu paketten açıklama üretir; her maddi iddia için kaynak/parça veya graf yolu referansı istenir.
+8. Kaynak kimlikleri, kapsam, yapısal çıktı ve uyarı sonucuyla çelişki kontrol edilir. Kaynak referansının bulunması tek başına anlamsal destek kanıtı değildir; değerlendirmede ayrıca ölçülür.
+9. Kanıt yoksa/çelişiyorsa bu durum söylenir. Sistem hata veya zaman aşımında kaynaklı yapılandırılmış görünümü sunar; hazır metin gerçek LLM cevabı diye gösterilmez.
+
+Ürün/lot sürümü, belge hash'i, graf snapshot'ı ve indeks sürümü eşleşmeden eski arama sonucu güncel diye sunulmaz. Düzeltme sonrası türetilmiş graf ve indeks yenilenir; eski cevap önbelleği geçersizleştirilir. Blockchain'e sabitlenmemiş kaynaklar yalnız açık durum etiketiyle kullanılabilir; bütünlük hatalı kaynak güvenilir cevap bağlamına alınmaz ve kayıt sorunu görünür kalır.
+
+## 7. Bisküvi demo soruları
+
+- “Bu bisküvideki un nereden gelmiş?” → lot → üretim olayı → un lotu → değirmen → buğday lotu → hayalî tarla.
+- “Gluten uyarısı neden gösteriliyor?” → reçete sürümü → buğday unu → kaynaklı uyarı kuralı → etiket parçası; son uyarı LLM'nin kararı olmaz.
+- “Bu ürün fındıklı ürünlerle aynı hatta mı üretilmiş?” → ilgili üretim olayı ve zaman aralığı → ortak hat kayıtları; kanıt varsa ilişki, yoksa belirsizlik.
+- “Bu un partisi geri çağrılırsa hangi ürünler etkilenir?” → deterministik ileri izleme → ilgili lot listesi; LLM yalnız listeyi açıklar.
+- “Gösterdiğin belgenin kaydı değişmiş mi?” → hash karşılaştırma servisi; model belgeye bakarak bütünlük tahmini yapmaz.
+
+Ortak hat örneğinde temizlik doğrulaması, üretim sırası/zamanı, çapraz temas değerlendirmesi ve etiket beyanı ayrı kayıtlardır. Ortak hat bilgisi tek başına “fındık içeriyor” sonucuna çevrilmez. Bu belge klinik eşik veya tıbbi risk algoritması tanımlamaz.
+
+## 8. Mahremiyet ve işletim sınırları
+
+Mevcut karar korunur: kişisel sağlık filtresi cihaz oturumunda kalır. İlk GraphRAG demosunda “Bu ürünün alerjenleri neler?” gibi genel sorular önerilir; “ben çölyak hastasıyım” gibi kişisel serbest metni uzak modele göndermek varsayılan davranış değildir. Serbest sohbet eklenirse kişisel veri işleme ve yerel/uzak model kararı ayrıca tasarlanır. Filtre, teşhis ve sohbet geçmişi zincire yazılmaz.
+
+Modele verilen belgeler veri kabul edilir; içlerindeki talimatlar sistem yetkisi değildir. LLM'nin yazma anahtarı veya keyfî SQL/Cypher çalıştırma yetkisi olmaz. Şablonlanmış, salt okunur ve sınırlandırılmış sorgular kullanılır. Erişim filtresi retrieval ve graf genişletmeden önce uygulanır.
+
+Yerel model ve uzak API arasında seçim yapılmadı. Donanım, internet, maliyet ve Türkçe cevap kalitesi ölçülerek seçilir. Uzak API ücreti/anahtarı varsayılmaz; anahtar depoya girmez. Yerel sunucu çalışması çevrimdışı LLM veya blockchain düğümlerinin hazır olduğu anlamına gelmez.
+
+## 9. TÜBİTAK için karşılaştırmalı deney önerisi
+
+Aynı veri, sorular ve mümkün olduğunca aynı model/ayarlarla üç yaklaşım: A) yapılandırılmış graf sorgusu + şablon açıklama, B) yalnız belge RAG, C) graf + belge GraphRAG. LLM katkısı ve graf katkısı ayrı değerlendirilir; GraphRAG'in daha iyi çıkacağı varsayılmaz.
+
+Soru kümeleri: doğrudan içerik, çok adımlı kaynak, ortak hat, geri çağırma, eksik belge, çelişkili sürüm, eski indeks, değişmiş kayıt ve belge içi talimat saldırısı. Önerilen ilk değerlendirme 30–50 Türkçe sorudur; kesin örnek sayısı veya tamamlanmış sonuç değildir.
+
+Ölçütler: doğru varlık/lot bulma, referans ilişki yolunu bulma, geri çağırmada tamlık, kaynakların iddiaları destekleme oranı, desteksiz iddia sayısı, bilinmeyen durumda cevap vermekten kaçınma, uyarı motoruyla çelişki, p50/p95 gecikme, token/maliyet ve indeks yenilenme süresi. Beklenen cevaplar ve kaynak yolları test motorundan bağımsız hazırlanır. API kesintisinde demo davranışı da ölçülür.
+
+## 10. Açık kararlar
+
+Bu belge araştırma ve entegrasyon önerisidir; ürün kodu veya çalışan GraphRAG değildir. FoodGraph'ın ayrı bir dış araç olarak kastedilip kastedilmediği; kesin dil, model/embedding, internet/donanım, belge indeksi ve soru kapsamı henüz kesinleşmedi. Kaynak metindeki çok modluluk, ontoloji ve nöro-sembolik etiketleri otomatik gereksinim yapılmadı. Resim göstermek tek başına çok modlu GraphRAG sayılmaz.

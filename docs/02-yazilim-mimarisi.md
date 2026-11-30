@@ -1,6 +1,6 @@
 # Yazılım mimarisi ve dil seçimi
 
-Tarih: 30 Kasım 2026 — sürüm 0.2 — **uygulanmamış mimari öneri**.
+Tarih: 30 Kasım 2026 — sürüm 0.3 — **uygulanmamış mimari öneri**.
 
 ## Dil kararı
 
@@ -21,6 +21,7 @@ Python'un bu proje için daha uygun olduğu bir mühendislik değerlendirmesidir
 - **Veritabanı:** tek makinede demo için SQLite adayı; çok düğümün aynı SQLite dosyasını paylaşması önerilmez. Çok kullanıcılı saha pilotunda PostgreSQL yeniden değerlendirilir.
 - **Dosyalar:** yalnız sentetik kanıtlar için yerel klasör; dış nesne deposu ilk demo ön koşulu değildir. Dosyalar açıkça örnek olarak işaretlenir.
 - **Uyarı motoru:** genel kural tanımları Python'da doğrulanır; sunucu kişiye özel sağlık filtresi almaz. Tarayıcı yalnız mevcut ürün gerçeklerini oturumdaki filtreyle eşleştirir. Ortak örnek testlerle sunucu/arayüz yorumları tutarlı tutulur.
+- **FoodGraph/GraphRAG:** kullanıcı gereksinimi. SQLite kayıtlarından Python/NetworkX graf görünümü, lot/sürüm filtreli belge erişimi ve kaynaklı LLM açıklaması öneriliyor. Ayrı graf veritabanı ve Microsoft GraphRAG paketi zorunlu tutulmuyor. Ayrıntı: [entegrasyon analizi](06-foodgraph-ve-graphrag.md).
 - **Zincir adaptörü:** Python'dan gerçek izinli ağa işlem gönderimi, kesinleşme ve özet karşılaştırma. EVM seçilirse web3.py adaydır. [S14]
 - **Arka plan işçisi:** outbox ve tekrar deneme; ayrı bir mesaj kuyruğu hizmeti ilk sürüm için şart değildir.
 - **Demo yönetimi:** hayalî üretici/taşıyıcı/market rolleri ve veriyi başlangıca döndürme. Kurumsal ERP veya gerçek belge entegrasyonu gerekmez.
@@ -70,8 +71,15 @@ Sözleşme gıdanın sağlıklı, reçetenin gerçek veya sertifikanın doğru o
 
 İlişkiler: ürünün çok sürümü; sürümün çok lotu; dönüşümün çok giriş/çıkış lotu; lotun çok sevkiyatı ve kanıtı olabilir. Besin ve içerik kayıtları ürün sürümüne, istisna/analiz kayıtları gerekirse lota bağlanır. Erişim sınıfı belge ve olay seviyesinde uygulanır.
 
+## GraphRAG sınırları
+
+LLM kayıtların otorite kaynağı veya sağlık uyarısı karar vericisi olmaz. FoodGraph ilişkileri, kaynak belge parçaları, deterministik sorgu/uyarı sonuçları ve bağımsız blockchain doğrulaması bir kanıt paketinde birleştirilir. Cevap kaynaklarıyla gösterilir; yetersiz veride yanıt sınırlandırılır. Geri çağırma gibi tam sonuç gerektiren sorgular vektör top-k aramasına bırakılmaz.
+
+İlk demo genel ürün sorularıyla çalışır; kişisel sağlık filtresi LLM sunucusuna gönderilmez. Sağlık içerebilen serbest sohbet ileride ayrıca tasarlanır. Graf/indeks türetilmiş görünümdür; kaynak sürümü değişince yenilenir. API/LLM yokken yapılandırılmış ürün ekranı çalışmaya devam edebilir; bu çıktı LLM cevabı diye adlandırılmaz.
+
 ## API yetenekleri: henüz kesin sözleşme değil
 
+- Genel ürün sorusu: ürün/lot + soru türü → açıklama, kaynak parçaları, graf yolu, eksikler ve doğrulama durumları.
 - Kod çözme: ham kod → ürün, lot/seri, ayrıştırma uyarısı.
 - Ürün ve lot görünümü: sürümlü içerik, besin, geçmiş ve eksikler.
 - Geriye/ileriye izleme: kaynaklar ve etkilenen çıktılar.
