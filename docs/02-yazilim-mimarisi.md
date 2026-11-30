@@ -117,3 +117,7 @@ Kullanıcıda Raspberry Pi, webcam ve dokunmatik ekran vardır. **Prototip taram
 ### Kioskta yüksek hacimli verinin sunumu
 
 Kütüphane örneğinden alınan görsel ilkeler koyu lacivert çalışma yüzeyi, merkezî ana görev ve büyük mavi dokunmatik kontrollerdir. Kiosk içeriği okunabilirlik için aşamalıdır: **Ürün özeti** ilk görünümde içerik, uyarılar ve besin bilgisini gösterir; **Üretim ve taşıma** kronolojik tedarik adımlarını kullanıcı dilinde açıklar; **Kaynak kayıtları** dayanak metinleri ayrı listeler. Ham düğüm kimlikleri ve kaynak ID'leri ana akışta gösterilmez. Böylece ayrıntı kaybolmadan ilk ekranın yükü azaltılır. Bu sunum katmanı aynı `load_passport` sonucu ve FoodGraph verisini kullanır; veri şeması değişmez.
+
+### Yerel zincir dilimi
+
+30 Kasım 2026 devamında `blockchain.py` LocalEVMProvider ve `chain_cli.py` yönetim komutları eklendi. Belge SHA-256 özetleri gerçek bir yerel EVM sözleşmesine yazılır; `/api/documents/{id}/verify` zincirden okur. Yukarıdaki “blockchain ağı yok” ifadeleri önceki dilimin durumudur; çok kurumlu üretim ağı hâlâ yoktur. Kurulum, güven sınırı ve geri kazanım [yerel blockchain rehberinde](07-yerel-blockchain.md) açıklanır.

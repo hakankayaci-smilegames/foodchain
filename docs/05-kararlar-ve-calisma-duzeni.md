@@ -81,3 +81,5 @@ Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Kullan�
 ## Veri/mimari geliştirmesi — 30 Kasım 2026
 
 Kullanıcı sonraki geliştirmede veri ve teknik mimariye öncelik verdi; görsel tasarım için dış katkıya açık olduğunu belirtti. Uygulanan dilimler: Pydantic risk sözleşmesi/etki hesabı, kanıt metinleri için append-only belge sürümü + SHA-256 manifesti, kanıt kapsamlı graf+leksik retrieval, LLM ve blockchain sağlayıcı portları. Kullanıcı gerçek API/zincir bağlantısı gereken noktaların önceden bildirilmesini istedi. LLM adımında gizli `OPENAI_API_KEY` ve model seçimi gerekir. Zincir adımında Besu/Fabric tercihi, RPC/chain, contract ABI/adresi ve işlem imzalayıcı anahtarı gerekir.
+
+Yerel blockchain için dış kurum bilgisi gerektirmeyen Ganache/EVM geliştirme ağı kuruldu. RPC, chain ID, sözleşme ve yayıncı hesabı yerel kurulumdan elde edildi. Bu kullanıcıya blockchain hesabı edinme yükümlülüğü getirmez; çok kurumlu ağ kararı ileride verilecek.

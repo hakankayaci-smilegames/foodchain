@@ -79,3 +79,11 @@
 - Tanıtım tarzı giriş kaldırıldı; kiosk doğrudan okutma görevini gösteriyor.
 - Webcam, Raspberry Pi ve dokunmatik ekran envanteri belgelendi; tarama yöntemi açık karar olarak tutuldu.
 - Geçici örnek ürün ve elle giriş demo için bırakıldı.
+
+## 2026-11-30 — Yerel EVM blockchain entegrasyonu
+
+- Solidity EvidenceRegistry, yerel Ganache kurulum/derleme komutları ve kilitli npm bağımlılıkları eklendi.
+- Python LocalEVMProvider, deploy/anchor/verify yönetim komutları ve SQLite makbuz kaydı eklendi; kiosk işlem imzalamaz.
+- Belge doğrulama API'si canlı zincir durumunu döndürüyor; bağlantı hatası `unavailable` olarak ayrılıyor.
+- EV-UN-01 özgün belgesi zincirde doğrulandı; farklı dosya `mismatch` verdi. Yetki ve üzerine yazma kontrolleri için canlı zincir testleri eklendi.
+- Tek düğümlü geliştirme ağıdır; çok kurumlu izinli ağ ve kiosk ekran bağlantısı henüz tamamlanmadı.

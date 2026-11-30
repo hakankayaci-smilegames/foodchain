@@ -73,9 +73,10 @@ class RetrievalResponse(BaseModel):
 
 
 class AnchorRequest(BaseModel):
-    document_id: str
-    version: int
-    sha256: str
+    model_config = ConfigDict(extra="forbid")
+    document_id: str = Field(min_length=1, max_length=200)
+    version: int = Field(ge=1)
+    sha256: str = Field(pattern=r"^[0-9a-f]{64}$")
     schema_version: str = "1.0"
     issuer_key_id: str
 

@@ -146,6 +146,19 @@ def document_integrity(document_id: str, version: int | None = None):
     result = verify_document(connect, document_id, version)
     if result is None:
         raise HTTPException(404, 'Belge sürümü bulunamadı')
+    from foodchain.blockchain import CONFIG, LocalEVMProvider
+    from foodchain.domain import AnchorRequest
+    if CONFIG.exists():
+        try:
+            provider = LocalEVMProvider()
+            receipt = provider.read(AnchorRequest(
+                document_id=document_id, version=result['version'],
+                sha256=result['computed_sha256'], issuer_key_id=provider.config['issuer']))
+            result['anchor_status'] = receipt.status
+            result['chain_receipt'] = receipt.model_dump(mode='json')
+        except Exception:
+            result['anchor_status'] = 'unavailable'
+            result['chain_error'] = 'Yerel zincir doğrulanamadı; bağlantıyı ve sözleşme kurulumunu kontrol edin.'
     return result
 
 
