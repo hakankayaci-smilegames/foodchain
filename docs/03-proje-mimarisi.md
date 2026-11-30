@@ -12,7 +12,7 @@ Araştırma sorusu önerisi: **Parti bazlı olay grafı, açıklanabilir içerik
 
 ## Kapsam
 
-Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayalî/sentetik olacak; başarı hedefi çalışan bir gösterim. Gerçek üretici, tarla, sensör veya laboratuvar entegrasyonu ön koşul değil. Bisküvi olumlu karşılanan ana örnek; varyantlar henüz seçilmedi.
+Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayalî/sentetik olacak; başarı hedefi çalışan bir gösterim. Gerçek üretici, tarla, sensör veya laboratuvar entegrasyonu ön koşul değil. Bisküvi ana örnektir; üç hayalî varyant uygulandı. İlk hedef Raspberry Pi ve dokunmatik ekranda yerel Python GUI'dir.
 
 İlk prototip önerisi: bir ana ürün ailesi, sentetik ama tutarlı parti grafı, sınırlı yetkili kurum rolleri, ürün/lot QR okuma, içerik ve besin bilgisi, gerekçeli alerjen/gluten uyarısı, geri çağırma sorgusu, gerçek izinli ağda özet kaydı ve kurcalama deneyi. Soğuk zincir için küçük ikinci senaryo eklenebilir.
 
@@ -77,4 +77,4 @@ Koddan doğru ürün/lotu bulmak; kaynak ve etkilenen partileri referans senaryo
 
 ## İlk teslim durumu — 30 Kasım 2026
 
-WP2'nin sentetik parti grafı ve WP3/WP5'in okuma/kiosk kısmı ilk çalışan sürümde yer alır: üç hayalî bisküvi, altı nihai parti, içerik ve basit kaynak/taşıma geçmişi. Bu sürüm bilimsel deney sonuçları üretmez. WP4 blockchain, WP5b GraphRAG ve deneyler sonraki teslimlerdir. Gerçek barkod okuyucu ve saha kullanımı doğrulanmadı.
+WP2'nin sentetik parti grafı ve WP3/WP5'in okuma/kiosk kısmı ilk çalışan sürümde yer alır: üç hayalî bisküvi, altı nihai parti, içerik ve basit kaynak/taşıma geçmişi. 30 Kasım düzeltmesinde web arayüzü yerel Tkinter ile değiştirildi; QR kodları üretildi ve OpenCV ile görüntüden çözüldü. Bu sürüm bilimsel deney sonuçları üretmez. WP4 blockchain, WP5b GraphRAG ve deneyler sonraki teslimlerdir. Raspberry Pi webcam ve saha kullanımı doğrulanmadı.

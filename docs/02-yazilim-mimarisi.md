@@ -1,33 +1,33 @@
 # Yazılım mimarisi ve dil seçimi
 
-Tarih: 30 Kasım 2026 — sürüm 0.3 — **uygulanmamış mimari öneri**.
+Tarih: 30 Kasım 2026 — sürüm 0.4. Üst bölümlerdeki ağ ve GraphRAG tasarımı ileriye dönük öneridir; yerel kiosk ve QR akışı uygulanmıştır.
 
 ## Dil kararı
 
-30 Kasım güncellemesi: kullanıcı ürünlerin ve geçmişlerinin hayalî olacağını, çalışan bir gösterimin yeterli olduğunu belirtti. TypeScript'in karmaşık olabileceğini söyleyerek Python/Rust değerlendirmesini istedi. Güncel **asistan önerisi Python**; kullanıcı henüz kesin dil seçimi yapmadı. İlk TypeScript önerisi bu kapsam için geri çekilmiştir.
+Kullanıcı ürünlerin ve geçmişlerinin hayalî olacağını ve çalışan bir kiosk istedi. Python uygulamaya alındı. Kullanıcının son düzeltmesiyle tarayıcı arayüzü kaldırılıp yerel Tkinter arayüzüne geçildi.
 
 | Seçenek | Bu prototipe etkisi | Değerlendirme |
 |---|---|---|
-| Python + FastAPI + HTML/CSS/JavaScript | sunucu, sentetik veri, parti ilişkileri ve deneyler Python'da; tarayıcı için küçük bir ayrı arayüz | önerilen; Rust/React derleme zinciri gerektirmeden gösterim hedeflenir |
+| Python + Tkinter + FastAPI | Tkinter yerel kiosk; FastAPI yalnız gelecek mobil istemci ve entegrasyonlar için API | uygulanan tercih; ana uygulama Python |
 | Rust + web arayüzü | güçlü tip/bellek modeli, fakat ownership/borrowing ve ek entegrasyon bilgisi gerekir | mevcut demo hedefinde öğrenme maliyetini haklı çıkaran gereksinim yok [S13] |
 | TypeScript + React + Node.js | ileride mobil/web arasında ortak kod avantajı | geçerli alternatif; kullanıcı sadelik kaygısı nedeniyle ilk öneriden geri çekildi |
 
-Python'un bu proje için daha uygun olduğu bir mühendislik değerlendirmesidir; ekibin deneyimi henüz bilinmiyor ve dil performansı ölçülmedi. FastAPI Python ile API geliştirme ve veri doğrulamayı destekler. [S12] Tarayıcı arayüzü Python'a dönüşmez: HTML/CSS ve gerektiği kadar JavaScript kullanılacaktır. Karmaşık bir frontend çatısı ilk gösterim için şart değildir.
+Python'un bu proje için uygunluğu bir mühendislik değerlendirmesidir; ekibin deneyimi ve Raspberry Pi üzerindeki performans henüz ölçülmedi. Tkinter Python'un standart GUI arayüzüdür. [S20] Mevcut FastAPI veri uçları korunmuştur; kiosk bu işlevleri yerel süreçte çağırır.
 
 ## Güncel bileşen önerisi
 
-- **Kiosk:** tarayıcı kiosk modunda HTML/CSS ve küçük JavaScript modülleri. Python sunucusu ekranları ve API'yi sunar. QR/lot girişi; fiziksel okuyucu yoksa elle kod girişi veya örnek kod seçimiyle aynı çözümleme akışı.
+- **Kiosk:** yerel Tkinter tam ekran pencere. Başlangıçta kamera ve QR okutma alanı; ürün seçimi ve elle parti kodu girişi demo yedeğidir. OpenCV webcam karesindeki QR'ı çözer, Pillow görüntüyü Tkinter'a taşır. Sonuç ekranında parti bilgisi, içerik uyarıları, üretim/taşıma geçmişi ve kaynaklar gösterilir.
 - **Sunucu ve alan modeli:** Python + FastAPI; modüler tek uygulama. Sentetik veri üretimi, parti ilişkileri, kayıt doğrulama ve deneyler burada.
 - **Veritabanı:** tek makinede demo için SQLite adayı; çok düğümün aynı SQLite dosyasını paylaşması önerilmez. Çok kullanıcılı saha pilotunda PostgreSQL yeniden değerlendirilir.
 - **Dosyalar:** yalnız sentetik kanıtlar için yerel klasör; dış nesne deposu ilk demo ön koşulu değildir. Dosyalar açıkça örnek olarak işaretlenir.
-- **Uyarı motoru:** genel kural tanımları Python'da doğrulanır; sunucu kişiye özel sağlık filtresi almaz. Tarayıcı yalnız mevcut ürün gerçeklerini oturumdaki filtreyle eşleştirir. Ortak örnek testlerle sunucu/arayüz yorumları tutarlı tutulur.
+- **Uyarı motoru:** mevcut demoda ürünün etiketli uyarıları gösterilir; kişiye özel sağlık filtresi henüz yoktur. Gelecekte genel kurallar Python'da doğrulanır ve kiosk oturumu özel bilgileri kalıcı kaydetmez.
 - **FoodGraph/GraphRAG:** kullanıcı gereksinimi. SQLite kayıtlarından Python/NetworkX graf görünümü, lot/sürüm filtreli belge erişimi ve kaynaklı LLM açıklaması öneriliyor. Ayrı graf veritabanı ve Microsoft GraphRAG paketi zorunlu tutulmuyor. Ayrıntı: [entegrasyon analizi](06-foodgraph-ve-graphrag.md).
 - **Zincir adaptörü:** Python'dan gerçek izinli ağa işlem gönderimi, kesinleşme ve özet karşılaştırma. EVM seçilirse web3.py adaydır. [S14]
 - **Arka plan işçisi:** outbox ve tekrar deneme; ayrı bir mesaj kuyruğu hizmeti ilk sürüm için şart değildir.
 - **Demo yönetimi:** hayalî üretici/taşıyıcı/market rolleri ve veriyi başlangıca döndürme. Kurumsal ERP veya gerçek belge entegrasyonu gerekmez.
-- **Mobil:** sonraki aşama; Python API korunabilir. İlk seçenek responsive web/PWA; yerel mobil arayüz ayrı karardır.
+- **Mobil:** sonraki aşama; korunmuş Python API kullanılabilir. Mobil istemci türü ayrı karardır.
 
-Bağımlılık sürümleri uygulama sırasında sabitlenecek. Bu güncellemede paket kurulmadı veya uygulama kodu yazılmadı.
+Uygulanan bağımlılıklar `pyproject.toml` ve `uv.lock` içinde tutulur.
 
 ## Veri akışı
 
@@ -88,7 +88,7 @@ LLM kayıtların otorite kaynağı veya sağlık uyarısı karar vericisi olmaz.
 - Geri çağırma/bloke durumu; kayıt tazeliği.
 - Kural paketi: imzalı/sürümlü genel paket; kişisel filtre sunucuya gönderilmez.
 
-Kiosk QR içindeki rastgele URL'yi sunucuya getirttirmez. Alan adı ve kod formatı allowlist ile kontrol edilir; keyfî yönlendirme/SSRF önlenir. Son kullanıcıya açık API tam ticari grafı veya özel dosya adreslerini sızdırmaz.
+Kiosk yalnız `FC-BIS-000-A` biçimindeki yerel demo parti kimliklerini kabul eder; QR içindeki URL'yi açmaz. Gerçek ürün kimliği ve GS1 eşlemesi sonraki aşamada tasarlanacaktır. Son kullanıcıya açık API tam ticari grafı veya özel dosya adreslerini sızdırmamalıdır.
 
 ## Çevrimdışı davranış
 
@@ -102,12 +102,12 @@ Başlıca tehditler: üreticinin yanlış beyanı, operatör hesabının ele ge�
 
 ## Uygulama öncesi açık kararlar
 
-Kesin dil seçimi; bisküvi varyantları; kiosk donanımı/işletim sistemi; ekip deneyimi; hedef çağrı; Besu veya Fabric seçiminin kullanıcı değerlendirmesi; sentetik belge ve veri seti kapsamı; uzman kural incelemesi; bağımlılık ve ağ sürümleri. Bu belgede hiçbir öneri kullanıcı tarafından onaylanmış gibi kaydedilmemiştir.
+Raspberry Pi işletim sistemi ve gerçek kamera denemesi; ekip deneyimi; hedef çağrı; Besu veya Fabric seçimi; uzman kural incelemesi; gerçek ürün için GS1/GTIN stratejisi ve ağ sürümleri açıktır.
 
 ## İlk uygulama durumu — 30 Kasım 2026
 
-Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uygulandı. `data/demo.json` başlangıç kaynağıdır; uygulama açılışında SQLite yeniden doldurulur. `/api/products`, `/api/resolve`, `/api/lots/{lot_id}`, `/api/lots/{lot_id}/trace`, `/api/evidence/{evidence_id}` ve `/api/health` çalışır. Kiosk HTML/CSS/JavaScript ile sunulur. Bu ilk sürümde yazma paneli, imza, outbox, gerçek blockchain, belge indeksi veya LLM bulunmaz; yukarıdaki bölümler sonraki mimari hedefleri tarif eder.
+Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uygulandı. `data/demo.json` başlangıç kaynağıdır; uygulama açılışında SQLite yeniden doldurulur. `/api/products`, `/api/resolve`, `/api/lots/{lot_id}`, `/api/lots/{lot_id}/trace`, `/api/evidence/{evidence_id}` ve `/api/health` çalışır. Kiosk yerel Tkinter penceresidir. Bu sürümde yazma paneli, imza, outbox, gerçek blockchain, belge indeksi veya LLM bulunmaz.
 
 ## Kiosk donanımı ve giriş kararı — 30 Kasım 2026
 
-Kullanıcıda Raspberry Pi, webcam ve dokunmatik ekran bulunmaktadır. Kodun webcam ile mi, ayrı bir barkod/QR okuyucuyla mı okunacağı henüz seçilmedi. Şimdiki kiosk doğrudan “Ürünü okutun” ekranını açar; örnek ürünler ve elle kod girişi geçici demo girişleridir. Ekrandaki tarama çerçevesi canlı kamera görüntüsü değildir. Tarayıcı adaptörü daha sonra kod metnini mevcut `/api/resolve` akışına verecek; kamera izni, cihaz API ve okuyucu seçimi donanım denemesiyle belirlenecek.
+Kullanıcıda Raspberry Pi, webcam ve dokunmatik ekran vardır. **Prototip tarama kararı:** standart QR taşıyıcısı + uygulamaya ait sentetik parti kimliği (`FC-BIS-001-A`). Özel bir görsel kod sistemi geliştirilmez. Tkinter uygulaması OpenCV ile webcam görüntüsünü alır, QR'ı çözer, yalnız bilinen parti kimliklerini kabul eder ve FoodGraph/SQLite verisini açar. Aynı kodlar `python -m foodchain.qr` ile PNG olarak üretilebilir. Bu demo kodları GS1 standardına uygun ticari ürün kimliği sayılmaz. GS1 Digital Link gerçek ürün için GTIN ve lot alanlarını taşıyabilen bir sonraki tasarım adayıdır. [S21] QR kopyalanabilir; yalnız başına özgünlük ya da blockchain doğrulaması sağlamaz. Webcamin Raspberry Pi üzerinde okuma hızı ve ışık koşulları henüz ölçülmedi.

@@ -29,13 +29,10 @@ def test_shared_input_forward_and_missing_warning():
     assert 'bilgi_yetersiz' in detail['warnings']
     assert 'gluten' not in detail['warnings']
 
-def test_evidence_and_kiosk():
+def test_evidence_and_api_only():
     assert client.get('/api/evidence/EV-UN-01').status_code == 200
     assert client.get('/api/evidence/nope').status_code == 404
-    page = client.get('/').text
-    assert 'FoodChain' in page and 'Sentetik demo' in page
-    assert 'Ürünü okutun' in page
-    assert 'Bir bisküvinin' not in page
+    assert client.get('/').status_code == 404
 
 def test_trace_is_lot_specific_and_transport_visible():
     backward = client.get('/api/lots/BIS-001-A/trace?direction=backward').json()

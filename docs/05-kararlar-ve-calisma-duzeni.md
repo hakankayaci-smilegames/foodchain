@@ -19,6 +19,8 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | R11 | TypeScript karmaşıklığı nedeniyle Python/Rust değerlendirilsin | kullanıcı değerlendirme talebi; kesin dil seçimi değil |
 | R12 | Mevcut kapsam korunarak GraphRAG entegrasyonu | kullanıcı gereksinimi, 30 Kasım 2026 |
 | R13 | Ekip sohbetinin RAG/GraphRAG açıklaması incelensin | kullanıcının yapıştırdığı ilgili metin okundu; bağlantıdaki tüm asistan yanıtlarına erişilemedi |
+| R14 | Kiosk yerel Python GUI olacak; tarayıcı ekranı kullanılmayacak | kullanıcı düzeltmesi, 30 Kasım 2026; Tkinter uygulandı |
+| R15 | QR veya özel kod sistemi arasında tarama kararı | kullanıcı talebi, 30 Kasım 2026; demo için QR seçildi |
 
 ## Teknik karar önerileri
 
@@ -31,11 +33,13 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D05 | Sağlık filtresi yalnız oturumda | ortak cihazda gereksiz sağlık verisi toplamamak | mimari öneri |
 | D06 | Bir ana ürün ve küçük ikinci senaryo | tamamlanabilir prototip kapsamı | bisküvi kullanıcıca olumlu karşılandı; ikinci ürün isteğe bağlı |
 | D07 | Deterministik açıklanabilir kurallar | neden/kaynak gösterimi ve tekrar üretilebilirlik | mimari öneri |
-| D08 | Python + FastAPI + HTML/CSS/az JavaScript | sentetik çalışan demo ve geliştirmenin anlaşılabilirliği | 30 Kasım asistan önerisi; kullanıcı henüz kesinleştirmedi |
+| D08 | Python + FastAPI + HTML/CSS/az JavaScript | ilk sentetik demo yaklaşımı | yerel GUI isteğiyle D13 tarafından değiştirildi |
 | D09 | Tek makine demosunda SQLite ve yerel örnek belgeler | dış hizmet ve kurulum yükünü azaltmak | 30 Kasım asistan önerisi; blockchain ayrı bileşen kalır |
 | D10 | FoodGraph: kaynaklı gıda bilgi grafı | ürün/parti/olay/hat/alerjen/belge ilişkileri | asistan bileşen adı önerisi; dış FoodGraph aracı henüz tanımlanmadı |
 | D11 | Graf + belge erişimi + LLM açıklaması | çok adımlı ve kanıtlı soru-cevap | GraphRAG gereksinimi kabul; yöntem/model henüz seçilmedi |
 | D12 | Uyarı ve bütünlük sonuçları LLM dışında hesaplanır | kaynak, kural ve blockchain sorumluluklarını korumak | mimari öneri |
+| D13 | Yerel Tkinter kiosk | Raspberry Pi ve dokunmatik ekranla Python uygulaması | uygulandı; eski HTML/CSS/JS kiosk kaldırıldı |
+| D14 | Webcam + QR, içerikte sentetik parti kimliği | kamera ile okunabilir ve parti çözümlemesine doğrudan bağlanır | uygulandı; gerçek Pi/webcam denemesi bekliyor |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
@@ -63,7 +67,7 @@ Depo: `https://github.com/hakankayaci-smilegames/foodchain`.
 
 ## Şimdiki açık sorular
 
-Ürünlerin sentetik olacağı kesinleşti; bisküvi uygun örnek olarak olumlu karşılandı. Açık kararlar kesin dil seçimi, örnek çeşitler, blockchain motoru, A/B düzeyi, ekip deneyimi, süre ve kiosk donanımıdır. Gerçek veri ortağı demo ön koşulu değildir. Bunlar cevaplanana kadar belge önerileri kesin kullanıcı kararı sayılmaz.
+Ürünler sentetiktir, bisküvi demo ürünüdür. Python ve yerel GUI uygulandı. Açık konular blockchain motoru, A/B düzeyi, ekip deneyimi, süre, gerçek Raspberry Pi kamera denemesi ve ileride gerçek ürün için GS1 kimlik stratejisidir. Gerçek veri ortağı demo ön koşulu değildir.
 
 ## Uygulama kararı — 30 Kasım 2026
 
@@ -71,4 +75,4 @@ Kullanıcı uygulama planının yürütülmesini istedi. Python seçimi ve ilk t
 
 ## Donanım netleştirmesi — 30 Kasım 2026
 
-Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Tarama yöntemi karara bağlanmadı. Kiosk arayüzü doğrudan okutma görevine göre düzenlendi; geçici demo düğmeleri ve elle giriş gerçek okuyucunun yerine geçecek son karar değildir.
+Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Kullanıcı tarayıcı tabanlı kiosk yaklaşımını reddetti. Yerel Python/Tkinter kiosk ve webcam ile QR okuma uygulandı; özel bir görsel kod biçimi geliştirilmez. QR içinde sentetik parti kimliği bulunur. Demo düğmeleri ve elle giriş, kamera çalışmazsa yedektir. Gerçek Pi donanımıyla performans doğrulaması bekliyor.

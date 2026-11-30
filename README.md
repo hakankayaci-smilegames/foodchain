@@ -2,9 +2,9 @@
 
 Market kioskunda okutulan ürün kodundan parti bazlı gıda geçmişine, içerik uyarılarına ve kayıt bütünlüğü kanıtlarına ulaşmayı hedefleyen TÜBİTAK 2204 prototipi.
 
-Durum: **araştırma ve mimari öneri**. Henüz uygulama, çalışan blockchain ağı, gerçek üretici entegrasyonu veya klinik doğrulama yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
+Durum: **yerel Python kiosk prototipi**. Çalışan blockchain ağı, GraphRAG, gerçek üretici entegrasyonu veya klinik doğrulama henüz yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
 
-Ürünler ve üretim geçmişleri kullanıcı talebiyle hayalî/sentetik hazırlanacak; hedef çalışan bir kiosk demosudur. Bisküvi olumlu karşılanan örnek üründür. Güncel ana dil önerisi Python; TypeScript ilk öneri olarak geride bırakılmıştır. Dil henüz kullanıcı tarafından kesinleştirilmedi.
+Ürünler ve üretim geçmişleri kullanıcı talebiyle hayalî/sentetik hazırlanmıştır. Örnek gıda bisküvidir. Kiosk arayüzü yerel Python/Tkinter uygulamasıdır; tarayıcı ekranı kaldırılmıştır. Kod taşıyıcısı QR, içindeki veri parti kimliğidir. Python seçimi uygulamaya geçmiştir.
 
 GraphRAG entegrasyonu kullanıcı gereksinimi olarak eklendi. FoodGraph, gıda bilgi grafı için önerilen bileşen adı; kaynaklı graf/belge erişimi LLM açıklamasını destekleyecek. Henüz uygulanmadı.
 
@@ -20,15 +20,25 @@ GraphRAG entegrasyonu kullanıcı gereksinimi olarak eklendi. FoodGraph, gıda b
 
 Çalışma kuralı: kullanıcının talebiyle yalnızca `main`; yeni dal/worktree oluşturulmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.
 
-## Çalışan ilk sürüm
+## Yerel kiosk çalıştırma
 
 Python 3.12 ve `uv` ile:
 
 ```bash
 uv sync --python 3.12
-uv run uvicorn foodchain.app:app --reload
+uv run python -m foodchain.kiosk
 ```
 
-Tarayıcıda `http://127.0.0.1:8000` açın. Üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi bir parti kodu girin. Kiosk açılışta doğrudan okutma ekranını gösterir. Okuma donanımı seçilene kadar örnek ürün düğmeleri veya elle kod girişi kullanılabilir. Kiosk ürün/parti, içerik, karbonhidrat, kaynak grafı, üretim ve taşıma adımlarını gösterir. `uv run pytest -q` API ve graf davranışını doğrular. Veriler uygulama başlangıcında `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; bu ilk sürüm salt okunur demodur. Kod yalnız ürün çeşidini belirliyorsa lot geçmişi açılmaz.
+Tkinter Linux kurulumunda yoksa Raspberry Pi OS üzerinde `sudo apt install python3-tk` gerekir. Pencereli geliştirme için `uv run python -m foodchain.kiosk --windowed`; farklı webcam için `--camera 1` kullanın. Varsayılan tam ekrandır. Ekran doğrudan canlı kamera ile QR okutma görevini açar. Kamera yoksa üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi parti kodunu elle girin. Kiosk içerik uyarıları, karbonhidrat, üretim ve taşıma geçmişi ile örnek kaynak kayıtlarını gösterir.
+
+Demo QR görsellerini üretmek için:
+
+```bash
+uv run python -m foodchain.qr --output demo_qr
+```
+
+Bu PNG dosyalarını yazdırın veya başka bir ekranda açıp webcam'e gösterin. QR içeriği yalnızca `FC-BIS-001-A` biçiminde sentetik parti kimliğidir; URL, sağlık verisi veya blockchain kanıtı içermez. **GS1 uyumlu ticari kod değildir.** Raspberry Pi, webcam ve dokunmatik ekranın birlikte çalışması gerçek cihazda ayrıca sınanmalıdır.
+
+`uv run pytest -q` kod çözme, QR üretim/okuma ve graf davranışını doğrular. Veriler açılışta `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; sürüm salt okunur demodur. Gelecekteki mobil istemci için FastAPI yalnız API olarak korunur; gerekirse `uv run uvicorn foodchain.app:app` ile başlatılabilir. API kökünde web arayüzü yoktur.
 
 GraphRAG ve blockchain arayüzde açıkça henüz entegre edilmedi durumundadır. Sonraki entegrasyon sırası [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır. Uygulama gerçek gıda güvenliği onayı vermez.

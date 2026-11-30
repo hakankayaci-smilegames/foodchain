@@ -5,7 +5,6 @@ from pathlib import Path
 
 import networkx as nx
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,18 +58,6 @@ def graph():
 
 class CodeInput(BaseModel):
     code: str
-
-
-@app.get('/')
-def kiosk():
-    return FileResponse(ROOT / 'static/index.html')
-
-
-@app.get('/static/{name}')
-def asset(name: str):
-    if name not in {'app.js', 'style.css'}:
-        raise HTTPException(404)
-    return FileResponse(ROOT / 'static' / name)
 
 
 @app.get('/api/health')

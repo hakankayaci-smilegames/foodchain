@@ -43,3 +43,9 @@ Python önerisi hız karşılaştırması veya kullanıcının kesin seçimi de�
 - **S18:** Kullanıcının yapıştırdığı RAG/GraphRAG açıklaması ve GıdaAtlas AI başlıkları metni — proje niyeti ve ekip yaklaşımı için incelendi; bağımsız teknik/klinik doğrulama kaynağı değildir. [İlgili paylaşım](https://chatgpt.com/share/6b0d226d-8d08-83ed-aad5-bf19926f1d40?ogimg=plain). Paylaşım sayfasında kullanıcı mesajları görüldü; asistan yanıtları yüklenmedi. Sonradan verilen metin tamamen okundu; bütün sohbet okunmuş sayılmaz.
 
 Paylaşılan metinde FoodGraph için ayrı araç/depo/API bulunmuyor; bu isim projeye ait bilgi grafı için önerilen çalışma adıdır. Microsoft GraphRAG paketi ile önerilen özel graf destekli RAG uygulaması aynı şey değildir. Kaynak metindeki çok modluluk ve ontoloji başlıkları otomatik özellik kabul edilmedi.
+
+## 30 Kasım 2026: yerel kiosk ve QR kararı
+
+- **S20:** [Python tkinter resmî dokümantasyonu](https://docs.python.org/3/library/tkinter.html) — Tkinter'ın Python'un standart Tcl/Tk GUI arayüzü olduğu ve Unix sistemlerde kullanılabildiği.
+- **S21:** [GS1 Digital Link hızlı başlangıç rehberi](https://ref.gs1.org/docs/2024/digital-link-quick-start-guide) — gerçek ürün kimliği ve lotu QR içinde GS1 Digital Link URI yapısıyla taşıma olanağı. Mevcut sentetik kodlar GS1 uyumlu değildir.
+- **S22:** [GS1 2D perakende rehberi](https://ref.gs1.org/guidelines/2d-in-retail/1.0.0/) — QR ve Data Matrix seçenekleri ile GTIN/lot taşıma bağlamı.

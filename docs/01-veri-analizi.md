@@ -267,6 +267,8 @@ Doğrulama ekranında ayrı durumlar gösterilir: **beyan eden belli mi**, **imz
 
 ## 18. Kioskta bilgi katmanları
 
+30 Kasım uygulama kararı: sentetik demo QR kodu yalnız `FC-BIS-001-A` biçiminde parti kimliği taşır. Ürün içeriği, sağlık uyarıları, geçmiş ve kanıt QR içine gömülmez; yerel veri kaydından lot kimliğiyle getirilir. Demo kimliği GS1/GTIN değildir. Gerçek ürün etiketinde standart kimlik stratejisi ayrıca tasarlanacaktır.
+
 Bu, görsel tasarım değil bilgi önceliği önerisidir:
 
 1. Ürün ve lotun doğruluk durumu; varsa aktif geri çağırma ve seçilen içerik uyarıları.
@@ -312,10 +314,10 @@ Bu alanlar öneridir; gerçek LLM veya embedding seçimi yapılmadı.
 
 ## 21. Demo öncesinde netleştirilecekler
 
-- Hayalî bisküvi çeşitleri ve gösterilecek temel lot senaryoları hangileri olacak?
+- Üç hayalî bisküvi ve altı parti için hangi ek lot/olay senaryoları gösterilecek?
 - Sentetik veri setinin boyutu, sabit başlangıç durumu ve demo sıfırlama davranışı ne olacak?
 - Çalışma 2204-A mı 2204-B mi; hedef çağrı ve takvim hangisi?
-- Kiosk işletim sistemi, dokunmatik ekran, barkod okuyucu ve bağlantı koşulları neler?
+- Raspberry Pi işletim sistemi, webcam/dokunmatik model ve gerçek cihazdaki QR okuma koşulları neler?
 - Hangi kuruluş kendi imza anahtarını ve ileride kendi düğümünü yönetecek?
 - Sağlık kurallarının içerik incelemesini hangi nitelikte uzman yapabilecek?
 

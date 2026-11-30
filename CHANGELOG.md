@@ -1,5 +1,13 @@
 # Değişiklik günlüğü
 
+## 2026-11-30 — Yerel Python kiosk ve QR
+
+- Tarayıcıdaki kiosk sayfası ve statik web dosyaları kaldırıldı; Tkinter ile tam ekran yerel uygulama eklendi.
+- OpenCV webcam QR okuma, geçerli sentetik parti kimliğini çözme ve kameranın olmadığı durumda demo/elle giriş eklendi.
+- Altı sentetik parti için QR PNG üretim komutu eklendi. QR içindeki veri URL veya GS1 kodu değil parti kimliğidir.
+- Web kökü kaldırıldı; FastAPI gelecekteki mobil istemci için salt API olarak korundu.
+- Yerel veri ve QR testleri ile pencere akışı doğrulandı; gerçek Raspberry Pi/webcam donanımı bu ortamda test edilmedi.
+
 ## 2026-11-30 — FoodGraph ve GraphRAG analizi
 
 - Kullanıcının GraphRAG entegrasyonu gereksinimi kaydedildi; önceki sentetik demo, kiosk, Python önerisi ve blockchain kapsamı korundu.

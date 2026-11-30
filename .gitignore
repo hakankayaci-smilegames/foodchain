@@ -3,4 +3,5 @@ __pycache__/
 .pytest_cache/
 *.pyc
 data/*.sqlite3
+demo_qr/
 .env
