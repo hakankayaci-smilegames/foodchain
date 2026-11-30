@@ -1,6 +1,6 @@
 # Proje mimarisi ve araştırma tasarımı
 
-Tarih: 27 Kasım 2026 — sürüm 0.1 — araştırma önerisi.
+Tarih: 30 Kasım 2026 — sürüm 0.2 — araştırma önerisi.
 
 ## Amaç ve araştırma problemi
 
@@ -12,15 +12,17 @@ Araştırma sorusu önerisi: **Parti bazlı olay grafı, açıklanabilir içerik
 
 ## Kapsam
 
+Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayalî/sentetik olacak; başarı hedefi çalışan bir gösterim. Gerçek üretici, tarla, sensör veya laboratuvar entegrasyonu ön koşul değil. Bisküvi olumlu karşılanan ana örnek; varyantlar henüz seçilmedi.
+
 İlk prototip önerisi: bir ana ürün ailesi, sentetik ama tutarlı parti grafı, sınırlı yetkili kurum rolleri, ürün/lot QR okuma, içerik ve besin bilgisi, gerekçeli alerjen/gluten uyarısı, geri çağırma sorgusu, gerçek izinli ağda özet kaydı ve kurcalama deneyi. Soğuk zincir için küçük ikinci senaryo eklenebilir.
 
-İlk sürüm bütün Türkiye tedarik zincirini, bütün hastalıkları, klinik uygunluk kararlarını veya her üretici ERP entegrasyonunu kapsamaz. Gerçek üretici katılımı bulunmazsa sistem açıkça sentetik veri prototipi olarak raporlanır.
+İlk sürüm bütün Türkiye tedarik zincirini, bütün hastalıkları, klinik uygunluk kararlarını veya her üretici ERP entegrasyonunu kapsamaz. Sistem açıkça sentetik veri prototipi olarak raporlanır. Hayalî veriyle fiziksel ürün geçmişinin doğruluğu ölçülmez; yazılım akışı, sorgu doğruluğu ve kayıt bütünlüğü gösterilir.
 
 ## Çalışma paketleri
 
 | Paket | Çıktı | Tamamlanma ölçütü |
 |---|---|---|
-| WP1 Gereksinim ve kaynak | pilot ürün, veri sahibi listesi, literatür ve kaynak matrisi | veri edinimi ve araştırma kapsamı belli |
+| WP1 Gereksinim ve kaynak | örnek bisküvi varyantları, hayalî kurumlar, literatür ve kaynak matrisi | sentetik senaryo ve araştırma kapsamı belli |
 | WP2 Veri modeli | alan sözlüğü, parti/olay ilişkileri, sentetik senaryo seti | girdiden çıktıya ve geriye sorgu tutarlı |
 | WP3 Çekirdek prototip | yetkili veri girişi, okuma API'si, kayıt sürümleri | temel senaryolar uçtan uca çalışıyor |
 | WP4 Blockchain | izinli ağ, kayıt adaptörü, kanıt doğrulama | bekleyen/kesinleşen/değişmiş durumları ayrılıyor |
@@ -28,7 +30,7 @@ Araştırma sorusu önerisi: **Parti bazlı olay grafı, açıklanabilir içerik
 | WP6 Deneyler | karşılaştırmalar, saldırı/arıza testleri, ölçümler | tekrar üretilebilir ham sonuç ve analiz mevcut |
 | WP7 Rapor ve sergi | yöntem, sınırlılıklar, sonuçlar, sunum | iddialar ölçüm ve kaynaklara bağlı |
 
-Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve gerçek veri erişimi bilinmiyor. 2204-A resmî sayfasında 2026–2027 dönemi çağrısı bulunmaktadır; A/B seçimi kullanıcıdan henüz gelmedi. Başvuru koşulları ve öğrenci özgün katkısı güncel rehberle ayrıca kontrol edilir. [S11]
+Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve donanım bilinmiyor. 2204-A resmî sayfasında 2026–2027 dönemi çağrısı bulunmaktadır; A/B seçimi kullanıcıdan henüz gelmedi. Başvuru koşulları ve öğrenci özgün katkısı güncel rehberle ayrıca kontrol edilir. [S11]
 
 ## Ölçülebilir hipotezler ve deneyler
 
@@ -57,7 +59,7 @@ Sağlık kurallarının testi için beklenen sonuçlar geliştirme kodundan bağ
 
 | Risk | Etki | Yanıt |
 |---|---|---|
-| Gerçek veri bulunamaması | fiziksel zincir doğruluğu değerlendirilemez | sentetik kapsamı açıkla; küçük veri ortağı pilotu ara |
+| Sentetik verinin gerçek sanılması | fiziksel zincir doğruluğuna ilişkin yanlış iddia | demo ibaresi; kurgu kuruluşlar ve örnek raporlar; teknik ölçüm kapsamını açıkla |
 | Kapsamın büyümesi | bitmeyen prototip | P0 alan ve tek ana ürünle başla |
 | Blockchain'in yanlış yorumlanması | yanıltıcı güvenlik iddiası | beyan, bütünlük ve fiziksel doğruluğu ayrı göster |
 | Tıbbi aşırı iddia | yanlış kullanıcı kararı | açıklanabilir içerik uyarısı, uzman incelemesi, belirsizlik |

@@ -1,36 +1,38 @@
 # Yazılım mimarisi ve dil seçimi
 
-Tarih: 27 Kasım 2026 — sürüm 0.1 — **uygulanmamış mimari öneri**.
+Tarih: 30 Kasım 2026 — sürüm 0.2 — **uygulanmamış mimari öneri**.
 
 ## Dil kararı
 
-Ana uygulama dili olarak **TypeScript** seçilmesini öneriyorum. Kiosk arayüzü, API, veri sözleşmeleri ve açıklanabilir uyarı motoru aynı dilde geliştirilebilir. React için TypeScript desteği ve React Native'in TypeScript kullanımı resmî dokümantasyonda yer alır. [S7, S8] Bu tercih ekranların mobilde değişmeden çalışacağı anlamına gelmez; ortak kullanılabilecek kısım öncelikle veri tipleri, doğrulama ve alan kurallarıdır.
+30 Kasım güncellemesi: kullanıcı ürünlerin ve geçmişlerinin hayalî olacağını, çalışan bir gösterimin yeterli olduğunu belirtti. TypeScript'in karmaşık olabileceğini söyleyerek Python/Rust değerlendirmesini istedi. Güncel **asistan önerisi Python**; kullanıcı henüz kesin dil seçimi yapmadı. İlk TypeScript önerisi bu kapsam için geri çekilmiştir.
 
-| Seçenek | Bu projedeki avantaj | Maliyet / karar |
+| Seçenek | Bu prototipe etkisi | Değerlendirme |
 |---|---|---|
-| TypeScript + React + Node.js | kiosk web uygulaması, API ve mobil için ortak alan modeli | önerilen ana yığın; çalışma zamanında ayrıca veri doğrulama gerekir |
-| Dart + Flutter | kiosk ve mobilde ortak arayüz yaklaşımı | API ve zincir entegrasyonunda ilave ekosistem; mevcut web odaklı ihtiyaçta ilk seçim değil |
-| Python API + TypeScript UI | veri analizi/bilimsel deneylerde uygun | iki uygulama dili ve iki sözleşme yüzeyi; Python deney araçlarında sonradan kullanılabilir |
+| Python + FastAPI + HTML/CSS/JavaScript | sunucu, sentetik veri, parti ilişkileri ve deneyler Python'da; tarayıcı için küçük bir ayrı arayüz | önerilen; Rust/React derleme zinciri gerektirmeden gösterim hedeflenir |
+| Rust + web arayüzü | güçlü tip/bellek modeli, fakat ownership/borrowing ve ek entegrasyon bilgisi gerekir | mevcut demo hedefinde öğrenme maliyetini haklı çıkaran gereksinim yok [S13] |
+| TypeScript + React + Node.js | ileride mobil/web arasında ortak kod avantajı | geçerli alternatif; kullanıcı sadelik kaygısı nedeniyle ilk öneriden geri çekildi |
 
-Bu tablo projenin ihtiyaçlarına yönelik mühendislik değerlendirmesidir; performans kıyası yapılmış değildir. Bağımlılık sürümleri, işletim sistemi ve kiosk donanımı belirlendikten sonra desteklenen sürümlere sabitlenecektir. Şu anda paket kurulumu yapılmaz.
+Python'un bu proje için daha uygun olduğu bir mühendislik değerlendirmesidir; ekibin deneyimi henüz bilinmiyor ve dil performansı ölçülmedi. FastAPI Python ile API geliştirme ve veri doğrulamayı destekler. [S12] Tarayıcı arayüzü Python'a dönüşmez: HTML/CSS ve gerektiği kadar JavaScript kullanılacaktır. Karmaşık bir frontend çatısı ilk gösterim için şart değildir.
 
-## Önerilen bileşenler
+## Güncel bileşen önerisi
 
-- **Kiosk:** React + TypeScript, tarayıcı kiosk modunda web/PWA yaklaşımı. USB okuyucunun klavye gibi çalışması ilk donanım adayıdır; gerçek cihazla doğrulanır.
-- **API:** Node.js + TypeScript; modüler tek uygulama. NestJS yapılandırılmış modüller için adaydır. İlk sürüm mikroservislere bölünmez.
-- **Veritabanı:** PostgreSQL; parti ve olay ilişkileri, sürümlü reçeteler, yetkiler ve okunabilir sorgu projeksiyonları. İlk aşamada ayrı grafik veritabanı gerekmez.
-- **Dosyalar:** erişim kontrollü, S3 uyumlu nesne deposu; içerik özetleri ve sürümlü kanıt referansları.
-- **Uyarı motoru:** sürümlü deterministik kurallar; girdiye bağlı gerekçe; sağlık filtresi cihazda çalışır. Sunucu genel ürün gerçeklerini sağlar.
-- **Zincir adaptörü:** olay özeti gönderme, kesinleşme kontrolü, zincirden kanıt okuma; uygulama alan modelinden ayrılır.
-- **Arka plan işçisi:** outbox kayıtlarını zincire gönderir, tekrar dener ve projeksiyonu günceller. Aynı kaynak kodunda ayrı süreç olabilir.
-- **Üretici/denetçi paneli:** yetkili veri girişi, dosya ekleme, kabul/itiraz ve düzeltme. Kiosk herkese açık yazma aracı olmaz.
-- **Mobil:** ilk kiosk prototipinden sonra; PWA'nın mobil kullanımı veya React Native/Expo. Seçim cihaz gereksinimleriyle yapılır.
+- **Kiosk:** tarayıcı kiosk modunda HTML/CSS ve küçük JavaScript modülleri. Python sunucusu ekranları ve API'yi sunar. QR/lot girişi; fiziksel okuyucu yoksa elle kod girişi veya örnek kod seçimiyle aynı çözümleme akışı.
+- **Sunucu ve alan modeli:** Python + FastAPI; modüler tek uygulama. Sentetik veri üretimi, parti ilişkileri, kayıt doğrulama ve deneyler burada.
+- **Veritabanı:** tek makinede demo için SQLite adayı; çok düğümün aynı SQLite dosyasını paylaşması önerilmez. Çok kullanıcılı saha pilotunda PostgreSQL yeniden değerlendirilir.
+- **Dosyalar:** yalnız sentetik kanıtlar için yerel klasör; dış nesne deposu ilk demo ön koşulu değildir. Dosyalar açıkça örnek olarak işaretlenir.
+- **Uyarı motoru:** genel kural tanımları Python'da doğrulanır; sunucu kişiye özel sağlık filtresi almaz. Tarayıcı yalnız mevcut ürün gerçeklerini oturumdaki filtreyle eşleştirir. Ortak örnek testlerle sunucu/arayüz yorumları tutarlı tutulur.
+- **Zincir adaptörü:** Python'dan gerçek izinli ağa işlem gönderimi, kesinleşme ve özet karşılaştırma. EVM seçilirse web3.py adaydır. [S14]
+- **Arka plan işçisi:** outbox ve tekrar deneme; ayrı bir mesaj kuyruğu hizmeti ilk sürüm için şart değildir.
+- **Demo yönetimi:** hayalî üretici/taşıyıcı/market rolleri ve veriyi başlangıca döndürme. Kurumsal ERP veya gerçek belge entegrasyonu gerekmez.
+- **Mobil:** sonraki aşama; Python API korunabilir. İlk seçenek responsive web/PWA; yerel mobil arayüz ayrı karardır.
+
+Bağımlılık sürümleri uygulama sırasında sabitlenecek. Bu güncellemede paket kurulmadı veya uygulama kodu yazılmadı.
 
 ## Veri akışı
 
 1. Yetkili kuruluş bir olay ve kanıt referanslarını gönderir.
 2. API kimlik, rol, şema, miktar ve bağlantı kurallarını doğrular.
-3. Olay ve outbox tek PostgreSQL işlemiyle kaydedilir. Kayıt `pending_anchor` durumundadır.
+3. Olay ve outbox tek veritabanı işlemiyle kaydedilir. Kayıt `pending_anchor` durumundadır.
 4. İşçi, tanımlanmış kanonik içerikten hash üretir ve izinli ağa yazar.
 5. Zincir kesinleşmesi doğrulanınca işlem/blok referansı kayda bağlanır: `anchored`.
 6. Kiosk kodu çözer, yayımlanabilir ürün/lot görünümünü alır; kanıtın durumunu ve tazeliğini gösterir.
@@ -46,7 +48,7 @@ DB ile blockchain atomik tek işlem değildir. “Sunucuya kaydedildi”, “zin
 | Hyperledger Fabric | kurum kimliği, yetki ve özel veri paylaşımı yaklaşımı | sertifika, üyelik ve ağ işletimi daha karmaşık | kurumsal pilot alternatifi [S9] |
 | Besu izinli QBFT ağı | EVM ekosistemi, açık doğrulayıcı kümesi, küçük özet sözleşmesi | özetler ve metaveri ağ üyelerine görünür; anahtar/yetki işletimi gerekir | ilk gerçek blockchain prototipi için öneri [S10] |
 
-**Önerilen başlangıç:** Besu üzerinde dört doğrulayıcıyla izinli QBFT ağı; uygulama TypeScript, yalnız kayıt sözleşmesi için küçük bir Solidity katmanı. Solidity ihtiyacı dil seçimini geçersiz kılmaz; ana uygulama TypeScript kalır. Fabric seçilirse sözleşme/SDK dil ve sürüm uyumluluğu uygulamadan önce ayrıca doğrulanır.
+**Önerilen başlangıç:** Besu üzerinde dört doğrulayıcıyla izinli QBFT ağı; uygulama Python, yalnız kayıt sözleşmesi için küçük bir Solidity katmanı. Hazır ağ yazılımını Rust veya Python ile baştan yazmak gerekmez. Fabric seçilirse sözleşme/SDK dil ve sürüm uyumluluğu uygulamadan önce ayrıca doğrulanır.
 
 QBFT onaylı doğrulayıcılarla çalışır; resmî belge doğrulayıcıların üçte birinden fazlasının kaybında blok üretiminin durabileceğini belirtir. [S10] Dört düğümlü düzenekte tek düğüm arızası deneyi planlanır; sonuç ölçülmeden dayanıklılık iddiası yazılmaz.
 
@@ -92,4 +94,4 @@ Başlıca tehditler: üreticinin yanlış beyanı, operatör hesabının ele ge�
 
 ## Uygulama öncesi açık kararlar
 
-Pilot ürün ve veri ortağı; kiosk donanımı/işletim sistemi; ekip deneyimi; hedef çağrı; Besu veya Fabric seçiminin kullanıcı değerlendirmesi; kaynak belgelerin erişimi; uzman kural incelemesi; bağımlılık ve ağ sürümleri. Bu belgede hiçbir öneri kullanıcı tarafından onaylanmış gibi kaydedilmemiştir.
+Kesin dil seçimi; bisküvi varyantları; kiosk donanımı/işletim sistemi; ekip deneyimi; hedef çağrı; Besu veya Fabric seçiminin kullanıcı değerlendirmesi; sentetik belge ve veri seti kapsamı; uzman kural incelemesi; bağımlılık ve ağ sürümleri. Bu belgede hiçbir öneri kullanıcı tarafından onaylanmış gibi kaydedilmemiştir.

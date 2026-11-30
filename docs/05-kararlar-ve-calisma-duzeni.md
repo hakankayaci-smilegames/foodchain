@@ -1,6 +1,6 @@
 # Kararlar ve çalışma düzeni
 
-Tarih: 27 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecektir.
+Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecektir.
 
 ## Kullanıcının verdiği gereksinimler
 
@@ -14,19 +14,23 @@ Tarih: 27 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | R06 | Blockchain temel özellik | kullanıcı talebi; motor henüz seçilmedi |
 | R07 | Yazılım ve proje mimari belgeleri güncel kalacak | sürekli çalışma kuralı |
 | R08 | GitHub sık ve düzenli kullanılacak, yalnız main | sürekli çalışma kuralı; dal/worktree açılmaz |
-| R09 | Bu aşamada ayrıntılı veri analizi, yazılım daha sonra | bu turun kapsamı |
+| R09 | İlk aşamada ayrıntılı veri analizi, yazılım daha sonra | ilk analiz tamamlandı; uygulama başlamadı |
+| R10 | Ürünler ve geçmişler hayalî/sentetik, çalışan gösterim yeterli | kullanıcı netleştirmesi, 30 Kasım 2026 |
+| R11 | TypeScript karmaşıklığı nedeniyle Python/Rust değerlendirilsin | kullanıcı değerlendirme talebi; kesin dil seçimi değil |
 
 ## Teknik karar önerileri
 
 | ID | Öneri | Gerekçe | Durum |
 |---|---|---|---|
-| D01 | Ana dil TypeScript | kiosk/API/mobilde ortak alan modeli | asistan seçimi; henüz uygulanmadı |
+| D01 | Ana dil TypeScript | kiosk/API/mobilde ortak alan modeli | 30 Kasım: ilk öneri geri çekildi; yerine D08 önerildi |
 | D02 | Parti/olay grafı | karışım, bölünme ve geri çağırma | mimari öneri |
 | D03 | Tam veri zincir dışında, hash/kanıt zincirde | erişim, hacim ve düzeltme gereksinimleri | mimari öneri |
 | D04 | Besu QBFT, dört demo doğrulayıcı | gerçek izinli ağla ölçülebilir prototip | kullanıcı değerlendirmesine sunulan öneri |
 | D05 | Sağlık filtresi yalnız oturumda | ortak cihazda gereksiz sağlık verisi toplamamak | mimari öneri |
-| D06 | Bir ana ürün ve küçük ikinci senaryo | tamamlanabilir prototip kapsamı | kullanıcı ürünü henüz seçmedi |
+| D06 | Bir ana ürün ve küçük ikinci senaryo | tamamlanabilir prototip kapsamı | bisküvi kullanıcıca olumlu karşılandı; ikinci ürün isteğe bağlı |
 | D07 | Deterministik açıklanabilir kurallar | neden/kaynak gösterimi ve tekrar üretilebilirlik | mimari öneri |
+| D08 | Python + FastAPI + HTML/CSS/az JavaScript | sentetik çalışan demo ve geliştirmenin anlaşılabilirliği | 30 Kasım asistan önerisi; kullanıcı henüz kesinleştirmedi |
+| D09 | Tek makine demosunda SQLite ve yerel örnek belgeler | dış hizmet ve kurulum yükünü azaltmak | 30 Kasım asistan önerisi; blockchain ayrı bileşen kalır |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
@@ -53,4 +57,4 @@ Depo: `https://github.com/hakankayaci-smilegames/foodchain`.
 
 ## Şimdiki açık sorular
 
-En etkili ilk karar pilot üründür; veri toplama ve tüm senaryoları belirler. Sonraki kararlar A/B düzeyi, ekip deneyimi, süre, kiosk donanımı ve gerçek veri ortağıdır. Bunlar cevaplanana kadar belge önerileri kesin kullanıcı kararı sayılmaz.
+Ürünlerin sentetik olacağı kesinleşti; bisküvi uygun örnek olarak olumlu karşılandı. Açık kararlar kesin dil seçimi, örnek çeşitler, blockchain motoru, A/B düzeyi, ekip deneyimi, süre ve kiosk donanımıdır. Gerçek veri ortağı demo ön koşulu değildir. Bunlar cevaplanana kadar belge önerileri kesin kullanıcı kararı sayılmaz.

@@ -1,6 +1,8 @@
 # Gıda geçmişi: ayrıntılı veri analizi
 
-Tarih: 27 Kasım 2026 — sürüm 0.1 — analiz önerisi.
+Tarih: 30 Kasım 2026 — sürüm 0.2 — analiz önerisi.
+
+**Güncel kapsam:** kullanıcı ürünlerin ve geçmişlerinin hayalî/sentetik olacağını, çalışan bir gösterimin yeterli olduğunu netleştirdi. Bu katalog olası veri alanlarının referansıdır; demo için bütün alanlar veya gerçek üretici entegrasyonu gerekmez. Bisküvi olumlu karşılanan ana örnektir; Python güncel dil önerisidir, henüz kesinleşmedi.
 
 Bu katalog, tutulabilecek verilerin kapsamını tanımlar. Her alanın bütün ürünler için bulunabileceği veya toplanmasının zorunlu olduğu anlamına gelmez. Mevzuat yükümlülüğü listesi değildir. Kaynaklar [ayrı belgede](04-kaynaklar.md); aşağıdaki alan tasarımı projeye yönelik önerimizdir.
 
@@ -277,7 +279,7 @@ Bütün ayrıntıyı ilk ekrana yığmak yerine kullanıcı açtıkça ayrıntı
 
 ## 19. İlk prototip için veri senaryoları
 
-Öneri: ayrıntılı model için çok bileşenli **paketli bisküvi**; taşıma sensörü senaryosu için küçük bir **yoğurt** örneği. Bunlar kullanıcı tarafından seçilmiş ürünler değildir. Veri erişimi varsa gerçek tedarik zincirine göre değiştirilir.
+Öneri: ayrıntılı model için çok bileşenli **paketli bisküvi**; taşıma sensörü senaryosu için küçük bir **yoğurt** örneği. Bisküvi kullanıcı tarafından olumlu karşılandı. Yoğurt yalnız isteğe bağlı ikinci örnektir; demo için zorunlu değildir. Veriler hayalî kurum/lotlar ve açıkça örnek olarak işaretli belgelerle hazırlanacaktır.
 
 | Senaryo | Amaç | Beklenen davranış |
 |---|---|---|
@@ -296,10 +298,10 @@ Bütün ayrıntıyı ilk ekrana yığmak yerine kullanıcı açtıkça ayrıntı
 | Zincir kapalı/işlem bekliyor | kesinleşme ayrımı | doğrulandı rozeti verilmez |
 | Oturumun bitmesi | ortak cihaz mahremiyeti | önceki filtrenin izi sonraki kullanıcıya kalmaz |
 
-## 20. Saha öncesinde netleştirilecekler
+## 20. Demo öncesinde netleştirilecekler
 
-- Hangi ürün ve hangi üretici/tedarikçiyle veri alınabilecek?
-- Üretici verisi, sahada gözlem ve sentetik veri hangi oranlarda kullanılacak?
+- Hayalî bisküvi çeşitleri ve gösterilecek temel lot senaryoları hangileri olacak?
+- Sentetik veri setinin boyutu, sabit başlangıç durumu ve demo sıfırlama davranışı ne olacak?
 - Çalışma 2204-A mı 2204-B mi; hedef çağrı ve takvim hangisi?
 - Kiosk işletim sistemi, dokunmatik ekran, barkod okuyucu ve bağlantı koşulları neler?
 - Hangi kuruluş kendi imza anahtarını ve ileride kendi düğümünü yönetecek?

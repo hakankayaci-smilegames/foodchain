@@ -26,3 +26,11 @@ Erişim/inceleme tarihi: 27 Kasım 2026. Öncelik birincil kaynaklara verilmişt
 - Özgünlük için sistematik literatür ve önceki TÜBİTAK proje taraması ayrıca yapılacak. Bu inceleme teknik veri analizi için başlangıç araştırmasıdır.
 
 Kaynaklarda bulunan yetenekler ile projeye önerdiğimiz tasarım kararları ayrıdır. Veritabanı alanları, prototip sayıları, bileşen seçimi ve deney önerileri araştırma sonucunda hazırlanmış mühendislik önerileridir.
+
+## 30 Kasım 2026: dil değerlendirmesi kaynakları
+
+- **S12:** [FastAPI resmî dokümantasyonu](https://fastapi.tiangolo.com/) — Python API ve doğrulama yaklaşımı.
+- **S13:** [Rust Book: Ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html) — Rust'ın ownership/borrowing modeli; proje için öğrenme maliyeti değerlendirmesinin teknik bağlamı.
+- **S14:** [web3.py resmî dokümantasyonu](https://web3py.readthedocs.io/en/stable/) — Python'dan Ethereum işlemleri ve sözleşmelerle etkileşim; ağ/sürüm uyumluluğu henüz test edilmedi.
+
+Python önerisi hız karşılaştırması veya kullanıcının kesin seçimi değildir. Sentetik kapsam artık kullanıcı gereksinimidir; gerçek üretici, laboratuvar ve sensör verisi demo için gerekli değildir.

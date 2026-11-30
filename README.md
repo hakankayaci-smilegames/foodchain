@@ -2,7 +2,9 @@
 
 Market kioskunda okutulan ürün kodundan parti bazlı gıda geçmişine, içerik uyarılarına ve kayıt bütünlüğü kanıtlarına ulaşmayı hedefleyen TÜBİTAK 2204 prototipi.
 
-Durum: **araştırma ve mimari öneri**. Henüz uygulama, çalışan blockchain ağı, gerçek üretici entegrasyonu veya klinik doğrulama yoktur. İlk analiz tarihi: **27 Kasım 2026**.
+Durum: **araştırma ve mimari öneri**. Henüz uygulama, çalışan blockchain ağı, gerçek üretici entegrasyonu veya klinik doğrulama yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
+
+Ürünler ve üretim geçmişleri kullanıcı talebiyle hayalî/sentetik hazırlanacak; hedef çalışan bir kiosk demosudur. Bisküvi olumlu karşılanan örnek üründür. Güncel ana dil önerisi Python; TypeScript ilk öneri olarak geride bırakılmıştır. Dil henüz kullanıcı tarafından kesinleştirilmedi.
 
 ## Belgeler
 
