@@ -12,7 +12,7 @@ Araştırma sorusu önerisi: **Parti bazlı olay grafı, açıklanabilir içerik
 
 ## Kapsam
 
-Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayalî/sentetik olacak; başarı hedefi çalışan bir gösterim. Gerçek üretici, tarla, sensör veya laboratuvar entegrasyonu ön koşul değil. Bisküvi ana örnektir; üç hayalî varyant uygulandı. İlk hedef Raspberry Pi ve dokunmatik ekranda yerel Python GUI'dir.
+Kullanıcının netleştirdiği kapsam: ürünler ve üretim geçmişleri hayalî/sentetik olacak; başarı hedefi çalışan bir gösterim. Gerçek üretici, tarla, sensör veya laboratuvar entegrasyonu ön koşul değil. Bisküvi başlangıç örneğidir; üç hayalî varyant uygulandı ancak kullanıcı bu sayıyı yetersiz buldu. Sonraki paket birden çok ürün ailesi ve geniş ilişkili sentetik veri setidir. İlk hedef Raspberry Pi ve dokunmatik ekranda yerel Python GUI'dir.
 
 İlk prototip önerisi: bir ana ürün ailesi, sentetik ama tutarlı parti grafı, sınırlı yetkili kurum rolleri, ürün/lot QR okuma, içerik ve besin bilgisi, gerekçeli alerjen/gluten uyarısı, geri çağırma sorgusu, gerçek izinli ağda özet kaydı ve kurcalama deneyi. Soğuk zincir için küçük ikinci senaryo eklenebilir.
 
@@ -78,3 +78,7 @@ Koddan doğru ürün/lotu bulmak; kaynak ve etkilenen partileri referans senaryo
 ## İlk teslim durumu — 30 Kasım 2026
 
 WP2'nin sentetik parti grafı ve WP3/WP5'in okuma/kiosk kısmı ilk çalışan sürümde yer alır: üç hayalî bisküvi, altı nihai parti, içerik ve basit kaynak/taşıma geçmişi. 30 Kasım düzeltmesinde web arayüzü yerel Tkinter ile değiştirildi; QR kodları üretildi ve OpenCV ile görüntüden çözüldü. Bu sürüm bilimsel deney sonuçları üretmez. WP4 blockchain, WP5b GraphRAG ve deneyler sonraki teslimlerdir. Raspberry Pi webcam ve saha kullanımı doğrulanmadı.
+
+## Güncel çalışma önceliği
+
+Önce geniş ve tekrar üretilebilir sentetik veri/analiz senaryoları, ardından kiosk veri entegrasyonu ve kaynaklı AI açıklaması. İş paketi ve kabul ölçütleri [güncel durum belgesinde](09-guncel-durum-ve-sonraki-asama.md). Çok sayıda kopya ürün bilimsel katkı sayılmaz; farklı ilişki/eksik bilgi/risk senaryoları ve referans cevaplar gereklidir.

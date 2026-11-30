@@ -8,6 +8,8 @@ Durum: **yerel Python kiosk + veri/retrieval prototipi**. Yerel EVM geliştirme 
 
 FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik metin kanıtları sürümlenip SHA-256 manifestleriyle tutuluyor; `/api/retrieve` graf yollarını ilgili belge parçalarına bağlıyor. Bu uç henüz LLM çağırmıyor. Belge manifestleri yerel EVM ağına yönetim komutuyla kaydedilebilir.
 
+**Güncel öncelik:** Üç ürün başlangıç örneğidir. Sıradaki aşama çok markalı, çok ürünlü ve lot bazlı analiz senaryoları içeren geniş sentetik veri üretimidir. [Mevcut durum ve sonraki iş paketi](docs/09-guncel-durum-ve-sonraki-asama.md).
+
 ## Belgeler
 
 - [Ayrıntılı veri analizi ve veri sözlüğü](docs/01-veri-analizi.md)
@@ -16,6 +18,9 @@ FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik
 - [Kaynaklar ve doğrulama sınırları](docs/04-kaynaklar.md)
 - [Kararlar ve belge güncelleme düzeni](docs/05-kararlar-ve-calisma-duzeni.md)
 - [FoodGraph ve GraphRAG entegrasyon analizi](docs/06-foodgraph-ve-graphrag.md)
+- [Yerel blockchain](docs/07-yerel-blockchain.md)
+- [Başlangıç ürün kataloğu](docs/08-sentetik-urun-katalogu.md)
+- [Güncel durum ve sonraki aşama](docs/09-guncel-durum-ve-sonraki-asama.md)
 - [Değişiklik günlüğü](CHANGELOG.md)
 
 Çalışma kuralı: kullanıcının talebiyle yalnızca `main`; yeni dal/worktree oluşturulmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.

@@ -2,7 +2,7 @@
 
 Tarih: 30 Kasım 2026 — sürüm 0.2 — analiz önerisi.
 
-**Güncel kapsam:** kullanıcı ürünlerin ve geçmişlerinin hayalî/sentetik olacağını, çalışan bir gösterimin yeterli olduğunu netleştirdi. Bu katalog olası veri alanlarının referansıdır; demo için bütün alanlar veya gerçek üretici entegrasyonu gerekmez. Bisküvi olumlu karşılanan ana örnektir; Python güncel dil önerisidir, henüz kesinleşmedi.
+**Güncel kapsam:** kullanıcı ürünlerin ve geçmişlerinin hayalî/sentetik olacağını, çalışan bir gösterimin yeterli olduğunu netleştirdi. Bu katalog olası veri alanlarının referansıdır; demo için bütün alanlar veya gerçek üretici entegrasyonu gerekmez. Bisküvi olumlu karşılanan ana örnektir; Python seçilmiş ve uygulanmıştır. Üç ürün başlangıç setidir; geniş sentetik katalog sonraki önceliktir.
 
 Bu katalog, tutulabilecek verilerin kapsamını tanımlar. Her alanın bütün ürünler için bulunabileceği veya toplanmasının zorunlu olduğu anlamına gelmez. Mevzuat yükümlülüğü listesi değildir. Kaynaklar [ayrı belgede](04-kaynaklar.md); aşağıdaki alan tasarımı projeye yönelik önerimizdir.
 
@@ -323,3 +323,7 @@ Bu alanlar öneridir; gerçek LLM veya embedding seçimi yapılmadı.
 - Sağlık kurallarının içerik incelemesini hangi nitelikte uzman yapabilecek?
 
 Bu yanıtlar analizin hazırlanmasını engellemez; uygulama kapsamını ve doğrulama iddialarını belirler.
+
+## Geniş sentetik veri aşaması
+
+Ürün, reçete sürümü, parti, numune, analiz sonucu ve rapor sürümü birbirinden ayrılacak. Ölçek, üretici komutu, deterministik seed ve veri kabul ölçütleri [güncel iş paketinde](09-guncel-durum-ve-sonraki-asama.md) tanımlanır. Mevcut etiket besin beyanları ölçülmüş laboratuvar sonucu değildir.

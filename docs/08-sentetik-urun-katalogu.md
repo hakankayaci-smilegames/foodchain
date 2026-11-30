@@ -1,5 +1,7 @@
 # Sentetik ürün kataloğu
 
+**Durum:** Aşağıdaki üç ürün başlangıç setidir ve kullanıcı tarafından yetersiz bulunmuştur. Geniş katalog üretimi henüz yapılmadı; [sonraki aşama](09-guncel-durum-ve-sonraki-asama.md) önceliklidir.
+
 30 Kasım 2026. Katalog `data/demo.json` içinde tutulur. Marka ve kuruluş adları prototip için kurgulanmıştır; marka tescili/benzersizliği araştırılmamıştır. Ürün reçeteleri, tarihler, miktarlar ve besin değerleri sentetiktir.
 
 | Ürün kimliği | Marka | Ticari ad | Açık ürün tanımı | Paket |

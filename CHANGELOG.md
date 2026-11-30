@@ -94,3 +94,11 @@
 - Ürünlerde marka/seri, ambalaj, besin beyanı; altı partide üretim tarihi, TETT, hat ve tesis parti kodu modellendi.
 - Genel üretim/sevkiyat metinleri ürüne ve partiye özgü sentetik belgelerle değiştirildi; yeni belge sürümleri otomatik ankrajlanmaz.
 - Marka/kuruluş API'leri ve lot detayları eklendi. Eksik alerjen ve kısmi izlenebilirlik durumu açıkça korundu.
+
+## 2026-11-30 — Geniş sentetik veri aşaması ve sohbet devri
+
+- Üç ürünün yeterli olmadığı kullanıcı gereksinimi kaydedildi; başlangıç kataloğu ile hedef veri seti ayrıldı.
+- Güncel durum, teknik eksikler, kimlik/QR ölçek riskleri ve sonraki veri/analiz üretim paketi docs/09 belgesinde toplandı.
+- 8 marka/60 ürün/300 parti asistan çalışma önerisi olarak işaretlendi; henüz üretilmiş veri veya kullanıcı tarafından belirlenmiş sayılar değildir.
+- Veri analizi, proje kapsamı, karar kaydı, katalog ve README güncellendi. Sohbet devri OS geçici dizinindeki foodchain-handoff-2026-11-30.md dosyasına yazıldı.
+- Yalnız dokümantasyon değişti; testler yeniden çalıştırılmadı. Diff boşluk ve yerel belge bağlantı kontrolü yapıldı.

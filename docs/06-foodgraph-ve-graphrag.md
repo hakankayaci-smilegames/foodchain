@@ -241,3 +241,7 @@ Blockchain entegrasyonunda önce ağ seçimi gerekir (mevcut öneri Besu QBFT, F
 ### Yerel blockchain adımı tamamlandı
 
 30 Kasım 2026 devamında dış ağ erişimi gerektirmeyen tek düğümlü EVM geliştirme ağı eklendi. `AnchorProvider` portunun `LocalEVMProvider` uygulaması, immutable belge/sürüm sözleşmesi, zincirden doğrulama ve makbuz saklama hazırdır. OpenAI adaptörü hâlâ yoktur. Çok kurumlu Besu/Fabric ağı seçimi bu yerel prototipten ayrı karardır; mevcut kurulum bu seçimi kesinleştirmez. Ayrıntılar [yerel blockchain rehberindedir](07-yerel-blockchain.md).
+
+### Geniş katalog önceliği
+
+Bir sonraki teslim LLM bağlantısından önce geniş sentetik katalog ve referans kanıt/soru setidir. İş sırası [güncel durum belgesinde](09-guncel-durum-ve-sonraki-asama.md) tanımlanır. Büyük graf üzerinde yol sayısı/derinlik kesilmesi, yanlış lot, eski belge sürümü ve eksik analiz durumları değerlendirme setinde ayrı ölçülmelidir.

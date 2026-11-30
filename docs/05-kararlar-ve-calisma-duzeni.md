@@ -11,12 +11,12 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | R03 | Kod/göstergeyle gıda geçmişini sunma | kullanıcı talebi |
 | R04 | Tarladan fabrikaya, taşıma ve aracılara kadar ayrıntı | kullanıcı talebi |
 | R05 | Çölyak, diyabet vb. için uyarı bilgisi | kullanıcı talebi; klinik kapsam ayrıca belirlenir |
-| R06 | Blockchain temel özellik | kullanıcı talebi; motor henüz seçilmedi |
+| R06 | Blockchain temel özellik | yerel EVM uygulandı; çok kurumlu ağ motoru henüz seçilmedi |
 | R07 | Yazılım ve proje mimari belgeleri güncel kalacak | sürekli çalışma kuralı |
 | R08 | GitHub sık ve düzenli kullanılacak, yalnız main | sürekli çalışma kuralı; dal/worktree açılmaz |
-| R09 | İlk aşamada ayrıntılı veri analizi, yazılım daha sonra | ilk analiz tamamlandı; uygulama başlamadı |
+| R09 | İlk aşamada ayrıntılı veri analizi, yazılım daha sonra | ilk analiz ve çekirdek uygulama tamamlandı; geniş veri aşaması sırada |
 | R10 | Ürünler ve geçmişler hayalî/sentetik, çalışan gösterim yeterli | kullanıcı netleştirmesi, 30 Kasım 2026 |
-| R11 | TypeScript karmaşıklığı nedeniyle Python/Rust değerlendirilsin | kullanıcı değerlendirme talebi; kesin dil seçimi değil |
+| R11 | TypeScript karmaşıklığı nedeniyle Python/Rust değerlendirilsin | Python seçildi ve uygulandı; Rust geçişi planlanmadı |
 | R12 | Mevcut kapsam korunarak GraphRAG entegrasyonu | kullanıcı gereksinimi, 30 Kasım 2026 |
 | R13 | Ekip sohbetinin RAG/GraphRAG açıklaması incelensin | kullanıcının yapıştırdığı ilgili metin okundu; bağlantıdaki tüm asistan yanıtlarına erişilemedi |
 | R14 | Kiosk yerel Python GUI olacak; tarayıcı ekranı kullanılmayacak | kullanıcı düzeltmesi, 30 Kasım 2026; Tkinter uygulandı |
@@ -31,7 +31,7 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D03 | Tam veri zincir dışında, hash/kanıt zincirde | erişim, hacim ve düzeltme gereksinimleri | mimari öneri |
 | D04 | Besu QBFT, dört demo doğrulayıcı | gerçek izinli ağla ölçülebilir prototip | kullanıcı değerlendirmesine sunulan öneri |
 | D05 | Sağlık filtresi yalnız oturumda | ortak cihazda gereksiz sağlık verisi toplamamak | mimari öneri |
-| D06 | Bir ana ürün ve küçük ikinci senaryo | tamamlanabilir prototip kapsamı | bisküvi kullanıcıca olumlu karşılandı; ikinci ürün isteğe bağlı |
+| D06 | Bir ana ürün ve küçük ikinci senaryo | tamamlanabilir prototip kapsamı | başlangıç kapsamıydı; çok ürünlü geniş sentetik katalog talebiyle aşıldı |
 | D07 | Deterministik açıklanabilir kurallar | neden/kaynak gösterimi ve tekrar üretilebilirlik | mimari öneri |
 | D08 | Python + FastAPI + HTML/CSS/az JavaScript | ilk sentetik demo yaklaşımı | yerel GUI isteğiyle D13 tarafından değiştirildi |
 | D09 | Tek makine demosunda SQLite ve yerel örnek belgeler | dış hizmet ve kurulum yükünü azaltmak | 30 Kasım asistan önerisi; blockchain ayrı bileşen kalır |
@@ -68,7 +68,7 @@ Depo: `https://github.com/hakankayaci-smilegames/foodchain`.
 
 ## Şimdiki açık sorular
 
-Ürünler sentetiktir, bisküvi demo ürünüdür. Python ve yerel GUI uygulandı. Açık konular blockchain motoru, A/B düzeyi, ekip deneyimi, süre, gerçek Raspberry Pi kamera denemesi ve ileride gerçek ürün için GS1 kimlik stratejisidir. Gerçek veri ortağı demo ön koşulu değildir.
+Ürünler sentetiktir, bisküvi demo ürünüdür. Python ve yerel GUI uygulandı. Açık konular çok kurumlu blockchain motoru, A/B düzeyi, ekip deneyimi, süre, gerçek Raspberry Pi kamera denemesi ve ileride gerçek ürün için GS1 kimlik stratejisidir. Gerçek veri ortağı demo ön koşulu değildir.
 
 ## Uygulama kararı — 30 Kasım 2026
 
@@ -83,3 +83,9 @@ Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Kullan�
 Kullanıcı sonraki geliştirmede veri ve teknik mimariye öncelik verdi; görsel tasarım için dış katkıya açık olduğunu belirtti. Uygulanan dilimler: Pydantic risk sözleşmesi/etki hesabı, kanıt metinleri için append-only belge sürümü + SHA-256 manifesti, kanıt kapsamlı graf+leksik retrieval, LLM ve blockchain sağlayıcı portları. Kullanıcı gerçek API/zincir bağlantısı gereken noktaların önceden bildirilmesini istedi. LLM adımında gizli `OPENAI_API_KEY` ve model seçimi gerekir. Zincir adımında Besu/Fabric tercihi, RPC/chain, contract ABI/adresi ve işlem imzalayıcı anahtarı gerekir.
 
 Yerel blockchain için dış kurum bilgisi gerektirmeyen Ganache/EVM geliştirme ağı kuruldu. RPC, chain ID, sözleşme ve yayıncı hesabı yerel kurulumdan elde edildi. Bu kullanıcıya blockchain hesabı edinme yükümlülüğü getirmez; çok kurumlu ağ kararı ileride verilecek.
+
+## Geniş katalog ve devir — 30 Kasım 2026
+
+Kullanıcı üç ürünün yetmediğini, çok sayıda yaratıcı kurgusal marka/ürün ve ilişkili sentetik veri gerektiğini belirtti. Yeni öncelik büyük sentetik katalog, üretim/tedarik grafı ve lot bazlı analiz senaryolarıdır; yalnız üç adı değiştirmek yeterli teslim değildir. Mevcut ve sonraki aşamanın güncel kaydı [09-guncel-durum-ve-sonraki-asama.md](09-guncel-durum-ve-sonraki-asama.md) belgesidir. Asistanın ölçek önerisi 8 marka/60 ürün/en az 300 bitmiş partidir; kullanıcı bu sayıları belirlememiştir. Bu tur belge/devir çalışmasıdır, veri üretimi sonraki uygulama paketidir.
+
+Tasarımda büyük veri hacminin okunaklı sunulması önceliklidir; dış tasarım katkısı kabul edilebilir. Kullanıcının örnek gösterdiği akıllı kütüphane Python dosyası ve paylaştığı FoodGraph mimari görselleri önceki sohbet bağlamıdır. Görsellerdeki hedeflerin tamamı uygulanmış kabul edilmez. Kullanıcı teknik kararları öğrenebilir fakat blockchain erişim bilgilerini önceden bilmesi beklenmez; gerekli yerel kurulumları geliştirici yapar.

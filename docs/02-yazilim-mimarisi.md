@@ -125,3 +125,7 @@ Kütüphane örneğinden alınan görsel ilkeler koyu lacivert çalışma yüzey
 ### Katalog veri modeli
 
 Marka ve kuruluş kayıtları SQLite `records` görünümüne seed edilir; ürünler bu kimliklere başvurur. Besin beyanı ürün seviyesinde, üretim/hat/miktar bilgileri parti seviyesindedir. Katalog kapsamı ve sentetik veri sınırları [ürün kataloğu belgesinde](08-sentetik-urun-katalogu.md) tutulur. Laboratuvar ölçümleri ayrı bir sonraki modelleme işidir.
+
+### Sonraki veri ölçekleme paketi
+
+Güncel uygulama/eksikler ve katalog üretici mimarisinin iş sırası [güncel durum belgesinde](09-guncel-durum-ve-sonraki-asama.md) toplanmıştır. Ürün kimliğini lot metninden türetme, BIS-* QR kısıtları, küçük fixture seçimi ve tüm kataloğu kiosk düğmeleriyle gösterme yaklaşımı geniş veri entegrasyonundan önce ele alınmalıdır.
