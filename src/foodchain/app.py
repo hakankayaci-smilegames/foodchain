@@ -40,7 +40,7 @@ def connect() -> Iterator[sqlite3.Connection]:
 def seed():
     with connect() as con:
         con.execute('DELETE FROM records')
-        for kind in ('products', 'nodes', 'evidence', 'risk_cases'):
+        for kind in ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases'):
             for item in SEED[kind]:
                 con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (kind, item['id'], json.dumps(item, ensure_ascii=False)))
         for i, item in enumerate(SEED['edges']):
@@ -87,6 +87,16 @@ def products():
     return [dict(p, demo=True, code=p['id'] + '-A') for p in all_records('products')]
 
 
+@app.get('/api/brands')
+def brands():
+    return all_records('brands')
+
+
+@app.get('/api/organizations')
+def organizations():
+    return all_records('organizations')
+
+
 @app.post('/api/resolve')
 def resolve(payload: CodeInput):
     code = payload.code.strip().upper().removeprefix('FC-')
@@ -103,8 +113,10 @@ def lot(lot_id: str):
     product = one_record('products', lot_id.rsplit('-', 1)[0])
     if not node or node['type'] != 'finished_lot' or not product:
         raise HTTPException(404, 'Parti bulunamadı')
-    return dict(product, lot_id=lot_id, demo=True, serving_g=30,
-                carbs_per_serving_g=round(product['carbs_per_100g'] * .3, 1),
+    serving = product.get('serving_g', 30)
+    return dict(product, lot_id=lot_id, demo=True,
+                lot_details=node,
+                carbs_per_serving_g=round(product['carbs_per_100g'] * serving / 100, 1),
                 blockchain_status='henüz entegre edilmedi', graphrag_status='henüz entegre edilmedi')
 
 

@@ -87,3 +87,10 @@
 - Belge doğrulama API'si canlı zincir durumunu döndürüyor; bağlantı hatası `unavailable` olarak ayrılıyor.
 - EV-UN-01 özgün belgesi zincirde doğrulandı; farklı dosya `mismatch` verdi. Yetki ve üzerine yazma kontrolleri için canlı zincir testleri eklendi.
 - Tek düğümlü geliştirme ağıdır; çok kurumlu izinli ağ ve kiosk ekran bağlantısı henüz tamamlanmadı.
+
+## 2026-11-30 — Kurgusal markalar ve ürün kataloğu
+
+- Mivora Luniva, Mivora Kavrino ve Tanelio Pofira ticari ürünleri; Velnora üretici, Hasvera/Tanevra/Rotiva/Rafelya kuruluşları eklendi.
+- Ürünlerde marka/seri, ambalaj, besin beyanı; altı partide üretim tarihi, TETT, hat ve tesis parti kodu modellendi.
+- Genel üretim/sevkiyat metinleri ürüne ve partiye özgü sentetik belgelerle değiştirildi; yeni belge sürümleri otomatik ankrajlanmaz.
+- Marka/kuruluş API'leri ve lot detayları eklendi. Eksik alerjen ve kısmi izlenebilirlik durumu açıkça korundu.

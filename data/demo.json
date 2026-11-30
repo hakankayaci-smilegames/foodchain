@@ -2,43 +2,129 @@
   "products": [
     {
       "id": "BIS-001",
-      "name": "Sütlü Buğday Bisküvisi",
+      "name": "Mivora Luniva",
       "ingredients": [
         "buğday unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
         "süt tozu",
-        "şeker"
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
       ],
       "warnings": [
         "gluten",
         "süt"
       ],
-      "carbs_per_100g": 68
+      "carbs_per_100g": 68,
+      "brand_id": "BR-MIVORA",
+      "brand_name": "Mivora",
+      "series": "Luniva",
+      "product_description": "Süt tozlu buğday bisküvisi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 125,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 452,
+        "fat_g": 15,
+        "saturated_fat_g": 3.2,
+        "carbohydrate_g": 68,
+        "sugars_g": 22,
+        "fiber_g": 2.8,
+        "protein_g": 9.8,
+        "salt_g": 0.65
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed"
     },
     {
       "id": "BIS-002",
-      "name": "Fındıklı Kakaolu Bisküvi",
+      "name": "Mivora Kavrino",
       "ingredients": [
         "buğday unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
         "fındık",
-        "kakao"
+        "kakao tozu",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
       ],
       "warnings": [
         "gluten",
         "fındık"
       ],
-      "carbs_per_100g": 62
+      "carbs_per_100g": 62,
+      "brand_id": "BR-MIVORA",
+      "brand_name": "Mivora",
+      "series": "Kavrino",
+      "product_description": "Fındık parçacıklı kakaolu bisküvi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 110,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 475,
+        "fat_g": 21,
+        "saturated_fat_g": 4.5,
+        "carbohydrate_g": 62,
+        "sugars_g": 25,
+        "fiber_g": 5,
+        "protein_g": 7,
+        "salt_g": 0.52
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed"
     },
     {
       "id": "BIS-003",
-      "name": "Mısır–Pirinç Bisküvisi",
+      "name": "Tanelio Pofira",
       "ingredients": [
         "mısır unu",
-        "pirinç unu"
+        "pirinç unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
       ],
       "warnings": [
         "bilgi_yetersiz"
       ],
-      "carbs_per_100g": 74
+      "carbs_per_100g": 74,
+      "brand_id": "BR-TANELIO",
+      "brand_name": "Tanelio",
+      "series": "Pofira",
+      "product_description": "Mısır ve pirinç unlu çıtır bisküvi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 90,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 438,
+        "fat_g": 13,
+        "saturated_fat_g": 1.5,
+        "carbohydrate_g": 74,
+        "sugars_g": 14,
+        "fiber_g": 2,
+        "protein_g": 5.2,
+        "salt_g": 0.45
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "incomplete",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed"
     }
   ],
   "risk_cases": [
@@ -49,7 +135,9 @@
       "title": "Örnek hammadde incelemesi",
       "reason": "Sentetik senaryoda UN-01 un partisinin kalite incelemesine alındığı varsayılmıştır.",
       "status": "active",
-      "source_evidence_ids": ["EV-UN-01"],
+      "source_evidence_ids": [
+        "EV-UN-01"
+      ],
       "synthetic": true
     }
   ],
@@ -57,142 +145,217 @@
     {
       "id": "TARLA-01",
       "type": "farm",
-      "label": "Hayalî Konya buğday tarlası"
+      "label": "Hasvera Kooperatifi · Konya buğday parseli HV-42",
+      "synthetic": true,
+      "organization_id": "ORG-HASVERA"
     },
     {
       "id": "DEGIRMEN-01",
       "type": "facility",
-      "label": "Örnek Un Değirmeni"
+      "label": "Tanevra · Karatay Öğütme Tesisi",
+      "synthetic": true,
+      "organization_id": "ORG-TANEVRA"
     },
     {
       "id": "UN-01",
       "type": "ingredient_lot",
-      "label": "Buğday unu partisi UN-01"
+      "label": "Buğday unu partisi UN-01",
+      "synthetic": true
     },
     {
       "id": "SUT-01",
       "type": "ingredient_lot",
-      "label": "Süt tozu partisi SUT-01"
+      "label": "Süt tozu partisi SUT-01",
+      "synthetic": true
     },
     {
       "id": "FINDIK-01",
       "type": "ingredient_lot",
-      "label": "Fındık partisi FINDIK-01"
+      "label": "Fındık partisi FINDIK-01",
+      "synthetic": true
     },
     {
       "id": "MISIR-01",
       "type": "ingredient_lot",
-      "label": "Mısır unu MISIR-01"
+      "label": "Mısır unu MISIR-01",
+      "synthetic": true
     },
     {
       "id": "PIRINC-01",
       "type": "ingredient_lot",
-      "label": "Pirinç unu PIRINC-01"
+      "label": "Pirinç unu PIRINC-01",
+      "synthetic": true
     },
     {
       "id": "FAB-01",
       "type": "facility",
-      "label": "Örnek Bisküvi Fabrikası"
+      "label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "synthetic": true,
+      "organization_id": "ORG-VELNORA"
     },
     {
       "id": "BIS-001-A",
       "type": "finished_lot",
-      "label": "Sütlü bisküvi parti A"
+      "label": "Mivora Luniva · parti A",
+      "synthetic": true,
+      "product_id": "BIS-001",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-001-261116-A",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 2400
     },
     {
       "id": "BIS-001-B",
       "type": "finished_lot",
-      "label": "Sütlü bisküvi parti B"
+      "label": "Mivora Luniva · parti B",
+      "synthetic": true,
+      "product_id": "BIS-001",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-001-261117-B",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 1800
     },
     {
       "id": "BIS-002-A",
       "type": "finished_lot",
-      "label": "Fındıklı bisküvi parti A"
+      "label": "Mivora Kavrino · parti A",
+      "synthetic": true,
+      "product_id": "BIS-002",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-002-261116-A",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 2400
     },
     {
       "id": "BIS-002-B",
       "type": "finished_lot",
-      "label": "Fındıklı bisküvi parti B"
+      "label": "Mivora Kavrino · parti B",
+      "synthetic": true,
+      "product_id": "BIS-002",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-002-261117-B",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 1800
     },
     {
       "id": "BIS-003-A",
       "type": "finished_lot",
-      "label": "Mısır-pirinç bisküvi parti A"
+      "label": "Tanelio Pofira · parti A",
+      "synthetic": true,
+      "product_id": "BIS-003",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-003-261116-A",
+      "production_line_id": "VL-HAT-02",
+      "quantity_packs": 2400
     },
     {
       "id": "BIS-003-B",
       "type": "finished_lot",
-      "label": "Mısır-pirinç bisküvi parti B"
+      "label": "Tanelio Pofira · parti B",
+      "synthetic": true,
+      "product_id": "BIS-003",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-003-261117-B",
+      "production_line_id": "VL-HAT-02",
+      "quantity_packs": 1800
     },
     {
       "id": "TASIMA-01",
       "type": "transport",
-      "label": "Örnek Taşıma Firması"
+      "label": "Rotiva Lojistik · Konya dağıtım operasyonu",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "MARKET-01",
       "type": "market",
-      "label": "Örnek Market"
+      "label": "Rafelya · Selçuklu mağazası",
+      "synthetic": true,
+      "organization_id": "ORG-RAFELYA"
     },
     {
       "id": "URETIM-BIS-001-A",
       "type": "production",
-      "label": "Örnek üretim BIS-001-A"
+      "label": "Velnora · Mivora Luniva üretimi / A",
+      "synthetic": true
     },
     {
       "id": "URETIM-BIS-001-B",
       "type": "production",
-      "label": "Örnek üretim BIS-001-B"
+      "label": "Velnora · Mivora Luniva üretimi / B",
+      "synthetic": true
     },
     {
       "id": "URETIM-BIS-002-A",
       "type": "production",
-      "label": "Örnek üretim BIS-002-A"
+      "label": "Velnora · Mivora Kavrino üretimi / A",
+      "synthetic": true
     },
     {
       "id": "URETIM-BIS-002-B",
       "type": "production",
-      "label": "Örnek üretim BIS-002-B"
+      "label": "Velnora · Mivora Kavrino üretimi / B",
+      "synthetic": true
     },
     {
       "id": "URETIM-BIS-003-A",
       "type": "production",
-      "label": "Örnek üretim BIS-003-A"
+      "label": "Velnora · Tanelio Pofira üretimi / A",
+      "synthetic": true
     },
     {
       "id": "URETIM-BIS-003-B",
       "type": "production",
-      "label": "Örnek üretim BIS-003-B"
+      "label": "Velnora · Tanelio Pofira üretimi / B",
+      "synthetic": true
     },
     {
       "id": "SEVK-BIS-001-A",
       "type": "transport",
-      "label": "Örnek taşıma BIS-001-A"
+      "label": "Rotiva · Mivora Luniva sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "SEVK-BIS-001-B",
       "type": "transport",
-      "label": "Örnek taşıma BIS-001-B"
+      "label": "Rotiva · Mivora Luniva sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "SEVK-BIS-002-A",
       "type": "transport",
-      "label": "Örnek taşıma BIS-002-A"
+      "label": "Rotiva · Mivora Kavrino sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "SEVK-BIS-002-B",
       "type": "transport",
-      "label": "Örnek taşıma BIS-002-B"
+      "label": "Rotiva · Mivora Kavrino sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "SEVK-BIS-003-A",
       "type": "transport",
-      "label": "Örnek taşıma BIS-003-A"
+      "label": "Rotiva · Tanelio Pofira sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     },
     {
       "id": "SEVK-BIS-003-B",
       "type": "transport",
-      "label": "Örnek taşıma BIS-003-B"
+      "label": "Rotiva · Tanelio Pofira sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
     }
   ],
   "edges": [
@@ -428,68 +591,149 @@
   "evidence": [
     {
       "id": "EV-UN-01",
-      "title": "Örnek un kabul kaydı",
-      "body": "Sentetik demo belgesi. Konya buğdayı örnek değirmende işlenerek UN-01 partisine bağlanmıştır."
+      "title": "Tanevra · UN-01 hammadde kabul ve öğütme kaydı",
+      "body": "SENTETİK KAYIT. Hasvera Tarım Kooperatifi Konya HV-42 parselinden gelen buğday, Tanevra Karatay Öğütme Tesisi tarafından kabul edilerek UN-01 buğday unu partisiyle ilişkilendirilmiştir. Bu belge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir.",
+      "synthetic": true,
+      "issuer_id": "ORG-TANEVRA"
     },
     {
       "id": "EV-BIS-001-A",
-      "title": "Örnek işlem kaydı EV-BIS-001-A",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Mivora Luniva / BIS-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-01 hattında Mivora Luniva (Süt tozlu buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-001-A; tesis parti kodu: VL-001-261116-A; miktar: 2400 paket, paket başına 125 g. Grafla izlenen girdiler: UN-01, SUT-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-BIS-001-B",
-      "title": "Örnek işlem kaydı EV-BIS-001-B",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Mivora Luniva / BIS-001-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-01 hattında Mivora Luniva (Süt tozlu buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-001-B; tesis parti kodu: VL-001-261117-B; miktar: 1800 paket, paket başına 125 g. Grafla izlenen girdiler: UN-01, SUT-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-BIS-002-A",
-      "title": "Örnek işlem kaydı EV-BIS-002-A",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Mivora Kavrino / BIS-002-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-01 hattında Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretilmiştir. Bitmiş parti: BIS-002-A; tesis parti kodu: VL-002-261116-A; miktar: 2400 paket, paket başına 110 g. Grafla izlenen girdiler: UN-01, FINDIK-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-BIS-002-B",
-      "title": "Örnek işlem kaydı EV-BIS-002-B",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Mivora Kavrino / BIS-002-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-01 hattında Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretilmiştir. Bitmiş parti: BIS-002-B; tesis parti kodu: VL-002-261117-B; miktar: 1800 paket, paket başına 110 g. Grafla izlenen girdiler: UN-01, FINDIK-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-BIS-003-A",
-      "title": "Örnek işlem kaydı EV-BIS-003-A",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Tanelio Pofira / BIS-003-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-02 hattında Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretilmiştir. Bitmiş parti: BIS-003-A; tesis parti kodu: VL-003-261116-A; miktar: 2400 paket, paket başına 90 g. Grafla izlenen girdiler: MISIR-01, PIRINC-01. Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: incomplete. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-BIS-003-B",
-      "title": "Örnek işlem kaydı EV-BIS-003-B",
-      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Velnora · Tanelio Pofira / BIS-003-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-02 hattında Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretilmiştir. Bitmiş parti: BIS-003-B; tesis parti kodu: VL-003-261117-B; miktar: 1800 paket, paket başına 90 g. Grafla izlenen girdiler: MISIR-01, PIRINC-01. Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: incomplete. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
     },
     {
       "id": "EV-SEVK-BIS-001-A",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-001-A",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Mivora Luniva / BIS-001-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-001-A (VL-001-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Luniva; ambalaj: 125 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
     },
     {
       "id": "EV-SEVK-BIS-001-B",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-001-B",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Mivora Luniva / BIS-001-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-001-B (VL-001-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Luniva; ambalaj: 125 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
     },
     {
       "id": "EV-SEVK-BIS-002-A",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-002-A",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Mivora Kavrino / BIS-002-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-002-A (VL-002-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Kavrino; ambalaj: 110 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
     },
     {
       "id": "EV-SEVK-BIS-002-B",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-002-B",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Mivora Kavrino / BIS-002-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-002-B (VL-002-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Kavrino; ambalaj: 110 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
     },
     {
       "id": "EV-SEVK-BIS-003-A",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-003-A",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Tanelio Pofira / BIS-003-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-003-A (VL-003-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Tanelio Pofira; ambalaj: 90 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
     },
     {
       "id": "EV-SEVK-BIS-003-B",
-      "title": "Örnek işlem kaydı EV-SEVK-BIS-003-B",
-      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+      "title": "Rotiva · Tanelio Pofira / BIS-003-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-003-B (VL-003-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Tanelio Pofira; ambalaj: 90 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    }
+  ],
+  "dataset": {
+    "id": "foodatlas-fictional-catalog-v2",
+    "synthetic": true,
+    "description": "Eğitim ve prototip için kurgulanmış marka, kuruluş, ürün ve parti kayıtları. Gerçek ürün veya laboratuvar sonucu değildir.",
+    "traceability_scope": "partial_demo",
+    "untraced_materials_note": "Graf ana hammaddeleri kapsar; reçetedeki her yardımcı girdinin tedarik geçmişi henüz modellenmemiştir."
+  },
+  "brands": [
+    {
+      "id": "BR-MIVORA",
+      "name": "Mivora",
+      "owner_id": "ORG-VELNORA",
+      "tagline": "Fırından gelen küçük keşifler",
+      "synthetic": true
+    },
+    {
+      "id": "BR-TANELIO",
+      "name": "Tanelio",
+      "owner_id": "ORG-VELNORA",
+      "tagline": "Tanelerden doğan çıtırtı",
+      "synthetic": true
+    }
+  ],
+  "organizations": [
+    {
+      "id": "ORG-VELNORA",
+      "name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "role": "manufacturer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-HASVERA",
+      "name": "Hasvera Tarım Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-TANEVRA",
+      "name": "Tanevra Değirmencilik A.Ş.",
+      "role": "miller",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-ROTIVA",
+      "name": "Rotiva Lojistik A.Ş.",
+      "role": "carrier",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-RAFELYA",
+      "name": "Rafelya Marketçilik A.Ş.",
+      "role": "retailer",
+      "synthetic": true
     }
   ]
 }

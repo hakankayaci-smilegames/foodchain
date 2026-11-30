@@ -46,3 +46,5 @@ Mevcut API ayrıca `/api/risk-cases` ve `/api/risk-cases/DEMO-RISK-UN-01/impact`
 GraphRAG retrieval temeli API'de bulunur; LLM ile üretilmiş cevap henüz yoktur; yerel blockchain ankrajı ayrı yönetim komutuyla yapılır. Uygulama gerçek gıda güvenliği onayı vermez. Entegrasyon sınırları ve gerekli dış erişimler [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır.
 
 Yerel EVM geliştirme zinciri ve belge ankrajı uygulanmıştır. Kurulum, kayıt ve değiştirilmiş dosya karşılaştırması için [yerel blockchain rehberi](docs/07-yerel-blockchain.md) kullanılabilir. Bu ağ tek bilgisayarlık prototiptir; kiosk ekranının canlı doğrulama durumuna bağlanması henüz yapılmadı.
+
+Sentetik ürünler artık Mivora Luniva, Mivora Kavrino ve Tanelio Pofira adlarıyla modellenmiştir. Marka/kuruluş, ambalaj, besin beyanı ve parti kapsamı [ürün kataloğunda](docs/08-sentetik-urun-katalogu.md) açıklanır.

@@ -9,7 +9,7 @@ def test_products_and_trace():
     assert all(p['demo'] for p in products)
     lot = client.post('/api/resolve', json={'code': 'FC-BIS-001-A'}).json()['lot_id']
     detail = client.get(f'/api/lots/{lot}').json()
-    assert detail['name'] == 'Sütlü Buğday Bisküvisi'
+    assert detail['name'] == 'Mivora Luniva'
     assert 'gluten' in detail['warnings']
     trace = client.get(f'/api/lots/{lot}/trace?direction=backward').json()
     assert any(n['type'] == 'farm' for n in trace['nodes'])

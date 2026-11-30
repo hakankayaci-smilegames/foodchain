@@ -70,7 +70,7 @@ Prototipte asıl kayıt kaynağı SQLite kalır. NetworkX otorite veri deposu de
   "lot_id": "BIS-001-A",
   "question_type": "ingredient_origin",
   "status": "retrieved_only",
-  "facts": {"product_name": "Sütlü Buğday Bisküvisi"},
+  "facts": {"product_name": "Mivora Luniva"},
   "graph_paths": [["TARLA-01", "DEGIRMEN-01", "UN-01", "URETIM-BIS-001-A", "BIS-001-A"]],
   "evidence_ids": ["EV-UN-01"],
   "chunks": [{"document_id": "EV-UN-01", "version": 1, "sha256": "...", "text": "..."}],

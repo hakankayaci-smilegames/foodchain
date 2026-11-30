@@ -121,3 +121,7 @@ Kütüphane örneğinden alınan görsel ilkeler koyu lacivert çalışma yüzey
 ### Yerel zincir dilimi
 
 30 Kasım 2026 devamında `blockchain.py` LocalEVMProvider ve `chain_cli.py` yönetim komutları eklendi. Belge SHA-256 özetleri gerçek bir yerel EVM sözleşmesine yazılır; `/api/documents/{id}/verify` zincirden okur. Yukarıdaki “blockchain ağı yok” ifadeleri önceki dilimin durumudur; çok kurumlu üretim ağı hâlâ yoktur. Kurulum, güven sınırı ve geri kazanım [yerel blockchain rehberinde](07-yerel-blockchain.md) açıklanır.
+
+### Katalog veri modeli
+
+Marka ve kuruluş kayıtları SQLite `records` görünümüne seed edilir; ürünler bu kimliklere başvurur. Besin beyanı ürün seviyesinde, üretim/hat/miktar bilgileri parti seviyesindedir. Katalog kapsamı ve sentetik veri sınırları [ürün kataloğu belgesinde](08-sentetik-urun-katalogu.md) tutulur. Laboratuvar ölçümleri ayrı bir sonraki modelleme işidir.

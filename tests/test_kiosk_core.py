@@ -12,7 +12,7 @@ def test_qr_payload_accepts_only_demo_lot_identifiers():
 
 def test_native_passport_uses_existing_lot_graph_and_sources():
     passport = load_passport('FC-BIS-001-A')
-    assert passport['product']['name'] == 'Sütlü Buğday Bisküvisi'
+    assert passport['product']['name'] == 'Mivora Luniva'
     assert passport['lot_id'] == 'BIS-001-A'
     assert 'UN-01' in {node['id'] for node in passport['history']}
     assert 'SEVK-BIS-001-A' in {node['id'] for node in passport['history']}
