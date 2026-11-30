@@ -27,6 +27,64 @@ GraphRAG yöntem ailesi ile Microsoft'un `graphrag` paketi aynı tercih değildi
 
 ## 3. Bileşen sorumlulukları
 
+### Depodaki gerçek teknik başlangıç noktası (30 Kasım 2026)
+
+Şu an çalışan kodda ayrı `foodgraph` paketi veya GraphRAG servisi yok. `app.py` açılışta `data/demo.json` içeriğini SQLite'taki tek `records(kind,id,payload)` tablosuna yazar; `graph()` bu kayıtları her çağrıda NetworkX `MultiDiGraph` nesnesine dönüştürür. `/api/lots/{id}/trace` `ancestors`/`descendants` ile erişilebilir lot/olay altgrafını döndürür. Kenarlarda `source_id` bulunması zorunludur; kanıt `evidence` tablosundan yüklenir. `kiosk_core.load_passport` bu API fonksiyonlarını aynı süreçte çağırır, geriye/ileri izleri birleştirir ve topolojik sıraya koyar.
+
+Bu, ilişki tabanlı iz sürmenin çalışan bir demosudur. Aşağıdakiler henüz yoktur: ilişkisel alan şeması/foreign key doğrulaması, grafın kalıcı depolanması, belge chunk tablosu veya indeks, embedding/vector search, soru yönlendirici, GraphRAG retrieval/cevap orkestrasyonu, LLM adaptörü, atıf doğrulaması ve blockchain doğrulayıcı. Dolayısıyla mevcut kioskta GraphRAG durumu doğru biçimde “henüz entegre edilmedi”dir. Bu bölümdeki hedef mimari mevcut uygulamanın özelliği gibi sunulamaz.
+
+İlk teknik ilerleme için ağır bir graf veritabanı eklemek yerine aşağıdaki sınırları ayrı Python modüllerine ayırmak önerilir:
+
+```text
+data/demo.json
+    └─ ingestion + schema validation
+        └─ canonical SQLite records/events/evidence
+            ├─ TraceRepository → parameterized SQL / NetworkX query view
+            ├─ EvidenceRepository → versioned documents/chunks
+            └─ integrity adapter → hash receipts (later: blockchain)
+                    ↓
+             GraphRAG query service
+                ├─ typed question plan
+                ├─ deterministic graph traversal
+                ├─ scoped lexical/vector retrieval
+                ├─ evidence packet with record IDs and paths
+                └─ answer adapter (later LLM) + attribution validation
+                    ↓
+           API contract → PySide kiosk / future mobile client
+```
+
+Prototipte asıl kayıt kaynağı SQLite kalır. NetworkX otorite veri deposu değil, yeniden üretilebilen türetilmiş sorgu görünümüdür. İndeks ve cevapların tam veri görüntüsüne bağlanabilmesi için kaynak veri sürümü ve graf oluşturma sürümü kaydedilmelidir.
+
+#### GraphRAG istek/yanıt sınırı
+
+İlk API sınırı önerisi: `{lot_id, question_type, question, locale}` alanlarıyla `POST /api/ask`. Çalıştırılabilir serbest sorgu metni kabul edilmez. `question_type`; `ingredient_origin`, `why_warning`, `shared_line` veya `recall_impact` gibi kapalı bir enum olur ve servis bunu gözden geçirilmiş graf izleme şablonuna dönüştürür. Yanıtın biçimi sabit ve yapısal tutulur:
+
+```json
+{
+  "answer": "Bu partide kullanılan un, örnek Konya tarlasından gelen UN-01 kaydıyla ilişkilidir.",
+  "status": "structured_only",
+  "claims": [{"text": "Un kaydı UN-01 ile ilişkilidir", "support_ids": ["EV-UN-01"]}],
+  "graph_paths": [["TARLA-01", "DEGIRMEN-01", "UN-01", "URETIM-BIS-001-A", "BIS-001-A"]],
+  "evidence": [{"id": "EV-UN-01", "document_id": "EV-UN-01", "chunk_id": null}],
+  "missing": [],
+  "snapshot_id": "demo-v1"
+}
+```
+
+`structured_only`, LLM üretimi içermeyen deterministik uygulama çıktısı demektir. İleride `generated` yalnızca cevap adaptörü tamamlandığında ve her olgusal iddia çözülebilir kanıt/graf yolu referansı taşıdığında döndürülmelidir. `insufficient_evidence`, `conflict` ve `stale_index` ayrı sonuçlardır. Kaynak kimliğinin bulunması tek başına yeterli değildir; iddia kaynağın içeriği ve kapsamıyla desteklenmelidir.
+
+#### Retrieval öncesinde uygulanacak veri değişmezleri
+
+- Her düğüm ve kenarın sabit kimliği ve şema sürümü olur; kenar uçları mevcut düğümlere bağlanır.
+- Her iş ilişkisi kaynak olay/kanıt kaydına çözülür. Kaydın ilişkisi beyan, ölçüm, çıkarım veya sentetik olarak işaretlenir.
+- Parti dönüşüm olaylarında biliniyorsa girdi/çıktı miktarı ve birimi açıkça tutulur; miktar görsel graf yolundan tahmin edilmez.
+- Zamansal kenarlar geçerlilik zamanlarını taşır; düzeltme ve eski kaydın yerini alma geçmişi silerek değil yeni kayıtla tutulur.
+- Fiziksel muhafaza, yasal sahiplik, üretim dönüşümü ve belge desteği ayrı ilişki türleridir.
+- Graf gezintisi döngü güvenli ve sorgu türü, derinlik, parti, zaman ve erişim kapsamıyla sınırlı olur.
+- Vektör/kelime araması açıklayıcı metni daraltabilir; geri çağırmadan etkilenen tüm partileri bulma işini üstlenemez.
+
+Bunlar uygulanması gereken teknik kurallardır; `data/demo.json` veya mevcut genel amaçlı `records` tablosu tarafından bugün garanti edilmez.
+
 | Bileşen | Sorumluluk |
 |---|---|
 | Ana veri deposu | sürümlü ürün/lot/olay ve belgeleri saklamak; otorite kayıt kaynağı |
