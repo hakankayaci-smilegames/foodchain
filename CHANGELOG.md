@@ -1,5 +1,12 @@
 # Değişiklik günlüğü
 
+## 2026-11-30 — Kiosk görsel referansı ve bilgi katmanları
+
+- Kullanıcının akıllı kütüphane Python örneği tasarım referansı olarak incelendi; uygulama talimatları ve kütüphane donanım mantığı FoodChain'e taşınmadı.
+- Kiosk açılışında koyu lacivert yüzey, merkezî tarama görevi ve büyük mavi dokunmatik kontroller kullanıldı.
+- Ürün verisi üç sekmeye ayrıldı: özet, üretim/taşıma geçmişi ve kaynak kayıtları. Geçmiş teknik kimlikleri yerine açıklayıcı adım metinleri kullanır.
+- FoodGraph ve veri sözleşmeleri korunmuştur. PySide6 kurulumu büyük ek paket indirmesinde DNS hatası verdiğinden mevcut yerel Tkinter GUI kullanıldı.
+
 ## 2026-11-30 — Yerel Python kiosk ve QR
 
 - Tarayıcıdaki kiosk sayfası ve statik web dosyaları kaldırıldı; Tkinter ile tam ekran yerel uygulama eklendi.

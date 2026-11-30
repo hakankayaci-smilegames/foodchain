@@ -111,3 +111,7 @@ Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uyguland�
 ## Kiosk donanımı ve giriş kararı — 30 Kasım 2026
 
 Kullanıcıda Raspberry Pi, webcam ve dokunmatik ekran vardır. **Prototip tarama kararı:** standart QR taşıyıcısı + uygulamaya ait sentetik parti kimliği (`FC-BIS-001-A`). Özel bir görsel kod sistemi geliştirilmez. Tkinter uygulaması OpenCV ile webcam görüntüsünü alır, QR'ı çözer, yalnız bilinen parti kimliklerini kabul eder ve FoodGraph/SQLite verisini açar. Aynı kodlar `python -m foodchain.qr` ile PNG olarak üretilebilir. Bu demo kodları GS1 standardına uygun ticari ürün kimliği sayılmaz. GS1 Digital Link gerçek ürün için GTIN ve lot alanlarını taşıyabilen bir sonraki tasarım adayıdır. [S21] QR kopyalanabilir; yalnız başına özgünlük ya da blockchain doğrulaması sağlamaz. Webcamin Raspberry Pi üzerinde okuma hızı ve ışık koşulları henüz ölçülmedi.
+
+### Kioskta yüksek hacimli verinin sunumu
+
+Kütüphane örneğinden alınan görsel ilkeler koyu lacivert çalışma yüzeyi, merkezî ana görev ve büyük mavi dokunmatik kontrollerdir. Kiosk içeriği okunabilirlik için aşamalıdır: **Ürün özeti** ilk görünümde içerik, uyarılar ve besin bilgisini gösterir; **Üretim ve taşıma** kronolojik tedarik adımlarını kullanıcı dilinde açıklar; **Kaynak kayıtları** dayanak metinleri ayrı listeler. Ham düğüm kimlikleri ve kaynak ID'leri ana akışta gösterilmez. Böylece ayrıntı kaybolmadan ilk ekranın yükü azaltılır. Bu sunum katmanı aynı `load_passport` sonucu ve FoodGraph verisini kullanır; veri şeması değişmez.

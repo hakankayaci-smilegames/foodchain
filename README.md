@@ -29,7 +29,7 @@ uv sync --python 3.12
 uv run python -m foodchain.kiosk
 ```
 
-Tkinter Linux kurulumunda yoksa Raspberry Pi OS üzerinde `sudo apt install python3-tk` gerekir. Pencereli geliştirme için `uv run python -m foodchain.kiosk --windowed`; farklı webcam için `--camera 1` kullanın. Varsayılan tam ekrandır. Ekran doğrudan canlı kamera ile QR okutma görevini açar. Kamera yoksa üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi parti kodunu elle girin. Kiosk içerik uyarıları, karbonhidrat, üretim ve taşıma geçmişi ile örnek kaynak kayıtlarını gösterir.
+Tkinter Linux kurulumunda yoksa Raspberry Pi OS üzerinde `sudo apt install python3-tk` gerekir. Pencereli geliştirme için `uv run python -m foodchain.kiosk --windowed`; farklı webcam için `--camera 1` kullanın. Varsayılan tam ekrandır. Koyu mavi tarama ekranında kamera ve büyük dokunmatik ürün kontrolleri bulunur. Kamera yoksa üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi parti kodunu elle girin. Ürün ekranı bilgiyi üç sekmeye ayırır: **Ürün özeti**, **Üretim ve taşıma**, **Kaynak kayıtları**. Teknik düğüm kimliklerini kullanıcıya göstermeden anlaşılır aşama başlıklarıyla geçmişi sunar.
 
 Demo QR görsellerini üretmek için:
 
