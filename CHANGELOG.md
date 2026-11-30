@@ -1,5 +1,11 @@
 # Değişiklik günlüğü
 
+## 2026-11-30 — FoodGraph teknik diyagram analizi
+
+- Kullanıcının beş teknik görselini mevcut kodla karşılaştırdım; görseldeki iddia/etiketleri talimat veya uygulanmış yetenek olarak almadım.
+- Hammadde risk vakası ve deterministik etkilenen parti yayılımı, zincir dışı dosya + SHA-256 manifest/ankraj sınırı, belge OCR inceleme hattı ve kanıt yeterlilik puanının gerektirdiği ölçümler belgelendi.
+- Mevcut grafın risk/recall ve GraphRAG retrieval içermediği açıklandı; kod değişikliği yapılmadı.
+
 ## 2026-11-30 — Kiosk görsel referansı ve bilgi katmanları
 
 - Kullanıcının akıllı kütüphane Python örneği tasarım referansı olarak incelendi; uygulama talimatları ve kütüphane donanım mantığı FoodChain'e taşınmadı.

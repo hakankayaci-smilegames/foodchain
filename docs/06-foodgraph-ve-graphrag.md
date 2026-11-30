@@ -10,6 +10,8 @@ Metinde ürün, hammadde, üretici, tesis, alerjen ve parti ilişkileriyle deste
 
 Korunan gereksinimler: TÜBİTAK prototipi, hayalî ürün/üretim geçmişi, kiosk önceliği, sonradan mobil, bisküvi örneği, gerçek çalışan blockchain doğrulaması ve yalnız main üzerinde GitHub. Python güncel öneridir; henüz kullanıcının kesin dil kararı değildir. Ekip metnindeki 30 ürün bir ölçek örneğidir; bu sohbetin kesin teslim sayısı yapılmaz.
 
+Kullanıcının 30 Kasım'da sağladığı beş mimari görsel bu sürümde tasarım girdisi olarak incelendi. Görsel içindeki ürün/özellik adları ve iddialar kullanıcı tarafından onaylanmış teknik gerçek sayılmaz. “GIDA360” ürün adı/karar motoru etiketi, üç blok şeması, yüzde/puan tabanlı güven skoru ve multimodal GraphRAG görseldeki öneri düzeyindedir; bu depoda uygulanmış özellik değildir.
+
 ## 2. Metinden alınan ve netleştirilen fikirler
 
 | Metindeki fikir | Projedeki karşılığı / sınırı |
@@ -84,6 +86,47 @@ Prototipte asıl kayıt kaynağı SQLite kalır. NetworkX otorite veri deposu de
 - Vektör/kelime araması açıklayıcı metni daraltabilir; geri çağırmadan etkilenen tüm partileri bulma işini üstlenemez.
 
 Bunlar uygulanması gereken teknik kurallardır; `data/demo.json` veya mevcut genel amaçlı `records` tablosu tarafından bugün garanti edilmez.
+
+### Görsel mimarilerden alınan teknik gereksinimler
+
+Görsellerin uygulanabilir kısımları aşağıdaki gibi daraltıldı:
+
+| Görseldeki yapı | Teknik yorumu | Mevcut durum |
+|---|---|---|
+| Hammadde → üretim → lojistik → satış | yaşam döngüsünde kaynağı ve kapsamı belli iş olayları | seed grafında kısmi; ayrıntılı olay/taşıma ölçümü yok |
+| Ortak gıda veri standardı | aynı sürümlü olay ve referans şemasıyla farklı katılımcıların kayıt girmesi | henüz şema doğrulama ve sürüm yükseltme yok |
+| Dosya deposu + SHA-256 + zincir | özgün dosyayı erişim kontrollü zincir dışı sakla; kanonik manifest ve hash'ini zincire sabitle | henüz dosya yükleme veya zincir yok |
+| Hammadde riskinin çıktılara yayılması | lot/event grafında ileri yönlü erişim; parti ve sevkiyat kapsamıyla etkilenenleri listele | ileri izleme altyapısı var; RiskCase/Recall ve uyarı durumu yok |
+| Vektör deposu + bilgi grafı → GraphRAG | semantik belge getirme ile deterministik lot/olay graf sorgularını aynı kanıt paketinde birleştir | ikisi de yok; NetworkX graf görünümü mevcut |
+| Görsel/PDF kayıtları | belge alım hattı: dosya kabulü, MIME/boyut, OCR/çıkarım, insan onayı, kaynak kapsamı, chunk ve hash | yok; belge OCR/vision sonucu ilişkiyi kendiliğinden kanonik graf kenarı yapmamalı |
+| Kişiye özel alerjen uyarısı | ürün/lot bilgisi ile kullanıcı tarafından geçici seçilen kaçınılacak içerikleri yerelde eşleştir | henüz yok; profile/sağlık verisini zincire veya LLM'e göndermemeli |
+
+#### Risk vakası / geri çağırma veri sözleşmesi
+
+Hammadde veya ürünle ilgili risk, lot grafının üzerine yazılan bir renk/flag değildir; ayrı kimliği ve yaşam döngüsü olan `RiskCase` kaydıdır. Asgari alan önerisi:
+
+```text
+RiskCase(
+  id, subject_lot_id, hazard_code, reason, status,
+  detected_at, effective_from, effective_until?,
+  source_evidence_ids[], rule_version?, created_by, synthetic
+)
+RiskImpact(case_id, affected_lot_id, path_edge_ids[], impact_kind, computed_at, graph_snapshot_id)
+```
+
+Etkilenen lotlar NetworkX/SQL ileri traversalıyla hesaplanır; arama tam kapsamlı olmalıdır, vektör top-k kullanılamaz. Sonuç; hangi hammadde lotundan hangi üretim olayları ve ürün lotlarına gidildiğini, son market/sevkiyat düğümlerini ve her kenarın kanıtını içerir. Kayıt değişince etki listesi yeniden hesaplanır ve `graph_snapshot_id` yenilenir. Market kioskuna yayımlanan durum yalnız etkin, kanıt kapsamı belli ve sürümü güncel bir vaka için gösterilir.
+
+Bu mekanizma bir gıdanın klinik olarak tehlikeli olduğunu otomatik saptamaz. `hazard_code` ve `status` yetkili demo kayıt girdisidir; sistem yalnız kayıtlı olaylara göre etki alanını hesaplar. Görseldeki “3 ürün partisi etkileniyor” gibi sayılar ancak graf sorgusundan elde edildiğinde gösterilmelidir.
+
+#### Belge bütünlüğü ve blockchain manifesti
+
+Dosyanın kendisi ve kişisel/ticari içeriği zincire yazılmaz. Zincir dışı belge deposundaki her immutable belge sürümü için kanonik manifest hazırlanır: `document_id`, `version`, `sha256`, MIME türü, byte uzunluğu, erişim sınıfı, yükleyen kuruluş, alım zamanı ve ilişkili event/lot kimlikleri. Zincire `document_id + version + sha256 + schema_version + issuer_key_id` bağlanır; zincir makbuzu `chain_id`, transaction hash, block number ve confirmation status taşır. Doğrulayıcı dosyanın tekrar hesaplanan SHA-256 özetini ankrajla karşılaştırır.
+
+Hash eşleşmesi “dosya ankrajdan beri değişmedi” der; belgenin doğru, resmi veya kaydın fiziksel dünyada gerçekleşmiş olduğunu kanıtlamaz. Aynı belgede düzeltme yapılırsa önceki hash saklanır, yeni sürüm ve düzeltme bağlantısı eklenir. Ekranda `bekliyor / sabitlendi / uyuşmazlık / doğrulanamadı` durumları ayrılır; genel “güven puanı”na indirgenmez.
+
+### Görseldeki risk skoru ve uygunluk puanının sınırı
+
+Grafiklerdeki dairesel “kanıt yeterliliği” puanı veya sayısal güven puanı için ağırlık, kalibrasyon veri seti, eşik, yanlış pozitif/negatif ölçümü ve uzman onayı sunulmadı. Bu yüzden ilk teknik sürümde puan üretmek yerine kanıt envanteri ve durumları ayrı gösterilir: gerekli kaynak mevcut mu, güncel mi, kapsamla eşleşiyor mu, hash doğrulandı mı, ilişkili beyan/ölçüm mü, çelişki var mı. İleride tek skor araştırılacaksa ağırlıklar ve test kümesi önceden tanımlanmalı, belirsizlik ve başarısız örnekler raporlanmalıdır.
 
 | Bileşen | Sorumluluk |
 |---|---|
