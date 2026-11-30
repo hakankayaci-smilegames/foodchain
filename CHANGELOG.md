@@ -22,3 +22,10 @@
 - Proje kapsamı, deneyler, başarı ölçütleri ve main üzerinde GitHub çalışma düzeni belgelendi.
 - Birincil kaynaklar araştırıldı; erişilemeyen rehber PDF'si ve henüz doğrulanmayan iddialar kaydedildi.
 - Uygulama kodu, bağımlılık veya çalışan ağ oluşturulmadı. Çalıştırılabilir ürün testi bu aşamada uygulanamaz.
+
+## 2026-11-30 — İlk çalışan kiosk ve FoodGraph çekirdeği
+
+- Python/FastAPI, SQLite ve NetworkX ile üç sentetik bisküvi ve altı nihai parti için kod çözme ve izleme API'si eklendi.
+- Türkçe kiosk ekranı, içerik uyarıları, parti geçmişi, taşıma ve örnek kaynak erişimi eklendi.
+- GraphRAG/OpenAI ve blockchain sonraki aşama olarak belgelendi; arayüzde henüz entegre edilmedi durumu görünür.
+- API ve graf davranışı pytest ile doğrulandı. Gerçek okuyucu donanımı, mobil cihaz ve blockchain ağı test edilmedi.

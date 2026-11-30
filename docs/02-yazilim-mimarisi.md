@@ -103,3 +103,7 @@ Başlıca tehditler: üreticinin yanlış beyanı, operatör hesabının ele ge�
 ## Uygulama öncesi açık kararlar
 
 Kesin dil seçimi; bisküvi varyantları; kiosk donanımı/işletim sistemi; ekip deneyimi; hedef çağrı; Besu veya Fabric seçiminin kullanıcı değerlendirmesi; sentetik belge ve veri seti kapsamı; uzman kural incelemesi; bağımlılık ve ağ sürümleri. Bu belgede hiçbir öneri kullanıcı tarafından onaylanmış gibi kaydedilmemiştir.
+
+## İlk uygulama durumu — 30 Kasım 2026
+
+Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uygulandı. `data/demo.json` başlangıç kaynağıdır; uygulama açılışında SQLite yeniden doldurulur. `/api/products`, `/api/resolve`, `/api/lots/{lot_id}`, `/api/lots/{lot_id}/trace`, `/api/evidence/{evidence_id}` ve `/api/health` çalışır. Kiosk HTML/CSS/JavaScript ile sunulur. Bu ilk sürümde yazma paneli, imza, outbox, gerçek blockchain, belge indeksi veya LLM bulunmaz; yukarıdaki bölümler sonraki mimari hedefleri tarif eder.

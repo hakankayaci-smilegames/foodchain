@@ -121,3 +121,11 @@ Soru kümeleri: doğrudan içerik, çok adımlı kaynak, ortak hat, geri çağı
 ## 10. Açık kararlar
 
 Bu belge araştırma ve entegrasyon önerisidir; ürün kodu veya çalışan GraphRAG değildir. FoodGraph'ın ayrı bir dış araç olarak kastedilip kastedilmediği; kesin dil, model/embedding, internet/donanım, belge indeksi ve soru kapsamı henüz kesinleşmedi. Kaynak metindeki çok modluluk, ontoloji ve nöro-sembolik etiketleri otomatik gereksinim yapılmadı. Resim göstermek tek başına çok modlu GraphRAG sayılmaz.
+
+## 11. İlk çalışan sürümden entegrasyon yolu (30 Kasım 2026)
+
+İlk teslimde Python/FastAPI, SQLite, NetworkX ve kiosk çalışır. Üç bisküvi, altı nihai parti ve kaynak kenarları `data/demo.json` içinde sentetiktir. Koddan lot çözme, ileri/geri izleme ve örnek kanıt erişimi vardır. Ayrı belge indeksi, embedding, OpenAI API çağrısı ve LLM cevabı henüz yoktur.
+
+Sonraki GraphRAG tesliminde hazır OpenAI Python SDK, Responses API ve `text-embedding-3-small` kullanılacak; model eğitimi yapılmayacak. Ürün/lot ve belge sürümü filtresi, FoodGraph yol seçimi, kanıt paketi ve atıf kontrolü bu projede geliştirilecek. Kullanıcı seçimi: OpenAI API ve ilk aşamada hazır genel ürün soruları. Sağlık filtresi API'ye gönderilmeyecek. Belgeler parçalara ayrılacak; her parça ürün/lot/sürüm ve kaynak kayda bağlanacak. Küçük veri setinde embedding vektörleri SQLite'ta tutulup benzerlik yerel hesaplanacak. Önce yalnız belge RAG'i, ardından aynı sorularda graf + belge GraphRAG'i uygulanıp doğruluk, kaynak desteği ve gecikme karşılaştırılacak. Model yoksa yapılandırılmış kiosk görünümü çalışmayı sürdürecek.
+
+Blockchain sonraki ayrı teslimdir: kaynak kayıtların içerik özetleri gerçek izinli ağa sabitlenecek; `pending`, `anchored` ve bütünlük hatası durumları ayrı gösterilecek. Kiosk bugünkü “henüz entegre edilmedi” bilgisini o doğrulama servisiyle değiştirecek. Git yalnız `main` üzerinde sürdürülecek; mimari ve kaynak belgeleri her davranış değişikliğinde güncellenecek.

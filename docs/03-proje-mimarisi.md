@@ -74,3 +74,7 @@ Sağlık kurallarının testi için beklenen sonuçlar geliştirme kodundan bağ
 ## Başarı tanımı
 
 Koddan doğru ürün/lotu bulmak; kaynak ve etkilenen partileri referans senaryolara göre doğru sorgulamak; uyarıyı kaynağıyla açıklamak; eksik bilgiyi saklamamak; sonradan veri değişimini tespit etmek; yetkili düzeltmeyi geçmişi koruyarak sunmak; ölçüm sonuçlarını tekrar üretilebilir biçimde raporlamak. Başarı “gıdanın güvenli olduğunu blockchain ile kanıtlamak” olarak tanımlanmaz.
+
+## İlk teslim durumu — 30 Kasım 2026
+
+WP2'nin sentetik parti grafı ve WP3/WP5'in okuma/kiosk kısmı ilk çalışan sürümde yer alır: üç hayalî bisküvi, altı nihai parti, içerik ve basit kaynak/taşıma geçmişi. Bu sürüm bilimsel deney sonuçları üretmez. WP4 blockchain, WP5b GraphRAG ve deneyler sonraki teslimlerdir. Gerçek barkod okuyucu ve saha kullanımı doğrulanmadı.

@@ -64,3 +64,7 @@ Depo: `https://github.com/hakankayaci-smilegames/foodchain`.
 ## Şimdiki açık sorular
 
 Ürünlerin sentetik olacağı kesinleşti; bisküvi uygun örnek olarak olumlu karşılandı. Açık kararlar kesin dil seçimi, örnek çeşitler, blockchain motoru, A/B düzeyi, ekip deneyimi, süre ve kiosk donanımıdır. Gerçek veri ortağı demo ön koşulu değildir. Bunlar cevaplanana kadar belge önerileri kesin kullanıcı kararı sayılmaz.
+
+## Uygulama kararı — 30 Kasım 2026
+
+Kullanıcı uygulama planının yürütülmesini istedi. Python seçimi ve ilk teslimin kiosk + FoodGraph olması kullanıcı yanıtıyla kesinleşti. OpenAI API ve hazır soru düğmeleri sonraki GraphRAG aşaması için kullanıcı tercihidir. İlk çalışan sürümde SQLite, FastAPI, NetworkX ve basit web arayüzü uygulandı; Besu/GraphRAG seçimleri uygulanmış karar değildir.

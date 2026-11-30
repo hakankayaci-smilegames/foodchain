@@ -1,0 +1,124 @@
+import json
+import os
+import sqlite3
+from pathlib import Path
+
+import networkx as nx
+from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from pydantic import BaseModel
+
+ROOT = Path(__file__).resolve().parents[2]
+SEED = json.loads((ROOT / 'data/demo.json').read_text(encoding='utf-8'))
+DB_PATH = Path(os.environ.get('FOODCHAIN_DB', ROOT / 'data/demo.sqlite3'))
+app = FastAPI(title='FoodChain Demo')
+
+
+def connect():
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(DB_PATH)
+    con.row_factory = sqlite3.Row
+    con.execute('CREATE TABLE IF NOT EXISTS records (kind TEXT NOT NULL, id TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY(kind,id))')
+    return con
+
+
+def seed():
+    with connect() as con:
+        con.execute('DELETE FROM records')
+        for kind in ('products', 'nodes', 'evidence'):
+            for item in SEED[kind]:
+                con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (kind, item['id'], json.dumps(item, ensure_ascii=False)))
+        for i, item in enumerate(SEED['edges']):
+            con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', ('edges', str(i), json.dumps(item, ensure_ascii=False)))
+
+
+def all_records(kind):
+    with connect() as con:
+        return [json.loads(row['payload']) for row in con.execute('SELECT payload FROM records WHERE kind=?', (kind,))]
+
+
+def one_record(kind, id):
+    with connect() as con:
+        row = con.execute('SELECT payload FROM records WHERE kind=? AND id=?', (kind, id)).fetchone()
+        return json.loads(row['payload']) if row else None
+
+
+seed()
+
+
+def graph():
+    g = nx.MultiDiGraph()
+    for node in all_records('nodes'):
+        g.add_node(node['id'], **node)
+    for edge in all_records('edges'):
+        if edge['from'] not in g or edge['to'] not in g or not edge.get('source_id'):
+            raise ValueError('Geçersiz kaynak ilişkisi')
+        g.add_edge(edge['from'], edge['to'], **edge)
+    return g
+
+
+class CodeInput(BaseModel):
+    code: str
+
+
+@app.get('/')
+def kiosk():
+    return FileResponse(ROOT / 'static/index.html')
+
+
+@app.get('/static/{name}')
+def asset(name: str):
+    if name not in {'app.js', 'style.css'}:
+        raise HTTPException(404)
+    return FileResponse(ROOT / 'static' / name)
+
+
+@app.get('/api/health')
+def health():
+    return {'status': 'ok', 'demo': True}
+
+
+@app.get('/api/products')
+def products():
+    return [dict(p, demo=True, code=p['id'] + '-A') for p in all_records('products')]
+
+
+@app.post('/api/resolve')
+def resolve(payload: CodeInput):
+    code = payload.code.strip().upper().removeprefix('FC-')
+    if one_record('products', code):
+        return {'product_id': code, 'lot_id': None, 'message': 'Ürün bulundu; parti bilgisi yok.'}
+    if one_record('nodes', code) and code.rsplit('-', 1)[0] in {p['id'] for p in all_records('products')}:
+        return {'product_id': code.rsplit('-', 1)[0], 'lot_id': code, 'message': 'Parti bulundu.'}
+    raise HTTPException(404, 'Kod bulunamadı')
+
+
+@app.get('/api/lots/{lot_id}')
+def lot(lot_id: str):
+    node = one_record('nodes', lot_id)
+    product = one_record('products', lot_id.rsplit('-', 1)[0])
+    if not node or node['type'] != 'finished_lot' or not product:
+        raise HTTPException(404, 'Parti bulunamadı')
+    return dict(product, lot_id=lot_id, demo=True, serving_g=30,
+                carbs_per_serving_g=round(product['carbs_per_100g'] * .3, 1),
+                blockchain_status='henüz entegre edilmedi', graphrag_status='henüz entegre edilmedi')
+
+
+@app.get('/api/lots/{lot_id}/trace')
+def trace(lot_id: str, direction: str = 'backward'):
+    g = graph()
+    if lot_id not in g or direction not in {'backward', 'forward'}:
+        raise HTTPException(404, 'İz bulunamadı')
+    linked = nx.ancestors(g, lot_id) if direction == 'backward' else nx.descendants(g, lot_id)
+    linked.add(lot_id)
+    nodes = [g.nodes[n] for n in sorted(linked)]
+    edges = [data for a, b, data in g.edges(data=True) if a in linked and b in linked]
+    return {'nodes': nodes, 'edges': edges, 'demo': True}
+
+
+@app.get('/api/evidence/{evidence_id}')
+def evidence(evidence_id: str):
+    item = one_record('evidence', evidence_id)
+    if not item:
+        raise HTTPException(404, 'Belge bulunamadı')
+    return dict(item, demo=True)

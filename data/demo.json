@@ -1,0 +1,483 @@
+{
+  "products": [
+    {
+      "id": "BIS-001",
+      "name": "Sütlü Buğday Bisküvisi",
+      "ingredients": [
+        "buğday unu",
+        "süt tozu",
+        "şeker"
+      ],
+      "warnings": [
+        "gluten",
+        "süt"
+      ],
+      "carbs_per_100g": 68
+    },
+    {
+      "id": "BIS-002",
+      "name": "Fındıklı Kakaolu Bisküvi",
+      "ingredients": [
+        "buğday unu",
+        "fındık",
+        "kakao"
+      ],
+      "warnings": [
+        "gluten",
+        "fındık"
+      ],
+      "carbs_per_100g": 62
+    },
+    {
+      "id": "BIS-003",
+      "name": "Mısır–Pirinç Bisküvisi",
+      "ingredients": [
+        "mısır unu",
+        "pirinç unu"
+      ],
+      "warnings": [
+        "bilgi_yetersiz"
+      ],
+      "carbs_per_100g": 74
+    }
+  ],
+  "nodes": [
+    {
+      "id": "TARLA-01",
+      "type": "farm",
+      "label": "Hayalî Konya buğday tarlası"
+    },
+    {
+      "id": "DEGIRMEN-01",
+      "type": "facility",
+      "label": "Örnek Un Değirmeni"
+    },
+    {
+      "id": "UN-01",
+      "type": "ingredient_lot",
+      "label": "Buğday unu partisi UN-01"
+    },
+    {
+      "id": "SUT-01",
+      "type": "ingredient_lot",
+      "label": "Süt tozu partisi SUT-01"
+    },
+    {
+      "id": "FINDIK-01",
+      "type": "ingredient_lot",
+      "label": "Fındık partisi FINDIK-01"
+    },
+    {
+      "id": "MISIR-01",
+      "type": "ingredient_lot",
+      "label": "Mısır unu MISIR-01"
+    },
+    {
+      "id": "PIRINC-01",
+      "type": "ingredient_lot",
+      "label": "Pirinç unu PIRINC-01"
+    },
+    {
+      "id": "FAB-01",
+      "type": "facility",
+      "label": "Örnek Bisküvi Fabrikası"
+    },
+    {
+      "id": "BIS-001-A",
+      "type": "finished_lot",
+      "label": "Sütlü bisküvi parti A"
+    },
+    {
+      "id": "BIS-001-B",
+      "type": "finished_lot",
+      "label": "Sütlü bisküvi parti B"
+    },
+    {
+      "id": "BIS-002-A",
+      "type": "finished_lot",
+      "label": "Fındıklı bisküvi parti A"
+    },
+    {
+      "id": "BIS-002-B",
+      "type": "finished_lot",
+      "label": "Fındıklı bisküvi parti B"
+    },
+    {
+      "id": "BIS-003-A",
+      "type": "finished_lot",
+      "label": "Mısır-pirinç bisküvi parti A"
+    },
+    {
+      "id": "BIS-003-B",
+      "type": "finished_lot",
+      "label": "Mısır-pirinç bisküvi parti B"
+    },
+    {
+      "id": "TASIMA-01",
+      "type": "transport",
+      "label": "Örnek Taşıma Firması"
+    },
+    {
+      "id": "MARKET-01",
+      "type": "market",
+      "label": "Örnek Market"
+    },
+    {
+      "id": "URETIM-BIS-001-A",
+      "type": "production",
+      "label": "Örnek üretim BIS-001-A"
+    },
+    {
+      "id": "URETIM-BIS-001-B",
+      "type": "production",
+      "label": "Örnek üretim BIS-001-B"
+    },
+    {
+      "id": "URETIM-BIS-002-A",
+      "type": "production",
+      "label": "Örnek üretim BIS-002-A"
+    },
+    {
+      "id": "URETIM-BIS-002-B",
+      "type": "production",
+      "label": "Örnek üretim BIS-002-B"
+    },
+    {
+      "id": "URETIM-BIS-003-A",
+      "type": "production",
+      "label": "Örnek üretim BIS-003-A"
+    },
+    {
+      "id": "URETIM-BIS-003-B",
+      "type": "production",
+      "label": "Örnek üretim BIS-003-B"
+    },
+    {
+      "id": "SEVK-BIS-001-A",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-001-A"
+    },
+    {
+      "id": "SEVK-BIS-001-B",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-001-B"
+    },
+    {
+      "id": "SEVK-BIS-002-A",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-002-A"
+    },
+    {
+      "id": "SEVK-BIS-002-B",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-002-B"
+    },
+    {
+      "id": "SEVK-BIS-003-A",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-003-A"
+    },
+    {
+      "id": "SEVK-BIS-003-B",
+      "type": "transport",
+      "label": "Örnek taşıma BIS-003-B"
+    }
+  ],
+  "edges": [
+    {
+      "from": "TARLA-01",
+      "to": "DEGIRMEN-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-UN-01"
+    },
+    {
+      "from": "DEGIRMEN-01",
+      "to": "UN-01",
+      "kind": "öğütme",
+      "source_id": "EV-UN-01"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "SUT-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "URETIM-BIS-001-A",
+      "to": "BIS-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "SUT-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "URETIM-BIS-001-B",
+      "to": "BIS-001-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "FINDIK-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "URETIM-BIS-002-A",
+      "to": "BIS-002-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "FINDIK-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "URETIM-BIS-002-B",
+      "to": "BIS-002-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "MISIR-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "PIRINC-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "URETIM-BIS-003-A",
+      "to": "BIS-003-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "MISIR-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "PIRINC-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "URETIM-BIS-003-B",
+      "to": "BIS-003-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "BIS-001-A",
+      "to": "SEVK-BIS-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-001-A"
+    },
+    {
+      "from": "SEVK-BIS-001-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-001-A"
+    },
+    {
+      "from": "BIS-001-B",
+      "to": "SEVK-BIS-001-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-001-B"
+    },
+    {
+      "from": "SEVK-BIS-001-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-001-B"
+    },
+    {
+      "from": "BIS-002-A",
+      "to": "SEVK-BIS-002-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-002-A"
+    },
+    {
+      "from": "SEVK-BIS-002-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-002-A"
+    },
+    {
+      "from": "BIS-002-B",
+      "to": "SEVK-BIS-002-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-002-B"
+    },
+    {
+      "from": "SEVK-BIS-002-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-002-B"
+    },
+    {
+      "from": "BIS-003-A",
+      "to": "SEVK-BIS-003-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-003-A"
+    },
+    {
+      "from": "SEVK-BIS-003-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-003-A"
+    },
+    {
+      "from": "BIS-003-B",
+      "to": "SEVK-BIS-003-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-003-B"
+    },
+    {
+      "from": "SEVK-BIS-003-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-003-B"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-UN-01",
+      "title": "Örnek un kabul kaydı",
+      "body": "Sentetik demo belgesi. Konya buğdayı örnek değirmende işlenerek UN-01 partisine bağlanmıştır."
+    },
+    {
+      "id": "EV-BIS-001-A",
+      "title": "Örnek işlem kaydı EV-BIS-001-A",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-BIS-001-B",
+      "title": "Örnek işlem kaydı EV-BIS-001-B",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-BIS-002-A",
+      "title": "Örnek işlem kaydı EV-BIS-002-A",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-BIS-002-B",
+      "title": "Örnek işlem kaydı EV-BIS-002-B",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-BIS-003-A",
+      "title": "Örnek işlem kaydı EV-BIS-003-A",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-BIS-003-B",
+      "title": "Örnek işlem kaydı EV-BIS-003-B",
+      "body": "Sentetik demo kanıtı. tesiste üretim ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-001-A",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-001-A",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-001-B",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-001-B",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-002-A",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-002-A",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-002-B",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-002-B",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-003-A",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-003-A",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    },
+    {
+      "id": "EV-SEVK-BIS-003-B",
+      "title": "Örnek işlem kaydı EV-SEVK-BIS-003-B",
+      "body": "Sentetik demo kanıtı. sevkiyat ilişkisi için oluşturulmuş örnek kayıttır."
+    }
+  ]
+}
