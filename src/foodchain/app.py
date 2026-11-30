@@ -15,8 +15,16 @@ from foodchain.graphrag import retrieve
 from foodchain.risk import calculate_impact
 
 ROOT = Path(__file__).resolve().parents[2]
-SEED = json.loads((ROOT / 'data/demo.json').read_text(encoding='utf-8'))
-DB_PATH = Path(os.environ.get('FOODCHAIN_DB', ROOT / 'data/demo.sqlite3'))
+# FOODCHAIN_DATASET selects the seed file; the small hand-written fixture stays the default.
+SEED_PATH = Path(os.environ.get('FOODCHAIN_DATASET', ROOT / 'data/demo.json'))
+if not SEED_PATH.exists():
+    raise SystemExit(f'Veri seti bulunamadı: {SEED_PATH}. Geniş katalog için önce '
+                     '`uv run python -m foodchain.catalog_gen` çalıştırın.')
+SEED = json.loads(SEED_PATH.read_text(encoding='utf-8'))
+# Each dataset gets its own DB so append-only document history never mixes datasets.
+DB_PATH = Path(os.environ.get('FOODCHAIN_DB', SEED_PATH.with_suffix('.sqlite3')))
+RECORD_KINDS = ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases', 'analyses')
+_GRAPH_CACHE: nx.MultiDiGraph | None = None
 app = FastAPI(title='FoodChain Demo')
 
 
@@ -38,13 +46,15 @@ def connect() -> Iterator[sqlite3.Connection]:
 
 
 def seed():
+    global _GRAPH_CACHE
+    _GRAPH_CACHE = None
     with connect() as con:
         con.execute('DELETE FROM records')
-        for kind in ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases'):
-            for item in SEED[kind]:
-                con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (kind, item['id'], json.dumps(item, ensure_ascii=False)))
-        for i, item in enumerate(SEED['edges']):
-            con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', ('edges', str(i), json.dumps(item, ensure_ascii=False)))
+        for kind in RECORD_KINDS:
+            con.executemany('INSERT INTO records VALUES (?,?,?)',
+                            [(kind, item['id'], json.dumps(item, ensure_ascii=False)) for item in SEED.get(kind, [])])
+        con.executemany('INSERT INTO records VALUES (?,?,?)',
+                        [('edges', str(i), json.dumps(item, ensure_ascii=False)) for i, item in enumerate(SEED['edges'])])
     sync_evidence_documents(connect, SEED['evidence'])
 
 
@@ -63,6 +73,13 @@ seed()
 
 
 def graph():
+    """Records are read-only after seed(), so the derived graph is built once per seed.
+
+    Callers must treat the returned graph as immutable.
+    """
+    global _GRAPH_CACHE
+    if _GRAPH_CACHE is not None:
+        return _GRAPH_CACHE
     g = nx.MultiDiGraph()
     for node in all_records('nodes'):
         g.add_node(node['id'], **node)
@@ -70,7 +87,27 @@ def graph():
         if edge['from'] not in g or edge['to'] not in g or not edge.get('source_id'):
             raise ValueError('Geçersiz kaynak ilişkisi')
         g.add_edge(edge['from'], edge['to'], **edge)
+    nx.freeze(g)
+    _GRAPH_CACHE = g
     return g
+
+
+def finished_lot(lot_id: str) -> tuple[dict, dict] | None:
+    """Resolve a finished lot and its product through the explicit product_id field."""
+    node = one_record('nodes', lot_id)
+    if not node or node.get('type') != 'finished_lot':
+        return None
+    product = one_record('products', node.get('product_id', ''))
+    return (node, product) if product else None
+
+
+def first_lot_codes() -> dict[str, str]:
+    """Product id -> scannable code of its earliest finished lot."""
+    codes: dict[str, str] = {}
+    for node in sorted(all_records('nodes'), key=lambda n: n['id']):
+        if node.get('type') == 'finished_lot' and node.get('product_id'):
+            codes.setdefault(node['product_id'], 'FC-' + node['id'])
+    return codes
 
 
 class CodeInput(BaseModel):
@@ -84,7 +121,8 @@ def health():
 
 @app.get('/api/products')
 def products():
-    return [dict(p, demo=True, code=p['id'] + '-A') for p in all_records('products')]
+    codes = first_lot_codes()
+    return [dict(p, demo=True, code=codes.get(p['id'])) for p in all_records('products')]
 
 
 @app.get('/api/brands')
@@ -102,22 +140,43 @@ def resolve(payload: CodeInput):
     code = payload.code.strip().upper().removeprefix('FC-')
     if one_record('products', code):
         return {'product_id': code, 'lot_id': None, 'message': 'Ürün bulundu; parti bilgisi yok.'}
-    if one_record('nodes', code) and code.rsplit('-', 1)[0] in {p['id'] for p in all_records('products')}:
-        return {'product_id': code.rsplit('-', 1)[0], 'lot_id': code, 'message': 'Parti bulundu.'}
+    match = finished_lot(code)
+    if match:
+        return {'product_id': match[1]['id'], 'lot_id': code, 'message': 'Parti bulundu.'}
     raise HTTPException(404, 'Kod bulunamadı')
 
 
 @app.get('/api/lots/{lot_id}')
 def lot(lot_id: str):
-    node = one_record('nodes', lot_id)
-    product = one_record('products', lot_id.rsplit('-', 1)[0])
-    if not node or node['type'] != 'finished_lot' or not product:
+    match = finished_lot(lot_id)
+    if not match:
         raise HTTPException(404, 'Parti bulunamadı')
+    node, product = match
     serving = product.get('serving_g', 30)
     return dict(product, lot_id=lot_id, demo=True,
                 lot_details=node,
                 carbs_per_serving_g=round(product['carbs_per_100g'] * serving / 100, 1),
-                blockchain_status='henüz entegre edilmedi', graphrag_status='henüz entegre edilmedi')
+                # Anchoring is per document version: see /api/documents/{id}/verify.
+                blockchain_status='belge bazlı; kaynak kaydı doğrulamasına bakın',
+                graphrag_status='yalnız kanıt erişimi; LLM cevabı yok')
+
+
+@app.get('/api/lots/{lot_id}/analyses')
+def lot_analyses(lot_id: str):
+    """Synthetic lab results for a lot. An empty list means no report, never 'safe'."""
+    if not finished_lot(lot_id):
+        raise HTTPException(404, 'Parti bulunamadı')
+    results = sorted((a for a in all_records('analyses') if a['lot_id'] == lot_id), key=lambda a: a['id'])
+    by_parameter: dict[str, set[str]] = {}
+    for item in results:
+        by_parameter.setdefault(item['parameter'], set()).add(item['result_status'])
+    # Reports that disagree (one quantified, one not detected) are surfaced, never resolved silently.
+    summary = {parameter: ('conflicting' if {'quantified', 'not_detected'} <= statuses
+                           else 'quantified' if 'quantified' in statuses
+                           else 'not_detected' if 'not_detected' in statuses else 'not_measured')
+               for parameter, statuses in sorted(by_parameter.items())}
+    return {'lot_id': lot_id, 'analyses': results, 'parameter_summary': summary,
+            'status': 'reported' if results else 'no_report', 'demo': True}
 
 
 @app.get('/api/lots/{lot_id}/trace')

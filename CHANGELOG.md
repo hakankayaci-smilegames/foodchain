@@ -102,3 +102,14 @@
 - 8 marka/60 ürün/300 parti asistan çalışma önerisi olarak işaretlendi; henüz üretilmiş veri veya kullanıcı tarafından belirlenmiş sayılar değildir.
 - Veri analizi, proje kapsamı, karar kaydı, katalog ve README güncellendi. Sohbet devri OS geçici dizinindeki foodchain-handoff-2026-11-30.md dosyasına yazıldı.
 - Yalnız dokümantasyon değişti; testler yeniden çalıştırılmadı. Diff boşluk ve yerel belge bağlantı kontrolü yapıldı.
+
+## 2026-11-30 — Geniş sentetik katalog üreticisi ve kimlik ayrıştırması
+
+- `catalog_gen.py`: sabit seed'li deterministik üretici (8 yeni marka, 7 aile, 60 ürün, 300 yeni parti; başlangıç fixture'ı aynen korunur). Manifestte generator/schema sürümü, parametreler, sayımlar ve içerik SHA-256'sı var. `validate()` referans, DAG, tarih, miktar ve analiz tutarlılığını denetler.
+- Hammadde kaynağı → hammadde partisi → hat → üretim → bitmiş parti → bölünmüş sevkiyat → market ilişkileri; çoklu tedarikçi ve ortak hammadde. Analiz kayıtları (`quantified`/`not_detected`/`not_measured`, rapor yok, çelişen rapor); yasal eşik üretilmez.
+- Referans senaryolar (ortak/tek lot risk, eksik köken, eksik kanıt, eksik alerjen beyanı, çelişen analiz, rapor yok); beklenen etki kümeleri üretim günlüğünden gelir.
+- Ürün kimliği `product_id` alanından çözülüyor; QR biçimi genişletildi, eski `FC-BIS-*` kartları çalışıyor. `FOODCHAIN_DATASET` ile veri seti seçimi ve veri setine özgü SQLite.
+- Retrieval: ata altgrafıyla sınırlı yol araması, yinelenen yol ayıklama, görünür kesilme, kökeni belgelenmemiş girdi notu, hat bazlı paylaşım sorgusu; tedarikçi tesisi "aynı fabrika" sayılmıyor.
+- Kiosk: tek eksik kanıt belgesi partiyi "bulunamadı" yapmıyor, eksik olarak gösteriliyor; kısayollar en fazla 3; porsiyon metni ürünün `serving_g` değerini kullanıyor; yeni alerjen metinleri. Ürün API'sindeki eski "henüz entegre edilmedi" durum metinleri düzeltildi.
+- `GET /api/lots/{id}/analyses`, `benchmark.py`; seed tek işlemde `executemany`, graf seed başına bir kez kurulup donduruluyor.
+- Doğrulama: `uv run pytest -q` → 26 geçti, 1 canlı zincir testi atlandı. Geniş katalog benchmark'ı masaüstünde çalıştırıldı (sonuçlar docs/09). Gerçek kiosk penceresi, Raspberry Pi ve canlı zincir testi bu turda çalıştırılmadı. Değişiklikler `feat/large-synthetic-catalog` dalında pull request olarak sunuldu.

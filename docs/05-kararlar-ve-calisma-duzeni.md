@@ -41,6 +41,9 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D13 | Yerel Tkinter kiosk | Raspberry Pi ve dokunmatik ekranla Python uygulaması | uygulandı; eski HTML/CSS/JS kiosk kaldırıldı |
 | D14 | Webcam + QR, içerikte sentetik parti kimliği | kamera ile okunabilir ve parti çözümlemesine doğrudan bağlanır | uygulandı; gerçek Pi/webcam denemesi bekliyor |
 | D15 | Risk vakası ayrı kayıttır; etki alanı lot grafından deterministik hesaplanır | kaynağı ve etkilenen partileri denetlenebilir tutar | `DEMO-RISK-UN-01` ve salt okunur API uygulandı; gerçek vaka yönetimi değil |
+| D16 | Geniş katalog elle yazılmış JSON değil, sabit seed'li Python üreticisidir; referans cevaplar üretim günlüğünden gelir | tekrar üretilebilirlik ve döngüsel doğrulamadan kaçınma | 30 Kasım uygulandı (`catalog_gen.py`) |
+| D17 | Küçük fixture varsayılan kalır; geniş veri `FOODCHAIN_DATASET` ile seçilir ve kendi SQLite dosyasını kullanır | testlerin kararlılığı; append-only belge geçmişinin veri setleri arasında karışmaması | 30 Kasım uygulandı |
+| D18 | Ürün kimliği lot metninden türetilmez; `finished_lot.product_id` otoritedir | çok aileli kimlik biçimi ve geriye uyumlu QR | 30 Kasım uygulandı |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
@@ -89,3 +92,7 @@ Yerel blockchain için dış kurum bilgisi gerektirmeyen Ganache/EVM geliştirme
 Kullanıcı üç ürünün yetmediğini, çok sayıda yaratıcı kurgusal marka/ürün ve ilişkili sentetik veri gerektiğini belirtti. Yeni öncelik büyük sentetik katalog, üretim/tedarik grafı ve lot bazlı analiz senaryolarıdır; yalnız üç adı değiştirmek yeterli teslim değildir. Mevcut ve sonraki aşamanın güncel kaydı [09-guncel-durum-ve-sonraki-asama.md](09-guncel-durum-ve-sonraki-asama.md) belgesidir. Asistanın ölçek önerisi 8 marka/60 ürün/en az 300 bitmiş partidir; kullanıcı bu sayıları belirlememiştir. Bu tur belge/devir çalışmasıdır, veri üretimi sonraki uygulama paketidir.
 
 Tasarımda büyük veri hacminin okunaklı sunulması önceliklidir; dış tasarım katkısı kabul edilebilir. Kullanıcının örnek gösterdiği akıllı kütüphane Python dosyası ve paylaştığı FoodGraph mimari görselleri önceki sohbet bağlamıdır. Görsellerdeki hedeflerin tamamı uygulanmış kabul edilmez. Kullanıcı teknik kararları öğrenebilir fakat blockchain erişim bilgilerini önceden bilmesi beklenmez; gerekli yerel kurulumları geliştirici yapar.
+
+## Geniş veri dilimi — 30 Kasım 2026 (devam)
+
+docs/09'daki iş paketinin 1–6. adımları büyük ölçüde, 7. adım kısmen uygulandı (D16–D18). 8 marka/60 ürün/300+ parti asistanın çalışma hedefiydi; üretici bu boyutu varsayılan olarak üretir ve parametreyle değiştirilebilir. Kullanıcı kesin sayı vermemiştir. Değişiklikler kullanıcının isteğiyle ayrı bir dalda pull request olarak sunuldu (`feat/large-synthetic-catalog`).

@@ -40,11 +40,7 @@ def calculate_impact(case: RiskCaseRecord, graph: nx.MultiDiGraph, products: lis
             if graph.nodes[node_id].get("type") == "market"
         )
         path_edges = set(zip(path, path[1:]))
-        delivery_edges = {
-            (source, target)
-            for source, target in graph.edges()
-            if source in downstream and target in downstream
-        }
+        delivery_edges = set(graph.subgraph(downstream).edges())
         edge_pairs = path_edges | delivery_edges
         evidence_ids = sorted({
             data["source_id"]
@@ -53,7 +49,7 @@ def calculate_impact(case: RiskCaseRecord, graph: nx.MultiDiGraph, products: lis
         } | set(case.source_evidence_ids))
         impacts.append(RiskImpactPath(
             affected_lot_id=lot_id,
-            product_name=product_names.get(lot_id.rsplit("-", 1)[0], "Bilinmeyen ürün"),
+            product_name=product_names.get(graph.nodes[lot_id].get("product_id"), "Bilinmeyen ürün"),
             path_node_ids=path,
             path_labels=[graph.nodes[node_id].get("label", node_id) for node_id in path],
             destination_labels=destinations,

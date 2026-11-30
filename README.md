@@ -8,7 +8,7 @@ Durum: **yerel Python kiosk + veri/retrieval prototipi**. Yerel EVM geliştirme 
 
 FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik metin kanıtları sürümlenip SHA-256 manifestleriyle tutuluyor; `/api/retrieve` graf yollarını ilgili belge parçalarına bağlıyor. Bu uç henüz LLM çağırmıyor. Belge manifestleri yerel EVM ağına yönetim komutuyla kaydedilebilir.
 
-**Güncel öncelik:** Üç ürün başlangıç örneğidir. Sıradaki aşama çok markalı, çok ürünlü ve lot bazlı analiz senaryoları içeren geniş sentetik veri üretimidir. [Mevcut durum ve sonraki iş paketi](docs/09-guncel-durum-ve-sonraki-asama.md).
+**Güncel öncelik:** Üç ürün başlangıç örneğidir. Geniş sentetik veri üreticisi (8 yeni marka, 60 ürün, 300+ parti, analiz ve referans senaryolar) 30 Kasım'da eklendi; sırada kiosk arama/analiz ekranı ve eksik senaryolar var. [Mevcut durum ve sonraki iş paketi](docs/09-guncel-durum-ve-sonraki-asama.md).
 
 ## Belgeler
 
@@ -21,6 +21,7 @@ FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik
 - [Yerel blockchain](docs/07-yerel-blockchain.md)
 - [Başlangıç ürün kataloğu](docs/08-sentetik-urun-katalogu.md)
 - [Güncel durum ve sonraki aşama](docs/09-guncel-durum-ve-sonraki-asama.md)
+- [Teknik iyileştirme önerileri](docs/10-teknik-oneriler.md)
 - [Değişiklik günlüğü](CHANGELOG.md)
 
 Çalışma kuralı: kullanıcının talebiyle yalnızca `main`; yeni dal/worktree oluşturulmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.
@@ -44,7 +45,17 @@ uv run python -m foodchain.qr --output demo_qr
 
 Bu PNG dosyalarını yazdırın veya başka bir ekranda açıp webcam'e gösterin. QR içeriği yalnızca `FC-BIS-001-A` biçiminde sentetik parti kimliğidir; URL, sağlık verisi veya blockchain kanıtı içermez. **GS1 uyumlu ticari kod değildir.** Raspberry Pi, webcam ve dokunmatik ekranın birlikte çalışması gerçek cihazda ayrıca sınanmalıdır.
 
-`uv run pytest -q` kod çözme, QR üretim/okuma ve graf davranışını doğrular. Veriler açılışta `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; sürüm salt okunur demodur. Gelecekteki mobil istemci için FastAPI yalnız API olarak korunur; gerekirse `uv run uvicorn foodchain.app:app` ile başlatılabilir. API kökünde web arayüzü yoktur.
+Geniş sentetik katalog (63 ürün, 306 parti) için:
+
+```bash
+uv run python -m foodchain.catalog_gen
+FOODCHAIN_DATASET=data/catalog-large.json uv run python -m foodchain.kiosk --windowed
+FOODCHAIN_DATASET=data/catalog-large.json uv run python -m foodchain.qr --output demo_qr_large
+```
+
+İlk komut sabit seed ile her seferinde aynı dosyayı üretir ve kaydetmeden önce bütünlüğünü doğrular. Senaryo ve süre ölçümü: `FOODCHAIN_DATASET=data/catalog-large.json FOODCHAIN_DB=/tmp/fc.sqlite3 uv run python -m foodchain.benchmark`.
+
+`uv run pytest -q` kod çözme, QR üretim/okuma, graf, retrieval ve geniş katalog senaryolarını doğrular. Veriler açılışta `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; sürüm salt okunur demodur. Gelecekteki mobil istemci için FastAPI yalnız API olarak korunur; gerekirse `uv run uvicorn foodchain.app:app` ile başlatılabilir. API kökünde web arayüzü yoktur.
 
 Mevcut API ayrıca `/api/risk-cases` ve `/api/risk-cases/DEMO-RISK-UN-01/impact` uçlarında sentetik hammadde inceleme senaryosunu; `/api/documents` ve `/api/documents/{id}/verify` uçlarında belge manifesti/bütünlük durumunu; `POST /api/retrieve` uç noktasında da graf+belge kanıt paketini sunar. Risk ve ürün verileri sentetiktir. Belge doğrulaması yapılandırılmış yerel zincirden okunur.
 

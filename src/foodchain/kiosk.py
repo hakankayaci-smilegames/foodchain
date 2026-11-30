@@ -8,7 +8,7 @@ import cv2
 from PIL import Image, ImageTk
 import tkinter.font as tkfont
 
-from foodchain.app import all_records
+from foodchain.app import all_records, first_lot_codes
 from foodchain.kiosk_core import load_passport
 from foodchain.qr import decode_frame
 
@@ -117,8 +117,12 @@ class Kiosk:
 
         tk.Label(side, text="Demo ürünleri", font=(self.font_family, 16, "bold"),
                  fg=WHITE, bg=BG, anchor="w").pack(fill="x", pady=(0, 8))
-        for product in all_records("products"):
-            code = f"FC-{product['id']}-A"
+        # Large catalogs must not become hundreds of buttons: show at most three shortcuts,
+        # preferring products the dataset marks as featured. Scanning stays the main path.
+        codes = first_lot_codes()
+        products = sorted(all_records("products"), key=lambda p: (not p.get("featured"), p["id"]))
+        for product in [p for p in products if p["id"] in codes][:3]:
+            code = codes[product["id"]]
             self._button(side, product["name"], lambda value=code: self.show_passport(value), primary=True).pack(fill="x", pady=4)
 
         self._button(side, "Kodu elle gir", self._manual_dialog, primary=True).pack(fill="x", pady=(6, 0))
@@ -232,21 +236,24 @@ class Kiosk:
         notebook.add(chain, text="  Üretim ve taşıma  ")
         notebook.add(sources, text="  Kaynak kayıtları  ")
 
-        warning_text = {"gluten": "Gluten içerir · buğday unu", "süt": "Süt içerir · süt tozu", "fındık": "Fındık içerir",
-                        "bilgi_yetersiz": "Çapraz temas bilgisi eksik; güvenli olduğu söylenemez."}
+        warning_text = {"gluten": "Gluten içerir", "süt": "Süt içerir", "fındık": "Fındık içerir",
+                        "sert kabuklu meyve": "Sert kabuklu meyve içerir", "yer fıstığı": "Yer fıstığı içerir",
+                        "yumurta": "Yumurta içerir", "susam": "Susam içerir", "soya": "Soya içerir",
+                        "bilgi_yetersiz": "Alerjen beyanı eksik; içermediği veya güvenli olduğu söylenemez."}
         tk.Label(summary, text="İçindekiler", font=(self.font_family, 16, "bold"), fg=INK, bg=WHITE, anchor="w").pack(fill="x", pady=(0, 5))
         self._line(summary, ", ".join(product["ingredients"]))
         tk.Label(summary, text="Alerjen bilgisi", font=(self.font_family, 16, "bold"), fg=INK, bg=WHITE, anchor="w").pack(fill="x", pady=(14, 5))
         for warning in product["warnings"]:
             self._line(summary, warning_text.get(warning, warning), color=ALERT)
-        self._line(summary, f"Karbonhidrat: 100 g'da {product['carbs_per_100g']} g · 30 g porsiyonda {product['carbs_per_serving_g']} g.", color=INK)
+        self._line(summary, f"Karbonhidrat: 100 g'da {product['carbs_per_100g']} g · {product.get('serving_g', 30)} g porsiyonda {product['carbs_per_serving_g']} g.", color=INK)
         self._line(summary, "Beslenme bilgisi genel ürün bilgisidir; kişisel sağlık önerisi değildir.", color=MUTED)
         self._line(summary, "Tüm ürün ve kuruluş bilgileri sentetik demo verisidir.", color=MUTED)
 
-        type_names = {"farm": "Tarla", "facility": "İşleme tesisi", "ingredient_lot": "Hammadde", "production": "Üretim", "finished_lot": "Paketli ürün", "transport": "Taşıma", "market": "Market"}
+        type_names = {"farm": "Tarla", "facility": "İşleme tesisi", "production_line": "Üretim hattı", "ingredient_lot": "Hammadde", "production": "Üretim", "finished_lot": "Paketli ürün", "transport": "Taşıma", "market": "Market"}
         descriptions = {
             "farm": "Hammaddenin yetiştirildiği yer",
             "facility": "Ürünün işlendiği tesis",
+            "production_line": "Tesiste ürünün üretildiği hat",
             "ingredient_lot": "Üretimde kullanılan girdi",
             "production": "Hammaddelerin ürüne dönüştüğü aşama",
             "finished_lot": "Bu QR kodun gösterdiği ürün partisi",
@@ -260,6 +267,8 @@ class Kiosk:
             tk.Label(row, text=node["label"], font=(self.font_family, 14, "bold"), fg=INK, bg="#f4f7fc", anchor="w", justify="left", wraplength=760).pack(fill="x", pady=(3, 1))
             tk.Label(row, text=descriptions.get(node["type"], "Ürün geçmişi kaydı"), font=(self.font_family, 11), fg=MUTED, bg="#f4f7fc", anchor="w").pack(fill="x")
 
+        for missing_id in passport.get("missing_evidence", []):
+            self._line(sources, f"Bir kaynak belgesi kayıtlarda bulunamadı ({missing_id}). Bu adım belgeyle desteklenmiyor.", color=ALERT)
         for evidence in passport["evidence"]:
             tk.Label(sources, text=evidence["title"], font=(self.font_family, 14, "bold"), fg=INK, bg=WHITE, anchor="w", justify="left", wraplength=760).pack(fill="x", pady=(10, 2))
             tk.Label(sources, text=evidence["body"], font=(self.font_family, 12), fg=MUTED, bg=WHITE, anchor="w", justify="left", wraplength=760).pack(fill="x")

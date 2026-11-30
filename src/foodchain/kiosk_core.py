@@ -8,7 +8,8 @@ from fastapi import HTTPException
 from foodchain import app as store
 
 
-LOT_CODE = re.compile(r"FC-BIS-\d{3}-[A-Z]", re.ASCII)
+# Family prefix + product number + lot suffix, e.g. FC-BIS-001-A (starter) or FC-GOF-104-03.
+LOT_CODE = re.compile(r"FC-[A-Z]{3}-\d{3}-[A-Z0-9]{1,3}", re.ASCII)
 
 
 def normalize_qr_payload(raw: str) -> str | None:
@@ -35,11 +36,14 @@ def load_passport(code: str) -> dict:
         graph = store.graph().subgraph(by_id)
         ordered_ids = nx.lexicographical_topological_sort(graph)
         evidence_ids = {edge["source_id"] for edge in backward["edges"] + forward["edges"]}
+        found = {eid: store.one_record("evidence", eid) for eid in sorted(evidence_ids)}
         return {
             "lot_id": lot_id,
             "product": store.lot(lot_id),
             "history": [by_id[node_id] for node_id in ordered_ids],
-            "evidence": [store.evidence(eid) for eid in sorted(evidence_ids)],
+            "evidence": [dict(item, demo=True) for item in found.values() if item],
+            # A missing source document is shown as a gap, not hidden and not fatal for the lot.
+            "missing_evidence": [eid for eid, item in found.items() if item is None],
         }
     except HTTPException as exc:
         raise ValueError("Bu demo parti kodu bulunamadı.") from exc

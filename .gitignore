@@ -8,3 +8,4 @@ demo_qr/
 node_modules/
 data/local-chain/
 data/local-chain-deployment.json
+data/catalog-large.json

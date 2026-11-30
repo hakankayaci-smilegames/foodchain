@@ -88,7 +88,7 @@ LLM kayıtların otorite kaynağı veya sağlık uyarısı karar vericisi olmaz.
 - Geri çağırma/bloke durumu; kayıt tazeliği.
 - Kural paketi: imzalı/sürümlü genel paket; kişisel filtre sunucuya gönderilmez.
 
-Kiosk yalnız `FC-BIS-000-A` biçimindeki yerel demo parti kimliklerini kabul eder; QR içindeki URL'yi açmaz. Gerçek ürün kimliği ve GS1 eşlemesi sonraki aşamada tasarlanacaktır. Son kullanıcıya açık API tam ticari grafı veya özel dosya adreslerini sızdırmamalıdır.
+Kiosk yalnız `FC-AAA-NNN-X` biçimindeki (ör. `FC-BIS-001-A`, `FC-GOF-104-03`) yerel demo parti kimliklerini kabul eder; QR içindeki URL'yi açmaz. Gerçek ürün kimliği ve GS1 eşlemesi sonraki aşamada tasarlanacaktır. Son kullanıcıya açık API tam ticari grafı veya özel dosya adreslerini sızdırmamalıdır.
 
 ## Çevrimdışı davranış
 
@@ -129,3 +129,7 @@ Marka ve kuruluş kayıtları SQLite `records` görünümüne seed edilir; ürü
 ### Sonraki veri ölçekleme paketi
 
 Güncel uygulama/eksikler ve katalog üretici mimarisinin iş sırası [güncel durum belgesinde](09-guncel-durum-ve-sonraki-asama.md) toplanmıştır. Ürün kimliğini lot metninden türetme, BIS-* QR kısıtları, küçük fixture seçimi ve tüm kataloğu kiosk düğmeleriyle gösterme yaklaşımı geniş veri entegrasyonundan önce ele alınmalıdır.
+
+### Geniş veri dilimi — 30 Kasım 2026
+
+`catalog_gen.py` deterministik katalog üreticisi ve `validate()` bütünlük denetimidir (benzersiz kimlik, referans çözümü, DAG, girdi tarihi ≤ ürün tarihi, sevk ≤ parti miktarı, tüketim ≤ hammadde miktarı, analiz değer/durum tutarlılığı, içerik SHA-256). `app.py` veri setini `FOODCHAIN_DATASET` ile seçer, seed'i tek işlemde yazar ve grafı seed başına bir kez kurup dondurur (`nx.freeze`); çağıranlar grafı değiştirmemelidir. Yeni uç: `GET /api/lots/{id}/analyses` (sonuçlar + parametre özeti; rapor yoksa `no_report`). `benchmark.py` seçili veri setinde senaryo doğrulaması ve süre/bellek raporu üretir. Kiosk kısayolları en fazla üç üründür; tarama ana yol olarak kalır.

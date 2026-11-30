@@ -10,27 +10,29 @@ Kullanıcı üç ürünün yeterli olmadığını ve çok sayıda sentetik ürü
 
 | Bileşen | Mevcut durum | Başvuru |
 |---|---|---|
-| Ürün kataloğu | 2 marka, 3 ürün, 6 bitmiş parti, 5 kuruluş; ürün/parti metadatası ve kaynak belgeleri | `data/demo.json`, [katalog](08-sentetik-urun-katalogu.md) |
-| Yerel kiosk | Python/Tkinter, webcam QR, elle giriş ve demo ürün seçimi | `src/foodchain/kiosk.py`, `kiosk_core.py` |
-| Veri/API | SQLite records seed, FastAPI okuma uçları, NetworkX türetilmiş graf | `src/foodchain/app.py` |
+| Ürün kataloğu | Küçük fixture: 2 marka, 3 ürün, 6 parti (`data/demo.json`, varsayılan). Geniş katalog: deterministik üreticiyle 10 marka, 63 ürün, 7 aile, 306 bitmiş parti, 331 analiz sonucu, 9 referans senaryo | `src/foodchain/catalog_gen.py`, [katalog](08-sentetik-urun-katalogu.md) |
+| Yerel kiosk | Python/Tkinter, webcam QR, elle giriş; en fazla 3 kısayol düğmesi (`featured` öncelikli), eksik kaynak belgesi uyarısı | `src/foodchain/kiosk.py`, `kiosk_core.py` |
+| Veri/API | SQLite records seed (tek işlem, `executemany`), FastAPI okuma uçları, seed başına bir kez kurulan dondurulmuş NetworkX grafı; `FOODCHAIN_DATASET` ile veri seti seçimi, veri setine özgü SQLite dosyası; `/api/lots/{id}/analyses` | `src/foodchain/app.py` |
 | Risk | Sentetik risk vakası, kaynak hammaddeden deterministik etki hesabı | `src/foodchain/risk.py` |
 | Belgeler | SHA-256 manifest, append-only metin sürümleri ve deterministik parçalar | `src/foodchain/documents.py` |
-| Retrieval | Kapalı soru türü → sınırlı graf yolları → kaynak kapsamlı leksik parça erişimi | `src/foodchain/graphrag.py` |
+| Retrieval | Kapalı soru türü → hedef lotun ata altgrafında sınırlı graf yolları → kaynak kapsamlı leksik parça erişimi; yol kesilmesi ve kökeni belgelenmemiş girdi `missing` içinde açıkça bildirilir; hat düğümü varsa aynı hat sorgusu | `src/foodchain/graphrag.py` |
+| Ölçüm | Senaryo doğrulaması + süre/bellek raporu | `src/foodchain/benchmark.py` |
 | Blockchain | Yerel EVM, değiştirilemez belge/sürüm özeti, yayıncı kontrolü, Python adaptörü, yönetim CLI ve API doğrulaması | [yerel zincir](07-yerel-blockchain.md) |
 | Dış AI | AnswerProvider sözleşmesi var; OpenAI/embedding/LLM çağrısı yok | `src/foodchain/ports.py` |
 
-Son kod teslimi `29239c2`; öncesi blockchain `f508bad`, belge/retrieval `086d0e0`, risk hesabı `b63715a`. Son katalog tesliminde 15 test geçti, 1 canlı zincir testi atlandı. Önceki blockchain tesliminde canlı kontroller dahil 14 test geçti. Bu dokümantasyon turunda kod davranışı değişmedi ve testler tekrar çalıştırılmadı.
+Önceki kod teslimi `29239c2`; öncesi blockchain `f508bad`, belge/retrieval `086d0e0`, risk hesabı `b63715a`. 30 Kasım geniş veri diliminden sonra `uv run pytest -q`: 26 test geçti, 1 canlı zincir testi (bilinçli olarak) atlandı. Canlı zincir testi ve gerçek kiosk penceresi bu turda çalıştırılmadı; kiosk modülünün geniş veriyle içe aktarılması ve kısayol seçimi denetlendi.
 
 ## Tamamlanmamış ve dikkat gerektiren yerler
 
 - Laboratuvar ölçümleri, numune zinciri, yöntem, ölçüm sınırı ve sonuç şeması yok. Mevcut besin değerleri sentetik etiket beyanıdır.
-- Graf bazı ana girdileri kapsar; şeker, yağ ve kakao dahil tüm girdilerin tedarik geçmişi tamamlanmış değildir.
-- Hat kimliği lot metadata'sında bulunur; ayrı hat düğümleri ve hat bazlı çapraz temas sorgusu uygulanmamıştır.
-- Kiosk yeni marka adlarını okur; tüm besin/parti alanlarını, canlı zincir doğrulamasını ve retrieval paketini henüz göstermiyor. Ürün API'sindeki genel blockchain/GraphRAG durum metinleri eski kalmıştır; belgeye özgü doğrulama ucu gerçek durum kaynağıdır.
+- Küçük fixture'da graf yalnız ana girdileri kapsar. Geniş katalogda şeker, yağ, kakao dahil reçetedeki izlenen girdiler grafa bağlıdır; tuz, aroma, kabartıcı gibi yardımcı girdiler bilinçli olarak izlenmez (`partial_demo`).
+- Geniş katalogda `production_line` düğümleri vardır ve aynı hat sorgusu çalışır. Aynı hat kaydı çapraz temas kanıtı değildir; temizlik/geçiş kaydı modellenmedi. Küçük fixture'da hat hâlâ yalnız lot metadata'sıdır.
+- Kiosk yeni marka adlarını okur; analiz sonuçlarını, canlı zincir doğrulamasını ve retrieval paketini henüz göstermiyor. Ürün API'sindeki genel durum metinleri artık "belge bazlı" ve "yalnız kanıt erişimi" der; belgeye özgü doğrulama ucu gerçek durum kaynağıdır.
 - Yerel EVM tek düğümlü geliştirme ağıdır. Ganache arşivlenmiş araçtır; çok kurumlu ağ veya üretim dağıtımı sayılmaz. Daha sonraki ağ tercihi yerel adaptörden ayrı karardır.
 - PDF/görsel deposu, OCR, embedding ve kaynaklı LLM cevap doğrulaması yok.
 - Katalog değişince belge gövdeleri yeni sürüme çıkar. Önceki sürümün ankrajı yeni sürüme aktarılmaz; toplu ankraj henüz yok.
-- Kod çözücü, QR regex'i, ürün kimliğinin lot adından türetilmesi ve bazı testler BIS-* biçimine bağımlıdır. Geniş katalogdan önce bunlar incelenmelidir.
+- Ürün kimliği artık lot adından türetilmiyor; `finished_lot.product_id` kullanılıyor. QR biçimi `FC-AAA-NNN-X..` olarak genişletildi; eski `FC-BIS-00x-A/B` kartları her iki veri setinde çalışır. Testlerin küçük fixture'a bağlı sayımları bilinçli olarak korunmuştur.
+- Değişmiş belge ve eski/yeni belge sürümü senaryoları henüz referans setinde değildir; belge deposu bu durumu çalışma anında üretir fakat beklenen sonuç dosyası yoktur.
 - Seed başlangıçta `records` tablosunu yeniler; gerçek yazılabilir kayıt yönetimi yoktur. Belge geçmişi ayrı tablolarda korunur.
 - Gerçek Raspberry Pi/webcam/dokunmatik performansı sınanmadı. PySide6 konuşulmuştur, fakat uygulama hâlâ Tkinter'dır; geçiş yapılmış gibi sunulamaz.
 
@@ -50,7 +52,23 @@ Son kod teslimi `29239c2`; öncesi blockchain `f508bad`, belge/retrieval `086d0e
 6. **Entegrasyonu ölçekle.** Seed/repository işlemlerini birim işlem içinde tut, belge parçalarını güncelle, lot kapsamlı retrieval'ı geniş veri üzerinde ölç. MAX_PATHS=24 / MAX_PATH_DEPTH=8 sınırlarında kesilmeyi görünür yap; sessiz eksiksizlik iddiasından kaçın. Küçük test fixture'ı ve büyük gösterim verisi ayrı seçilebilmeli; mevcut 3 ürün bekleyen testleri büyük katalog sayısına körlemesine değiştirme.
 7. **Kioska bağla.** Yüzlerce ürün için tarama/arama akışını koru; katalogdaki her ürüne büyük düğme ekleme. Ürün özeti → parti geçmişi → analiz/kanıt ayrıntısı katmanlarını kullan. Veri eksikliği ve belge bazlı zincir durumu açık gösterilsin; işlemler UI'ı bekletmesin.
 
+### Uygulama durumu — 30 Kasım 2026 (geniş veri dilimi)
+
+| Adım | Durum | Not |
+|---|---|---|
+| 1. Kimlik/şema | büyük ölçüde uygulandı | `product_id`, `recipe_version`, `production_line`, analiz kaydı (numune/lab/rapor/parametre/yöntem/birim/LOQ/durum) ayrı. Reçete sürümü ayrı kayıt değil, ürün alanıdır. |
+| 2. Tekrar üretilebilir üretici | uygulandı | `python -m foodchain.catalog_gen`; sabit seed, aynı parametre → byte düzeyinde aynı dosya. Manifestte generator/schema sürümü, parametreler, başlangıç fixture SHA-256'sı, sayımlar ve içerik SHA-256'sı var; zaman damgası yok. |
+| 3. İlişkiler | uygulandı | Kaynak → hammadde partisi → üretim (hat) → bitmiş parti → sevkiyat → market. Çoklu tedarikçi, ortak hammadde, bölünmüş sevkiyat. Girdi miktarları kg, sevkiyat paket biriminde. Bilerek bırakılan boşluklar `intentional_gaps` altında. |
+| 4. Analiz modeli | temel düzey | `quantified`, `not_detected`, `not_measured` sonuç durumları; parti düzeyinde `no_report`; iki rapor çelişirse API `conflicting` özetler. Eşik/yasal sınır üretilmez (`threshold_basis=none_defined`). |
+| 5. Referans senaryolar | kısmi | Ortak hammadde (6 aile, 75 parti), tek lot, eksik köken, eksik kanıt belgesi, eksik alerjen beyanı (3 ürün), çelişen analiz, rapor yok. Beklenen etki kümeleri üreticinin üretim günlüğünden gelir, `risk.py`'den değil. Değişmiş belge/eski sürüm senaryosu eksik. |
+| 6. Entegrasyon/ölçek | uygulandı (masaüstü) | Seed tek işlemde; graf önbelleği; retrieval hedef lotun ata altgrafıyla sınırlı; kesilme görünür. Ölçüm aşağıda. |
+| 7. Kiosk | kısmi | Kısayollar en fazla 3; eksik kaynak belgesi partiyi düşürmeden gösterilir; yeni alerjen/hat metinleri. Arama ekranı, analiz katmanı ve zincir durumu henüz yok. |
+
+**Ölçüm (masaüstü x86_64, Python 3.12, Raspberry Pi değil):** 1.186 düğüm / 2.815 kenar / 1.022 belge. Seed + belge sürüm senkronu ≈1,0 s (boş veritabanı), graf kurulumu ≈28 ms, kiosk pasaportu p50 ≈8 ms (en çok 12 ms), retrieval p50 4–7 ms, ortak hammadde etki hesabı ≈150 ms, en yüksek bellek ≈68 MB. 20 örnek partide yol kesilmesi görülmedi. Komut: `FOODCHAIN_DATASET=data/catalog-large.json FOODCHAIN_DB=/tmp/fc.sqlite3 uv run python -m foodchain.benchmark`.
+
 ### Kabul ölçütleri
+
+Durum (30 Kasım): 1–6 numaralı ölçütler `tests/test_large_catalog.py` ile otomatik sınanıyor; "eski belge sürümü retrieval'a karışmıyor" kısmı için ayrı senaryo testi henüz yok; Raspberry Pi ölçümü yapılmadı.
 
 - Üretilen kimlikler benzersiz; bütün zorunlu referanslar çözülüyor; graf yönü ve miktar/tarih/birim tutarlılığı doğrulanıyor.
 - En az 60 ürün/300 bitmiş parti çalışma hedefi sayım raporuyla gösteriliyor; her ürünün marka, üretici, açık tanım ve sentetik etiketi var.

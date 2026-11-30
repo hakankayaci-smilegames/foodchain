@@ -13,16 +13,26 @@ MAX_PATHS = 24
 MAX_PATH_DEPTH = 8
 
 
-def _paths(graph: nx.MultiDiGraph, starts: list[str], target: str) -> list[list[str]]:
+def _paths(graph: nx.MultiDiGraph, starts: list[str], target: str) -> tuple[list[list[str]], bool]:
+    """Simple paths from starts to target, searched only inside the target's ancestry.
+
+    Returns (paths, truncated). Restricting to ancestors keeps the search from wandering into
+    unrelated downstream lots; parallel edges would otherwise repeat the same node path.
+    """
+    scope = graph.subgraph(nx.ancestors(graph, target) | {target})
     found: list[list[str]] = []
+    seen: set[tuple[str, ...]] = set()
     for start in sorted(set(starts)):
-        if start == target or not nx.has_path(graph, start, target):
+        if start == target or start not in scope:
             continue
-        for path in nx.all_simple_paths(graph, start, target, cutoff=MAX_PATH_DEPTH):
+        for path in nx.all_simple_paths(scope, start, target, cutoff=MAX_PATH_DEPTH):
+            if tuple(path) in seen:
+                continue
+            seen.add(tuple(path))
             found.append(path)
             if len(found) >= MAX_PATHS:
-                return found
-    return found
+                return found, True
+    return found, False
 
 
 def _edge_sources(graph: nx.MultiDiGraph, paths: list[list[str]]) -> set[str]:
@@ -49,22 +59,33 @@ def retrieve(request: RetrievalRequest, graph: nx.MultiDiGraph, products: list[d
     lot_id = request.lot_id
     if lot_id not in graph or graph.nodes[lot_id].get("type") != "finished_lot":
         raise ValueError("Sorgu lot_id olarak mevcut bir bitmiş ürün partisi bekliyor")
-    product_id = lot_id.rsplit("-", 1)[0]
+    product_id = graph.nodes[lot_id].get("product_id")
     product = next((item for item in products if item["id"] == product_id), None)
     if product is None:
         raise ValueError("Partinin ürün sürümü bulunamadı")
 
     ancestors = nx.ancestors(graph, lot_id)
     paths: list[list[str]] = []
+    truncated = False
     evidence_ids: set[str] = set()
     facts: dict = {"product_id": product_id, "product_name": product["name"]}
     missing: list[str] = []
     if request.question_type == "ingredient_origin":
-        roots = [node_id for node_id in ancestors
-                 if graph.nodes[node_id].get("type") in {"farm", "ingredient_lot"}
-                 and not any(predecessor in ancestors for predecessor in graph.predecessors(node_id))]
-        paths = _paths(graph, roots, lot_id)
-        facts["origin_labels"] = sorted({graph.nodes[path[0]].get("label", path[0]) for path in paths})
+        # Every traced ingredient lot must reach an origin (farm) node; ones that do not are
+        # reported individually instead of silently dropping out of the answer.
+        starts: list[str] = []
+        for node_id in sorted(ancestors):
+            if graph.nodes[node_id].get("type") != "ingredient_lot":
+                continue
+            farms = [a for a in nx.ancestors(graph, node_id) if graph.nodes[a].get("type") == "farm"]
+            if farms:
+                starts.extend(farms)
+            else:
+                starts.append(node_id)
+                missing.append(f"{node_id} için köken (tarla/kaynak) kaydı yok.")
+        paths, truncated = _paths(graph, starts, lot_id)
+        facts["origin_labels"] = sorted({graph.nodes[path[0]].get("label", path[0]) for path in paths
+                                         if graph.nodes[path[0]].get("type") == "farm"})
         if not paths:
             missing.append("Bu lot için kaynağa kadar uzanan graf yolu bulunamadı.")
     elif request.question_type == "why_warning":
@@ -72,25 +93,36 @@ def retrieve(request: RetrievalRequest, graph: nx.MultiDiGraph, products: list[d
         facts["declared_warnings"] = product.get("warnings", [])
         ingredient_lots = [node_id for node_id in ancestors
                            if graph.nodes[node_id].get("type") == "ingredient_lot"]
-        paths = _paths(graph, ingredient_lots, lot_id)
+        paths, truncated = _paths(graph, ingredient_lots, lot_id)
         if not paths:
             missing.append("Uyarıyı destekleyen üretim girdisi yolu bulunamadı.")
         missing.append("Uyarı, kayıtlı ürün beyanıdır; klinik risk sonucu değildir.")
     elif request.question_type == "shared_facility":
+        # Supplier-side plants (mills, roasters) are upstream of many unrelated lots; they are
+        # not "the same factory" for a consumer question, so only manufacturing sites count.
         facilities = [node_id for node_id in ancestors
-                      if graph.nodes[node_id].get("type") == "facility"]
-        paths = _paths(graph, facilities, lot_id)
-        other_lots: set[str] = set()
-        for facility_id in facilities:
-            other_lots.update(node_id for node_id in nx.descendants(graph, facility_id)
-                              if graph.nodes[node_id].get("type") == "finished_lot" and node_id != lot_id)
+                      if graph.nodes[node_id].get("type") == "facility"
+                      and graph.nodes[node_id].get("facility_role") != "supplier_processing"]
+        lines = [node_id for node_id in ancestors
+                 if graph.nodes[node_id].get("type") == "production_line"]
+        paths, truncated = _paths(graph, lines or facilities, lot_id)
+
+        def _other_lots(sources: list[str]) -> list[dict]:
+            found: set[str] = set()
+            for source_id in sources:
+                found.update(node_id for node_id in nx.descendants(graph, source_id)
+                             if graph.nodes[node_id].get("type") == "finished_lot" and node_id != lot_id)
+            return [{"lot_id": item, "label": graph.nodes[item].get("label", item)} for item in sorted(found)]
+
         facts["shared_facilities"] = [graph.nodes[node_id].get("label", node_id)
                                       for node_id in sorted(facilities)]
-        facts["other_lots_in_shared_facility"] = [
-            {"lot_id": item, "label": graph.nodes[item].get("label", item)}
-            for item in sorted(other_lots)
-        ]
-        missing.append("Graf tesisi gösteriyor; üretim hattı kimliği ve çapraz temas kanıtı henüz yok.")
+        facts["other_lots_in_shared_facility"] = _other_lots(facilities)
+        if lines:
+            facts["shared_lines"] = [graph.nodes[node_id].get("label", node_id) for node_id in sorted(lines)]
+            facts["other_lots_on_shared_line"] = _other_lots(lines)
+            missing.append("Aynı hat kaydı çapraz temas kanıtı değildir; temizlik/geçiş kaydı modellenmedi.")
+        else:
+            missing.append("Graf tesisi gösteriyor; üretim hattı kimliği ve çapraz temas kanıtı henüz yok.")
     else:  # risk_impact
         raw_case = next((item for item in risk_cases if item["id"] == request.case_id), None)
         if raw_case is None:
@@ -115,6 +147,8 @@ def retrieve(request: RetrievalRequest, graph: nx.MultiDiGraph, products: list[d
                     "synthetic": case.synthetic,
                 })
 
+    if truncated:
+        missing.append(f"Yol listesi {MAX_PATHS} yol / {MAX_PATH_DEPTH} adım sınırında kesildi; eksiksiz değildir.")
     evidence_ids.update(_edge_sources(graph, paths))
     chunks, integrity_mismatches = search_chunks(connect, evidence_ids, request.question)
     if integrity_mismatches:

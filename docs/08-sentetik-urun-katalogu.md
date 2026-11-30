@@ -1,6 +1,6 @@
 # Sentetik ürün kataloğu
 
-**Durum:** Aşağıdaki üç ürün başlangıç setidir ve kullanıcı tarafından yetersiz bulunmuştur. Geniş katalog üretimi henüz yapılmadı; [sonraki aşama](09-guncel-durum-ve-sonraki-asama.md) önceliklidir.
+**Durum:** Aşağıdaki üç ürün küçük başlangıç fixture'ıdır ve varsayılan veri setidir. Geniş katalog 30 Kasım 2026'da deterministik üreticiyle eklendi; bkz. [Geniş sentetik katalog](#geniş-sentetik-katalog).
 
 30 Kasım 2026. Katalog `data/demo.json` içinde tutulur. Marka ve kuruluş adları prototip için kurgulanmıştır; marka tescili/benzersizliği araştırılmamıştır. Ürün reçeteleri, tarihler, miktarlar ve besin değerleri sentetiktir.
 
@@ -19,3 +19,22 @@ Besin değerlerinin kaynağı `synthetic_label_declaration` olarak işaretlenir.
 Üretim ve sevkiyat belgeleri artık belirli ticari ürün/parti ve yayıncıya bağlı metinler içerir. Graf yalnız ana girdileri izler; yağ, şeker, kakao gibi yardımcı girdilerin tamamının tedarik geçmişi modellenmemiştir (`traceability_scope=partial_demo`). Bu kapsam eksikliği belgelerde de açıkça yazılıdır.
 
 Belge gövdeleri değiştiği için uygulama açılışında yeni belge sürümleri oluşur. Eski blockchain kaydı silinmez veya yeni metne taşınmaz. Yeni sürüm, yönetim komutuyla ayrıca ankrajlanana kadar `not_anchored` görünmelidir. Bu katalog güncellemesi otomatik zincir yazımı yapmaz.
+
+## Geniş sentetik katalog
+
+30 Kasım 2026. `uv run python -m foodchain.catalog_gen` komutu `data/catalog-large.json` dosyasını üretir (Git dışında; aynı komut aynı dosyayı üretir). Uygulama ve kiosk `FOODCHAIN_DATASET=data/catalog-large.json` ile bu veriyi kullanır; veritabanı otomatik olarak `data/catalog-large.sqlite3` olur, küçük fixture'ın belge geçmişiyle karışmaz. `--check DOSYA` yalnız doğrulama yapar; `--seed`, `--products`, `--lots-per-product` boyutları değiştirir.
+
+Varsayılan çıktı (seed 2204): başlangıç fixture'ındaki 3 ürün aynen korunur ve `featured` işaretlenir, üzerine 8 kurgusal marka (Korvessa, Pelvana, Dorsika, Zentoli, Amarvi, Runelo, Feskara, Olvinta), 4 üretici, 7 ürün ailesi (bisküvi, kraker, gofret, tahıl barı, cips/ekstrüde, kuruyemiş karışımı, kek) ve 60 ürün eklenir. Her ürünün 5 bitmiş partisi vardır (toplam 306). Ürün adları marka + üretilmiş seri adıdır (ör. "Korvessa Relili — Tereyağı aromalı sütlü bisküvi"); marka/seri adlarının tescil veya benzersizlik araştırması yapılmamıştır.
+
+| Varlık | Kimlik biçimi | Not |
+|---|---|---|
+| Ürün | `GOF-104` | aile kodu + numara; `recipe` ve `recipe_version` taşır |
+| Bitmiş parti | `GOF-104-03` | `product_id`, `production_line_id`, `facility_id`, tarih/TETT, paket miktarı |
+| Hammadde partisi | `FINDIK-OR-05` | malzeme + tedarikçi + sıra; `quantity` kg |
+| Üretim hattı | `HAT-OR-2` | tesise bağlı, hangi ailelerin üretildiği kayıtlı |
+| Sevkiyat | `SEVK-GOF-104-03-2` | bölünmüş sevkiyatta parti başına 2 kayıt |
+| Analiz | `RAP-GOF-104-03-1-P2` | numune, laboratuvar, rapor, parametre, yöntem, birim, LOQ, sonuç durumu |
+
+Alerjen uyarıları reçetedeki izlenen malzemelerden türetilir. Üç üründe bilerek bir alerjen etikette eksik bırakılmış, `allergen_declaration_status=incomplete` ve `bilgi_yetersiz` ile işaretlenmiştir. Besin değerleri aile aralıklarından üretilir; enerji, beyan edilen makrolardan hesaplanır (tutarlılık için, ölçüm değildir). Analiz sonuçlarında yasal sınır veya uygunluk kararı yoktur; bir partide rapor bulunmaması "güvenli" anlamına gelmez.
+
+Senaryolar `scenarios` listesindedir ve beklenen sonuçları üreticinin kendi üretim günlüğünden alır. Bu sayede `risk.py` kendi çıktısıyla değil, bağımsız bir beklentiyle karşılaştırılır.
