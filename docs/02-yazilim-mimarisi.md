@@ -106,7 +106,7 @@ Raspberry Pi işletim sistemi ve gerçek kamera denemesi; ekip deneyimi; hedef �
 
 ## İlk uygulama durumu — 30 Kasım 2026
 
-Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uygulandı. `data/demo.json` başlangıç kaynağıdır; uygulama açılışında SQLite yeniden doldurulur. `/api/products`, `/api/resolve`, `/api/lots/{lot_id}`, `/api/lots/{lot_id}/trace`, `/api/evidence/{evidence_id}` ve `/api/health` çalışır. Kiosk yerel Tkinter penceresidir. Bu sürümde yazma paneli, imza, outbox, gerçek blockchain, belge indeksi veya LLM bulunmaz.
+Python 3.12, FastAPI, SQLite ve NetworkX ile sentetik demo uygulanmıştır. `data/demo.json` başlangıç kaynağıdır; yapılandırılmış kayıtlar açılışta seed edilir. Kanıt metinleri `document_versions` ve `document_chunks` tablolarına append-only biçimde yansıtılır; manifest SHA-256 içerir. `/api/documents*` belge manifesti/doğrulama, `POST /api/retrieve` sınırlı graf+leksik retrieval paketi sunar. Kiosk yerel Tkinter penceresidir. Gerçek PDF/görsel blob deposu, OCR, vektör embedding, LLM, outbox ve blockchain ağı henüz yoktur.
 
 İlk mimari geliştirme dilimi olarak `RiskCaseRecord` Pydantic sözleşmesi ve salt okunur etki hesabı eklendi. Sentetik `DEMO-RISK-UN-01`, `UN-01` girdisinden erişilebilen bitmiş ürün partilerini, market hedeflerini ve kaynak kanıtları döndürür. Etki sonucu tam graf traversalıyla hesaplanır; snapshot özeti deterministik hash'tir, blockchain makbuzu değildir. Risk kayıtları da açılıştaki sentetik seed ile yeniden yazıldığı için bu henüz yazılabilir olay yönetimi değildir.
 

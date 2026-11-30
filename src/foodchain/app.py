@@ -1,13 +1,17 @@
 import json
 import os
 import sqlite3
+from contextlib import contextmanager
 from pathlib import Path
+from typing import Iterator
 
 import networkx as nx
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
-from foodchain.domain import RiskCaseRecord
+from foodchain.documents import latest_manifests, sync_evidence_documents, verify_document
+from foodchain.domain import RetrievalRequest, RiskCaseRecord
+from foodchain.graphrag import retrieve
 from foodchain.risk import calculate_impact
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -16,12 +20,21 @@ DB_PATH = Path(os.environ.get('FOODCHAIN_DB', ROOT / 'data/demo.sqlite3'))
 app = FastAPI(title='FoodChain Demo')
 
 
-def connect():
+@contextmanager
+def connect() -> Iterator[sqlite3.Connection]:
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(DB_PATH)
     con.row_factory = sqlite3.Row
+    con.execute('PRAGMA foreign_keys = ON')
     con.execute('CREATE TABLE IF NOT EXISTS records (kind TEXT NOT NULL, id TEXT NOT NULL, payload TEXT NOT NULL, PRIMARY KEY(kind,id))')
-    return con
+    try:
+        yield con
+        con.commit()
+    except Exception:
+        con.rollback()
+        raise
+    finally:
+        con.close()
 
 
 def seed():
@@ -32,6 +45,7 @@ def seed():
                 con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (kind, item['id'], json.dumps(item, ensure_ascii=False)))
         for i, item in enumerate(SEED['edges']):
             con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', ('edges', str(i), json.dumps(item, ensure_ascii=False)))
+    sync_evidence_documents(connect, SEED['evidence'])
 
 
 def all_records(kind):
@@ -112,6 +126,37 @@ def evidence(evidence_id: str):
     if not item:
         raise HTTPException(404, 'Belge bulunamadı')
     return dict(item, demo=True)
+
+
+@app.get('/api/documents/{document_id}/manifest')
+def document_manifest(document_id: str):
+    manifests = latest_manifests(connect, document_id)
+    if not manifests:
+        raise HTTPException(404, 'Belge manifesti bulunamadı')
+    return manifests[0]
+
+
+@app.get('/api/documents')
+def documents():
+    return latest_manifests(connect)
+
+
+@app.get('/api/documents/{document_id}/verify')
+def document_integrity(document_id: str, version: int | None = None):
+    result = verify_document(connect, document_id, version)
+    if result is None:
+        raise HTTPException(404, 'Belge sürümü bulunamadı')
+    return result
+
+
+@app.post('/api/retrieve')
+def retrieve_evidence(payload: RetrievalRequest):
+    try:
+        result = retrieve(payload, graph(), all_records('products'), all_records('evidence'),
+                          all_records('risk_cases'), connect)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+    return result.model_dump(mode='json')
 
 
 @app.get('/api/risk-cases')

@@ -1,5 +1,20 @@
 # Değişiklik günlüğü
 
+## 2026-11-30 — Manifest bütünlük kontrolü ve sağlayıcı sınırları
+
+- Retrieval öncesi belge gövdesi SHA-256/byte uzunluğu ile, her parçanın kimliği ve içeriği de kaynak metinden tekrar hesaplanarak denetleniyor; uyuşmayan parçalar dışarıda bırakılıyor.
+- Belge manifesti schema sürümü ve oluşturulma zamanıyla listeleniyor; sürüm ve parça tabloları SQLite trigger'larıyla güncelleme/silmeye kapatıldı.
+- OpenAI cevap sağlayıcısı ve blockchain ankrajı için minimum asenkron protokoller ve yapısal istek/yanıt sözleşmeleri tanımlandı; dış çağrı veya zincir yazımı eklenmedi.
+- Gerekli kullanıcı girdileri dokümante edildi: OpenAI proje anahtarı/model adı; blockchain motoru, RPC/chain, sözleşme ABI/adresi ve imzalayıcı kurum anahtarı.
+
+## 2026-11-30 — Belge manifesti ve GraphRAG retrieval temeli
+
+- Sentetik kanıt metinleri hash içerik adresli, append-only belge sürümleri ve deterministik parçalara ayrıldı.
+- `/api/documents`, `/api/documents/{id}/manifest` ve `/api/documents/{id}/verify` eklendi; hash eşleşmesi zincir ankrajından ayrı raporlanıyor.
+- `POST /api/retrieve` lot/soru türüne göre NetworkX yollarını seçip yalnız bu yolların kanıt belgelerindeki leksik parçaları getiriyor; serbest sorgu yürütmüyor ve LLM cevabı üretmiyor.
+- LLM cevap ve blockchain ankrajı için sağlayıcı protokolü/veri sözleşmesi eklendi. Gerçek OpenAI anahtarı/modeli ve gerçek zincir ağı/anahtarı olmadan bu sağlayıcılar çağrılmıyor.
+- PDF/görsel yükleme, OCR, vektör araması, OpenAI adaptörü ve Besu/Fabric istemcisi sonraki entegrasyonlardır.
+
 ## 2026-11-30 — RiskCase ve deterministik etki yayılımı
 
 - `RiskCaseRecord`, `RiskImpactPath` ve `RiskImpactResponse` alan sözleşmeleri eklendi.

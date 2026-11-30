@@ -33,9 +33,11 @@ GraphRAG yöntem ailesi ile Microsoft'un `graphrag` paketi aynı tercih değildi
 
 Şu an çalışan kodda ayrı `foodgraph` paketi veya GraphRAG servisi yok. `app.py` açılışta `data/demo.json` içeriğini SQLite'taki tek `records(kind,id,payload)` tablosuna yazar; `graph()` bu kayıtları her çağrıda NetworkX `MultiDiGraph` nesnesine dönüştürür. `/api/lots/{id}/trace` `ancestors`/`descendants` ile erişilebilir lot/olay altgrafını döndürür. Kenarlarda `source_id` bulunması zorunludur; kanıt `evidence` tablosundan yüklenir. `kiosk_core.load_passport` bu API fonksiyonlarını aynı süreçte çağırır, geriye/ileri izleri birleştirir ve topolojik sıraya koyar.
 
-Bu, ilişki tabanlı iz sürmenin çalışan demosudur. 30 Kasım geliştirme adımında typed `RiskCaseRecord` ve deterministik etki hesabı eklendi; `DEMO-RISK-UN-01` sentetik olayı `/api/risk-cases` ve `/api/risk-cases/{case_id}/impact` uçlarıyla okunabilir. Hesap, kaynak hammaddeden NetworkX yönlü grafında erişilen bitmiş ürün partilerini, teslimat noktalarını ve kaynak kanıt kimliklerini çıkarır. `graph_snapshot_id` case + graf içeriğinin SHA-256 özetidir; blokzincir ankrajı değildir. Olay salt okunur ve sentetiktir.
+Bu, ilişki tabanlı iz sürmenin çalışan demosudur. 30 Kasım geliştirme adımlarında typed `RiskCaseRecord`, deterministik etki hesabı ve belge/retrieval temeli eklendi. `DEMO-RISK-UN-01` sentetik olayı `/api/risk-cases` ve `/api/risk-cases/{case_id}/impact` uçlarıyla okunabilir. Hesap, kaynak hammaddeden NetworkX yönlü grafında erişilen bitmiş ürün partilerini, teslimat noktalarını ve kaynak kanıt kimliklerini çıkarır. `graph_snapshot_id` case + graf içeriğinin SHA-256 özetidir; blokzincir ankrajı değildir. Olay salt okunur ve sentetiktir.
 
-Hâlâ yoktur: ilişkisel alan şeması/foreign key doğrulamasının tüm kayıtlara uygulanması, grafın kalıcı depolanması, belge chunk tablosu veya indeks, embedding/vector search, soru yönlendirici, GraphRAG retrieval/cevap orkestrasyonu, LLM adaptörü, atıf doğrulaması, gerçek risk/geri çağırma yönetimi ve blockchain doğrulayıcı. Dolayısıyla mevcut kioskta GraphRAG durumu doğru biçimde “henüz entegre edilmedi”dir. Bu bölümdeki diğer hedef mimari mevcut uygulamanın özelliği gibi sunulamaz.
+Kanıt kayıtlarından `document_versions` ve `document_chunks` tabloları oluşturulur. Aynı içerik tekrar geldiğinde yeni sürüm açılmaz; içerik değişirse yeni SHA-256 ve yeni sürüm eklenir. SQLite trigger'ları sürüm/parça UPDATE ve DELETE işlemlerini reddeder. `/api/documents` ve `/api/documents/{id}/manifest` manifestleri; `/api/documents/{id}/verify` gövdedeki UTF-8 metni manifestle karşılaştırır. Şimdilik kaynaklar sentetik metin; PDF/görsel dosya deposu veya OCR hattı yoktur. `anchor_status=not_anchored` kalır.
+
+`POST /api/retrieve` sınırlı `question_type` değerine göre lot grafı yollarını bulur, yolun `source_id` kanıt kapsamına sınırlar ve bu kanıt kayıtlarının güncel belge parçalarını leksik olarak sıralar. Retrieval, gövde hash/byte uzunluğunu ve parçanın manifest gövdesinden deterministik üretimini kontrol eder; uyuşmazlıkta parça cevap paketine alınmaz. Dönüş `retrieved_only` olduğunda dahi LLM cevabı üretildiği anlamına gelmez; `generated_answer` boş kalır. Her parça belge sürümünü ve SHA-256 özetini taşır. Henüz vektör/embedding araması, tam iddia-destek doğrulaması, LLM adaptörü veya gerçek risk/geri çağırma yönetimi yoktur. Kiosk GraphRAG durumunu LLM ile tamamlanmış gibi göstermemelidir.
 
 İlk teknik ilerleme için ağır bir graf veritabanı eklemek yerine aşağıdaki sınırları ayrı Python modüllerine ayırmak önerilir:
 
@@ -59,23 +61,26 @@ data/demo.json
 
 Prototipte asıl kayıt kaynağı SQLite kalır. NetworkX otorite veri deposu değil, yeniden üretilebilen türetilmiş sorgu görünümüdür. İndeks ve cevapların tam veri görüntüsüne bağlanabilmesi için kaynak veri sürümü ve graf oluşturma sürümü kaydedilmelidir.
 
-#### GraphRAG istek/yanıt sınırı
+#### Retrieval istek/yanıt sınırı
 
-İlk API sınırı önerisi: `{lot_id, question_type, question, locale}` alanlarıyla `POST /api/ask`. Çalıştırılabilir serbest sorgu metni kabul edilmez. `question_type`; `ingredient_origin`, `why_warning`, `shared_line` veya `recall_impact` gibi kapalı bir enum olur ve servis bunu gözden geçirilmiş graf izleme şablonuna dönüştürür. Yanıtın biçimi sabit ve yapısal tutulur:
+İlk çalışan retrieval sınırı `{lot_id, question_type, question, case_id?}` alanlarıyla `POST /api/retrieve` biçimindedir. Çalıştırılabilir serbest sorgu metni kabul edilmez. `question_type`; `ingredient_origin`, `why_warning`, `shared_facility` veya `risk_impact` kapalı enum değerlerinden biridir. Risk türünde `case_id` gerekir. Servis her türü gözden geçirilmiş graf izleme şablonuna dönüştürür. Bu uç LLM çağırmaz ve cevap üretmez:
 
 ```json
 {
-  "answer": "Bu partide kullanılan un, örnek Konya tarlasından gelen UN-01 kaydıyla ilişkilidir.",
-  "status": "structured_only",
-  "claims": [{"text": "Un kaydı UN-01 ile ilişkilidir", "support_ids": ["EV-UN-01"]}],
+  "lot_id": "BIS-001-A",
+  "question_type": "ingredient_origin",
+  "status": "retrieved_only",
+  "facts": {"product_name": "Sütlü Buğday Bisküvisi"},
   "graph_paths": [["TARLA-01", "DEGIRMEN-01", "UN-01", "URETIM-BIS-001-A", "BIS-001-A"]],
-  "evidence": [{"id": "EV-UN-01", "document_id": "EV-UN-01", "chunk_id": null}],
+  "evidence_ids": ["EV-UN-01"],
+  "chunks": [{"document_id": "EV-UN-01", "version": 1, "sha256": "...", "text": "..."}],
   "missing": [],
-  "snapshot_id": "demo-v1"
+  "generated_answer": null,
+  "graph_snapshot_id": "..."
 }
 ```
 
-`structured_only`, LLM üretimi içermeyen deterministik uygulama çıktısı demektir. İleride `generated` yalnızca cevap adaptörü tamamlandığında ve her olgusal iddia çözülebilir kanıt/graf yolu referansı taşıdığında döndürülmelidir. `insufficient_evidence`, `conflict` ve `stale_index` ayrı sonuçlardır. Kaynak kimliğinin bulunması tek başına yeterli değildir; iddia kaynağın içeriği ve kapsamıyla desteklenmelidir.
+`retrieved_only`, yalnız retrieval paketinin hazırlandığını ifade eder. İleride LLM adaptörü ancak model/proje anahtarı sağlandığında devreye girer; yanıt iddiaları `support_chunk_ids` ve `support_path_indexes` ile retrieval paketine bağlanır. `insufficient_evidence`, `conflict` ve `stale_index` ayrı sonuçlardır. Kaynak kimliğinin bulunması tek başına yeterli değildir; iddia kaynağın içeriği ve kapsamıyla desteklenmelidir.
 
 #### Retrieval öncesinde uygulanacak veri değişmezleri
 
@@ -223,12 +228,12 @@ Soru kümeleri: doğrudan içerik, çok adımlı kaynak, ortak hat, geri çağı
 
 ## 10. Açık kararlar
 
-Bu belge araştırma ve entegrasyon önerisidir; ürün kodu veya çalışan GraphRAG değildir. FoodGraph'ın ayrı bir dış araç olarak kastedilip kastedilmediği; kesin dil, model/embedding, internet/donanım, belge indeksi ve soru kapsamı henüz kesinleşmedi. Kaynak metindeki çok modluluk, ontoloji ve nöro-sembolik etiketleri otomatik gereksinim yapılmadı. Resim göstermek tek başına çok modlu GraphRAG sayılmaz.
+Bu belge araştırma ve entegrasyon tasarımıdır. FoodGraph, mevcut Python deposundaki lot grafı/retrieval modülleridir; ayrı bir dış araç entegrasyonu değildir. Leksik retrieval uygulanmıştır; model/embedding seçimi, OpenAI adaptörü, internet/donanım koşulu ve gerçek PDF/görsel belge hattı açık konulardır. Kaynak metindeki çok modluluk, ontoloji ve nöro-sembolik etiketleri otomatik gereksinim yapılmadı. Resim göstermek tek başına çok modlu GraphRAG sayılmaz.
 
 ## 11. İlk çalışan sürümden entegrasyon yolu (30 Kasım 2026)
 
-İlk teslimde Python/FastAPI, SQLite, NetworkX ve kiosk çalışır. Üç bisküvi, altı nihai parti ve kaynak kenarları `data/demo.json` içinde sentetiktir. Koddan lot çözme, ileri/geri izleme ve örnek kanıt erişimi vardır. Ayrı belge indeksi, embedding, OpenAI API çağrısı ve LLM cevabı henüz yoktur.
+İlk teslimde Python/FastAPI, SQLite, NetworkX ve kiosk çalışır. Üç bisküvi, altı nihai parti ve kaynak kenarları `data/demo.json` içinde sentetiktir. Koddan lot çözme, ileri/geri izleme, risk etki hesabı, append-only sentetik belge sürümü/manifesti ve graf kapsamlı leksik retrieval vardır. Embedding, OpenAI API çağrısı ve LLM cevabı henüz yoktur.
 
-Sonraki GraphRAG tesliminde hazır OpenAI Python SDK, Responses API ve `text-embedding-3-small` kullanılacak; model eğitimi yapılmayacak. Ürün/lot ve belge sürümü filtresi, FoodGraph yol seçimi, kanıt paketi ve atıf kontrolü bu projede geliştirilecek. Kullanıcı seçimi: OpenAI API ve ilk aşamada hazır genel ürün soruları. Sağlık filtresi API'ye gönderilmeyecek. Belgeler parçalara ayrılacak; her parça ürün/lot/sürüm ve kaynak kayda bağlanacak. Küçük veri setinde embedding vektörleri SQLite'ta tutulup benzerlik yerel hesaplanacak. Önce yalnız belge RAG'i, ardından aynı sorularda graf + belge GraphRAG'i uygulanıp doğruluk, kaynak desteği ve gecikme karşılaştırılacak. Model yoksa yapılandırılmış kiosk görünümü çalışmayı sürdürecek.
+LLM yanıt adaptörüne geçerken kullanıcıdan `OPENAI_API_KEY` (depo dışı ortam değişkeni) ve kullanılacak model adı gerekir. Responses API'ye yalnız `/api/retrieve` paketindeki sınırlı kanıt gönderilir; serbest SQL/graf aracı verilmez. Kişisel sağlık filtresi API'ye gönderilmez. Adapter henüz uygulanmadı; Python paketi veya dış çağrı yapılmadı. Embedding gerekiyorsa model seçimi/ücreti kullanıcıya sorulacak; küçük sentetik corpus için mevcut leksik baseline karşılaştırma tabanı olarak korunur. Model yoksa retrieval paketi ve yapılandırılmış kiosk görünümü çalışmayı sürdürür.
 
-Blockchain sonraki ayrı teslimdir: kaynak kayıtların içerik özetleri gerçek izinli ağa sabitlenecek; `pending`, `anchored` ve bütünlük hatası durumları ayrı gösterilecek. Kiosk bugünkü “henüz entegre edilmedi” bilgisini o doğrulama servisiyle değiştirecek. Git yalnız `main` üzerinde sürdürülecek; mimari ve kaynak belgeleri her davranış değişikliğinde güncellenecek.
+Blockchain entegrasyonunda önce ağ seçimi gerekir (mevcut öneri Besu QBFT, Fabric de açık alternatiftir). Gerçek ankraj için seçilen ağın JSON-RPC adresi/chain ID'si, sözleşme adresi/ABI'si ve işlem imzalayacak kurum anahtarı/rolü kullanıcı tarafından sağlanmalıdır; özel anahtar depoya veya kioska yazılmaz. `AnchorProvider` protokolü ve `AnchorRequest/AnchorReceipt` sözleşmeleri hazırdır; ağ sağlayıcısı henüz uygulanmadı. Dosyanın SHA-256 manifesti zincire girdi olur; özgün içerik zincir dışında kalır. `pending`, `confirmed`, `mismatch` durumları ayrı tutulur. Git yalnız `main` üzerinde sürdürülecek; mimari ve kaynak belgeleri her davranış değişikliğinde güncellenecek.

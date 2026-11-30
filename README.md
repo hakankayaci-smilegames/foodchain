@@ -2,11 +2,11 @@
 
 Market kioskunda okutulan ürün kodundan parti bazlı gıda geçmişine, içerik uyarılarına ve kayıt bütünlüğü kanıtlarına ulaşmayı hedefleyen TÜBİTAK 2204 prototipi.
 
-Durum: **yerel Python kiosk prototipi**. Çalışan blockchain ağı, GraphRAG, gerçek üretici entegrasyonu veya klinik doğrulama henüz yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
+Durum: **yerel Python kiosk + veri/retrieval prototipi**. OpenAI cevap üretimi, blockchain ağı, gerçek üretici entegrasyonu veya klinik doğrulama henüz yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
 
 Ürünler ve üretim geçmişleri kullanıcı talebiyle hayalî/sentetik hazırlanmıştır. Örnek gıda bisküvidir. Kiosk arayüzü yerel Python/Tkinter uygulamasıdır; tarayıcı ekranı kaldırılmıştır. Kod taşıyıcısı QR, içindeki veri parti kimliğidir. Python seçimi uygulamaya geçmiştir.
 
-GraphRAG entegrasyonu kullanıcı gereksinimi olarak eklendi. FoodGraph, gıda bilgi grafı için önerilen bileşen adı; kaynaklı graf/belge erişimi LLM açıklamasını destekleyecek. Henüz uygulanmadı.
+FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik metin kanıtları sürümlenip SHA-256 manifestleriyle tutuluyor; `/api/retrieve` graf yollarını ilgili belge parçalarına bağlıyor. Bu uç henüz LLM çağırmıyor. Blockchain bağlantısı da henüz yok.
 
 ## Belgeler
 
@@ -41,6 +41,6 @@ Bu PNG dosyalarını yazdırın veya başka bir ekranda açıp webcam'e gösteri
 
 `uv run pytest -q` kod çözme, QR üretim/okuma ve graf davranışını doğrular. Veriler açılışta `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; sürüm salt okunur demodur. Gelecekteki mobil istemci için FastAPI yalnız API olarak korunur; gerekirse `uv run uvicorn foodchain.app:app` ile başlatılabilir. API kökünde web arayüzü yoktur.
 
-Mevcut API ayrıca `/api/risk-cases` ve `/api/risk-cases/DEMO-RISK-UN-01/impact` uçlarında sentetik hammadde inceleme senaryosunu ve erişilen ürün partilerini sunar. Bu, gerçek bir kalite tespiti veya zincir doğrulaması değildir.
+Mevcut API ayrıca `/api/risk-cases` ve `/api/risk-cases/DEMO-RISK-UN-01/impact` uçlarında sentetik hammadde inceleme senaryosunu; `/api/documents` ve `/api/documents/{id}/verify` uçlarında belge manifesti/bütünlük durumunu; `POST /api/retrieve` uç noktasında da graf+belge kanıt paketini sunar. Bunlar gerçek kalite tespiti veya zincir doğrulaması değildir.
 
-GraphRAG ve blockchain arayüzde açıkça henüz entegre edilmedi durumundadır. Sonraki entegrasyon sırası [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır. Uygulama gerçek gıda güvenliği onayı vermez.
+GraphRAG retrieval temeli API'de bulunur; LLM ile üretilmiş cevap ve blockchain ankrajı henüz yoktur. Uygulama gerçek gıda güvenliği onayı vermez. Entegrasyon sınırları ve gerekli dış erişimler [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır.
