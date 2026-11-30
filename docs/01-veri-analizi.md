@@ -294,6 +294,7 @@ Bütün ayrıntıyı ilk ekrana yığmak yerine kullanıcı açtıkça ayrıntı
 | Diyabet bilgi görünümü | porsiyon ve karbonhidrat | genel tüketim yasağı üretilmez |
 | Yoğurtta sensör kesintisi | eksik zaman serisi | boşluk görünür, kesintisiz uyum iddiası yok |
 | Girdi lotu geri çağırma | ileri/geri sorgu | bağlı çıktı ve sevkler bulunur |
+| Sentetik hammadde kalite vakası | `RiskCase` ile kök lotu ve nedeni sabitlemek | kaynak girdi lotundan erişilen bitmiş partiler, marketler ve kanıt kimlikleri deterministik listelenir; gerçek risk iddiası üretilmez |
 | Kodda lot yok | ürün/parti ayrımı | kesin parti geçmişi açılmaz |
 | Veritabanı kaydı değiştirme | hash doğrulama | bütünlük uyumsuzluğu gösterilir |
 | Yetkili düzeltme | geçmişi korumak | eski kayıt ve yeni düzeltme birlikte bulunur |

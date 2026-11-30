@@ -41,6 +41,18 @@
       "carbs_per_100g": 74
     }
   ],
+  "risk_cases": [
+    {
+      "id": "DEMO-RISK-UN-01",
+      "subject_lot_id": "UN-01",
+      "hazard_code": "DEMO_QUALITY_HOLD",
+      "title": "Örnek hammadde incelemesi",
+      "reason": "Sentetik senaryoda UN-01 un partisinin kalite incelemesine alındığı varsayılmıştır.",
+      "status": "active",
+      "source_evidence_ids": ["EV-UN-01"],
+      "synthetic": true
+    }
+  ],
   "nodes": [
     {
       "id": "TARLA-01",

@@ -1,5 +1,13 @@
 # Değişiklik günlüğü
 
+## 2026-11-30 — RiskCase ve deterministik etki yayılımı
+
+- `RiskCaseRecord`, `RiskImpactPath` ve `RiskImpactResponse` alan sözleşmeleri eklendi.
+- Açıkça sentetik `DEMO-RISK-UN-01` vakası eklendi; hammadde lotundan etkilenen bitmiş lotlara ve market teslimlerine tam graf erişimi hesaplanıyor.
+- `/api/risk-cases` ve `/api/risk-cases/{case_id}/impact` salt okunur uçları eklendi; kanıt referansları doğrulanıyor.
+- Graf snapshot SHA-256'sı hesaplanıyor; bu zincir ankrajı olarak sunulmuyor.
+- SQLite/JSON seed hâlâ başlangıçta sıfırlanıyor; kalıcı risk olayı yazma, dosya manifesti ve blockchain sonraki adımlardır.
+
 ## 2026-11-30 — FoodGraph teknik diyagram analizi
 
 - Kullanıcının beş teknik görselini mevcut kodla karşılaştırdım; görseldeki iddia/etiketleri talimat veya uygulanmış yetenek olarak almadım.

@@ -7,6 +7,9 @@ import networkx as nx
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
+from foodchain.domain import RiskCaseRecord
+from foodchain.risk import calculate_impact
+
 ROOT = Path(__file__).resolve().parents[2]
 SEED = json.loads((ROOT / 'data/demo.json').read_text(encoding='utf-8'))
 DB_PATH = Path(os.environ.get('FOODCHAIN_DB', ROOT / 'data/demo.sqlite3'))
@@ -24,7 +27,7 @@ def connect():
 def seed():
     with connect() as con:
         con.execute('DELETE FROM records')
-        for kind in ('products', 'nodes', 'evidence'):
+        for kind in ('products', 'nodes', 'evidence', 'risk_cases'):
             for item in SEED[kind]:
                 con.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (kind, item['id'], json.dumps(item, ensure_ascii=False)))
         for i, item in enumerate(SEED['edges']):
@@ -109,3 +112,27 @@ def evidence(evidence_id: str):
     if not item:
         raise HTTPException(404, 'Belge bulunamadı')
     return dict(item, demo=True)
+
+
+@app.get('/api/risk-cases')
+def risk_cases():
+    return [RiskCaseRecord.model_validate(item).model_dump(mode='json') for item in all_records('risk_cases')]
+
+
+@app.get('/api/risk-cases/{case_id}/impact')
+def risk_case_impact(case_id: str):
+    raw_case = one_record('risk_cases', case_id)
+    if not raw_case:
+        raise HTTPException(404, 'Risk kaydı bulunamadı')
+    try:
+        case = RiskCaseRecord.model_validate(raw_case)
+        g = graph()
+        subject = g.nodes.get(case.subject_lot_id)
+        if not subject or subject.get('type') not in {'ingredient_lot', 'finished_lot'}:
+            raise ValueError('Risk kaydının özne kimliği bir hammadde/ürün partisi değil')
+        if any(one_record('evidence', evidence_id) is None for evidence_id in case.source_evidence_ids):
+            raise ValueError('Risk kaynağı kanıt kaydına bağlanmıyor')
+        result = calculate_impact(case, g, all_records('products'))
+    except (ValueError, KeyError) as exc:
+        raise HTTPException(422, f'Risk kaydı doğrulanamadı: {exc}') from exc
+    return result.model_dump(mode='json')

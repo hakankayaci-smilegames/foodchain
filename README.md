@@ -41,4 +41,6 @@ Bu PNG dosyalarını yazdırın veya başka bir ekranda açıp webcam'e gösteri
 
 `uv run pytest -q` kod çözme, QR üretim/okuma ve graf davranışını doğrular. Veriler açılışta `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; sürüm salt okunur demodur. Gelecekteki mobil istemci için FastAPI yalnız API olarak korunur; gerekirse `uv run uvicorn foodchain.app:app` ile başlatılabilir. API kökünde web arayüzü yoktur.
 
+Mevcut API ayrıca `/api/risk-cases` ve `/api/risk-cases/DEMO-RISK-UN-01/impact` uçlarında sentetik hammadde inceleme senaryosunu ve erişilen ürün partilerini sunar. Bu, gerçek bir kalite tespiti veya zincir doğrulaması değildir.
+
 GraphRAG ve blockchain arayüzde açıkça henüz entegre edilmedi durumundadır. Sonraki entegrasyon sırası [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır. Uygulama gerçek gıda güvenliği onayı vermez.

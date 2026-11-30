@@ -40,6 +40,7 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D12 | Uyarı ve bütünlük sonuçları LLM dışında hesaplanır | kaynak, kural ve blockchain sorumluluklarını korumak | mimari öneri |
 | D13 | Yerel Tkinter kiosk | Raspberry Pi ve dokunmatik ekranla Python uygulaması | uygulandı; eski HTML/CSS/JS kiosk kaldırıldı |
 | D14 | Webcam + QR, içerikte sentetik parti kimliği | kamera ile okunabilir ve parti çözümlemesine doğrudan bağlanır | uygulandı; gerçek Pi/webcam denemesi bekliyor |
+| D15 | Risk vakası ayrı kayıttır; etki alanı lot grafından deterministik hesaplanır | kaynağı ve etkilenen partileri denetlenebilir tutar | `DEMO-RISK-UN-01` ve salt okunur API uygulandı; gerçek vaka yönetimi değil |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
@@ -76,3 +77,7 @@ Kullanıcı uygulama planının yürütülmesini istedi. Python seçimi ve ilk t
 ## Donanım netleştirmesi — 30 Kasım 2026
 
 Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Kullanıcı tarayıcı tabanlı kiosk yaklaşımını reddetti. Yerel Python/Tkinter kiosk ve webcam ile QR okuma uygulandı; özel bir görsel kod biçimi geliştirilmez. QR içinde sentetik parti kimliği bulunur. Demo düğmeleri ve elle giriş, kamera çalışmazsa yedektir. Gerçek Pi donanımıyla performans doğrulaması bekliyor.
+
+## Veri/mimari geliştirmesi — 30 Kasım 2026
+
+Kullanıcı sonraki geliştirmede veri ve teknik mimariye öncelik verdi; görsel tasarım için dış katkıya açık olduğunu belirtti. İlk dilim: Pydantic risk sözleşmesi, açıkça sentetik risk vakası ve kanıt kaynaklı tam graf etki hesabı. UI değişikliği bu dilimin kapsamı değildir. Sonraki teknik dilim için belge sürümü + SHA-256 manifesti; daha sonra sürümlü belge parçaları ve grafla birlikte retrieval.
