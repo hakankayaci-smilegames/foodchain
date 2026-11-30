@@ -34,6 +34,8 @@ def test_evidence_and_kiosk():
     assert client.get('/api/evidence/nope').status_code == 404
     page = client.get('/').text
     assert 'FoodChain' in page and 'Sentetik demo' in page
+    assert 'Ürünü okutun' in page
+    assert 'Bir bisküvinin' not in page
 
 def test_trace_is_lot_specific_and_transport_visible():
     backward = client.get('/api/lots/BIS-001-A/trace?direction=backward').json()

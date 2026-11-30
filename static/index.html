@@ -1,1 +1,32 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FoodChain • Gıda geçmişi</title><link rel="stylesheet" href="/static/style.css"></head><body><header><div class="brand">FOODCHAIN <span>✳</span></div><div class="badge">Sentetik demo · gerçek ürün değil</div></header><main><section class="hero"><p class="eyebrow">GIDANIN YOLCULUĞU</p><h1>Bir bisküvinin<br><em>hikâyesini</em> keşfet.</h1><p>Ürün kodunu okut veya örneklerden birini seç. İçeriğini, kaynağını ve üretim adımlarını incele.</p><form id="scan-form"><label for="code">Ürün veya parti kodu</label><div class="input-row"><input id="code" autocomplete="off" placeholder="Örn. FC-BIS-001-A"><button type="submit">Geçmişi göster <span>↗</span></button></div></form><div id="error" role="alert"></div><div id="samples" class="samples"></div></section><section id="result" class="result hidden" aria-live="polite"></section></main><footer>FoodChain · TÜBİTAK 2204 prototipi · Tüm ürünler ve belgeler hayalîdir.</footer><script src="/static/app.js" defer></script></body></html>
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodChain Kiosk</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">FoodChain <span>●</span></div>
+    <div class="demo-label">Sentetik demo · Gerçek ürün değil</div>
+  </header>
+  <main>
+    <section id="scan-screen" class="scan-screen">
+      <div class="scan-stage" aria-hidden="true"><div class="scan-frame"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span><div class="scan-icon">▦</div></div></div>
+      <div class="scan-copy">
+
+        <h1>Ürünü okutun</h1>
+        <p>Ürünün içeriğini ve üretim yolculuğunu burada görün.</p>
+        <div class="reader-note">Okuyucu bağlantısı hazırlanıyor. Aşağıdaki hayalî ürünlerle demoyu deneyebilirsiniz.</div>
+        <div id="samples" class="samples" aria-label="Demo ürünleri"></div>
+        <details class="manual-entry"><summary>Kodu elle gir</summary><form id="scan-form"><label for="code">Ürün veya parti kodu</label><div class="input-row"><input id="code" autocomplete="off" placeholder="FC-BIS-001-A"><button type="submit">Göster</button></div></form></details>
+        <div id="error" role="alert"></div>
+      </div>
+    </section>
+    <section id="result" class="result hidden" aria-live="polite"></section>
+  </main>
+  <footer>FoodChain · TÜBİTAK 2204 prototipi</footer>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

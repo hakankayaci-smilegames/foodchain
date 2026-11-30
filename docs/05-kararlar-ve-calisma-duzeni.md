@@ -68,3 +68,7 @@ Depo: `https://github.com/hakankayaci-smilegames/foodchain`.
 ## Uygulama kararı — 30 Kasım 2026
 
 Kullanıcı uygulama planının yürütülmesini istedi. Python seçimi ve ilk teslimin kiosk + FoodGraph olması kullanıcı yanıtıyla kesinleşti. OpenAI API ve hazır soru düğmeleri sonraki GraphRAG aşaması için kullanıcı tercihidir. İlk çalışan sürümde SQLite, FastAPI, NetworkX ve basit web arayüzü uygulandı; Besu/GraphRAG seçimleri uygulanmış karar değildir.
+
+## Donanım netleştirmesi — 30 Kasım 2026
+
+Kullanıcının elinde Raspberry Pi, webcam ve dokunmatik ekran vardır. Tarama yöntemi karara bağlanmadı. Kiosk arayüzü doğrudan okutma görevine göre düzenlendi; geçici demo düğmeleri ve elle giriş gerçek okuyucunun yerine geçecek son karar değildir.

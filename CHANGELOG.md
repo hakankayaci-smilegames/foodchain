@@ -29,3 +29,9 @@
 - Türkçe kiosk ekranı, içerik uyarıları, parti geçmişi, taşıma ve örnek kaynak erişimi eklendi.
 - GraphRAG/OpenAI ve blockchain sonraki aşama olarak belgelendi; arayüzde henüz entegre edilmedi durumu görünür.
 - API ve graf davranışı pytest ile doğrulandı. Gerçek okuyucu donanımı, mobil cihaz ve blockchain ağı test edilmedi.
+
+## 2026-11-30 — Kiosk giriş ekranı düzeltmesi
+
+- Tanıtım tarzı giriş kaldırıldı; kiosk doğrudan okutma görevini gösteriyor.
+- Webcam, Raspberry Pi ve dokunmatik ekran envanteri belgelendi; tarama yöntemi açık karar olarak tutuldu.
+- Geçici örnek ürün ve elle giriş demo için bırakıldı.

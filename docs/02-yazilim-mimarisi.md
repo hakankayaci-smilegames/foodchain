@@ -107,3 +107,7 @@ Kesin dil seçimi; bisküvi varyantları; kiosk donanımı/işletim sistemi; eki
 ## İlk uygulama durumu — 30 Kasım 2026
 
 Python 3.12, FastAPI, SQLite ve NetworkX ile salt okunur sentetik demo uygulandı. `data/demo.json` başlangıç kaynağıdır; uygulama açılışında SQLite yeniden doldurulur. `/api/products`, `/api/resolve`, `/api/lots/{lot_id}`, `/api/lots/{lot_id}/trace`, `/api/evidence/{evidence_id}` ve `/api/health` çalışır. Kiosk HTML/CSS/JavaScript ile sunulur. Bu ilk sürümde yazma paneli, imza, outbox, gerçek blockchain, belge indeksi veya LLM bulunmaz; yukarıdaki bölümler sonraki mimari hedefleri tarif eder.
+
+## Kiosk donanımı ve giriş kararı — 30 Kasım 2026
+
+Kullanıcıda Raspberry Pi, webcam ve dokunmatik ekran bulunmaktadır. Kodun webcam ile mi, ayrı bir barkod/QR okuyucuyla mı okunacağı henüz seçilmedi. Şimdiki kiosk doğrudan “Ürünü okutun” ekranını açar; örnek ürünler ve elle kod girişi geçici demo girişleridir. Ekrandaki tarama çerçevesi canlı kamera görüntüsü değildir. Tarayıcı adaptörü daha sonra kod metnini mevcut `/api/resolve` akışına verecek; kamera izni, cihaz API ve okuyucu seçimi donanım denemesiyle belirlenecek.

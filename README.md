@@ -29,6 +29,6 @@ uv sync --python 3.12
 uv run uvicorn foodchain.app:app --reload
 ```
 
-Tarayıcıda `http://127.0.0.1:8000` açın. Üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi bir parti kodu girin. Kiosk ürün/parti, içerik, karbonhidrat, kaynak grafı, üretim ve taşıma adımlarını gösterir. `uv run pytest -q` API ve graf davranışını doğrular. Veriler uygulama başlangıcında `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; bu ilk sürüm salt okunur demodur. Kod yalnız ürün çeşidini belirliyorsa lot geçmişi açılmaz.
+Tarayıcıda `http://127.0.0.1:8000` açın. Üç hayalî bisküviden birini seçin veya `FC-BIS-001-A` gibi bir parti kodu girin. Kiosk açılışta doğrudan okutma ekranını gösterir. Okuma donanımı seçilene kadar örnek ürün düğmeleri veya elle kod girişi kullanılabilir. Kiosk ürün/parti, içerik, karbonhidrat, kaynak grafı, üretim ve taşıma adımlarını gösterir. `uv run pytest -q` API ve graf davranışını doğrular. Veriler uygulama başlangıcında `data/demo.json` dosyasından `data/demo.sqlite3` içine yeniden yüklenir; bu ilk sürüm salt okunur demodur. Kod yalnız ürün çeşidini belirliyorsa lot geçmişi açılmaz.
 
 GraphRAG ve blockchain arayüzde açıkça henüz entegre edilmedi durumundadır. Sonraki entegrasyon sırası [FoodGraph belgesinde](docs/06-foodgraph-ve-graphrag.md) açıklanır. Uygulama gerçek gıda güvenliği onayı vermez.
