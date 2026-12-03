@@ -131,6 +131,10 @@ class IdleScreen(QWidget):
         for fx, fy in ((0.2, 0.2), (0.6, 0.2), (0.2, 0.6)):
             p.drawRoundedRect(QRectF(x0 + g * fx, y0 + g * fy, s, s), s * 0.2, s * 0.2)
         p.drawRoundedRect(QRectF(x0 + g * 0.62, y0 + g * 0.62, s * 0.55, s * 0.55), 2, 2)
+        p.setFont(font(self.w.th, self.w.th.px(22), QFont.Weight.DemiBold))
+        p.setPen(QColor("#D7EBE1"))
+        top = c.y() + base * 1.3
+        p.drawText(QRectF(0, top, self.width(), self.w.th.px(40)), Qt.AlignmentFlag.AlignCenter, "Okutmak için basın")
         p.end()
 
 
