@@ -184,6 +184,11 @@ class KioskWindow(QMainWindow):
         self._show(screens.label_screen(self, page_index),
                    lambda: self.show_label(page_index, push=False), push=False)
 
+    def show_certificate(self) -> None:
+        self._history = [self.show_product]
+        self._current = None
+        self._show(screens.certificate_screen(self), self.show_certificate, push=False)
+
     # lifecycle ------------------------------------------------------------------------------
     def closeEvent(self, event) -> None:  # noqa: N802
         self.camera.stop()
@@ -228,6 +233,7 @@ def render_shots(window: KioskWindow, out: Path, code: str) -> None:
     for i, qtype in enumerate(("ingredient_origin", "why_warning", "shared_facility")):
         window.show_question(qtype); shot(f"06-question-{i + 1}")
     window.show_label(); shot("07-label")
+    window.show_certificate(); shot("08-certificate")
 
 
 def main(argv: list[str] | None = None) -> None:

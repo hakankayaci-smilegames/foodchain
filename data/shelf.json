@@ -1,0 +1,3885 @@
+{
+  "products": [
+    {
+      "id": "BIS-001",
+      "name": "Mivora Luniva",
+      "ingredients": [
+        "buğday unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
+        "süt tozu",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
+      ],
+      "warnings": [
+        "gluten",
+        "süt"
+      ],
+      "carbs_per_100g": 68,
+      "brand_id": "BR-MIVORA",
+      "brand_name": "Mivora",
+      "series": "Luniva",
+      "product_description": "Süt tozlu buğday bisküvisi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 125,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 452,
+        "fat_g": 15,
+        "saturated_fat_g": 3.2,
+        "carbohydrate_g": 68,
+        "sugars_g": 22,
+        "fiber_g": 2.8,
+        "protein_g": 9.8,
+        "salt_g": 0.65
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "may_contain": [],
+      "halal_certificate_id": "HLL-BIS-001"
+    },
+    {
+      "id": "BIS-002",
+      "name": "Mivora Kavrino",
+      "ingredients": [
+        "buğday unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
+        "fındık",
+        "kakao tozu",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
+      ],
+      "warnings": [
+        "gluten",
+        "fındık"
+      ],
+      "carbs_per_100g": 62,
+      "brand_id": "BR-MIVORA",
+      "brand_name": "Mivora",
+      "series": "Kavrino",
+      "product_description": "Fındık parçacıklı kakaolu bisküvi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 110,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 475,
+        "fat_g": 21,
+        "saturated_fat_g": 4.5,
+        "carbohydrate_g": 62,
+        "sugars_g": 25,
+        "fiber_g": 5,
+        "protein_g": 7,
+        "salt_g": 0.52
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "may_contain": [],
+      "halal_certificate_id": "HLL-BIS-002"
+    },
+    {
+      "id": "BIS-003",
+      "name": "Tanelio Pofira",
+      "ingredients": [
+        "mısır unu",
+        "pirinç unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
+      ],
+      "warnings": [
+        "bilgi_yetersiz"
+      ],
+      "carbs_per_100g": 74,
+      "brand_id": "BR-TANELIO",
+      "brand_name": "Tanelio",
+      "series": "Pofira",
+      "product_description": "Mısır ve pirinç unlu çıtır bisküvi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 90,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 438,
+        "fat_g": 13,
+        "saturated_fat_g": 1.5,
+        "carbohydrate_g": 74,
+        "sugars_g": 14,
+        "fiber_g": 2,
+        "protein_g": 5.2,
+        "salt_g": 0.45
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "incomplete",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "may_contain": [],
+      "halal_certificate_id": "HLL-BIS-003"
+    },
+    {
+      "id": "KRM-001",
+      "name": "Lorvena Kakaolu Krem",
+      "ingredients": [
+        "buğday unu",
+        "şeker",
+        "bitkisel yağ (palm, ayçiçek)",
+        "kakao (%4,5)",
+        "glikoz şurubu",
+        "süt tozu",
+        "kabartıcılar (amonyum bikarbonat, sodyum bikarbonat)",
+        "emülgatör (soya lesitini)",
+        "tuz",
+        "aroma verici (vanilin)"
+      ],
+      "warnings": [
+        "gluten",
+        "süt",
+        "soya"
+      ],
+      "may_contain": [
+        "fındık"
+      ],
+      "carbs_per_100g": 68,
+      "brand_id": "BR-LORVENA",
+      "brand_name": "Lorvena",
+      "series": "Kakaolu Krem",
+      "product_description": "Kakaolu kremalı sandviç bisküvi",
+      "manufacturer_id": "ORG-LORVENA",
+      "manufacturer_name": "Lorvena Gıda Sanayi A.Ş.",
+      "net_weight_g": 100,
+      "serving_g": 25,
+      "nutrition_per_100g": {
+        "energy_kcal": 485,
+        "fat_g": 20,
+        "saturated_fat_g": 9.5,
+        "carbohydrate_g": 68,
+        "sugars_g": 34,
+        "fiber_g": 3.0,
+        "protein_g": 5.8,
+        "salt_g": 0.45
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-KRM-001"
+    },
+    {
+      "id": "BIS-004",
+      "name": "Lorvena Petibör",
+      "ingredients": [
+        "buğday unu",
+        "şeker",
+        "bitkisel yağ (palm)",
+        "glikoz-fruktoz şurubu",
+        "süt tozu",
+        "kabartıcılar (amonyum bikarbonat, sodyum bikarbonat)",
+        "tuz",
+        "aroma verici (vanilin)"
+      ],
+      "warnings": [
+        "gluten",
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 74,
+      "brand_id": "BR-LORVENA",
+      "brand_name": "Lorvena",
+      "series": "Petibör",
+      "product_description": "Sade petibör bisküvi",
+      "manufacturer_id": "ORG-LORVENA",
+      "manufacturer_name": "Lorvena Gıda Sanayi A.Ş.",
+      "net_weight_g": 175,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 440,
+        "fat_g": 12,
+        "saturated_fat_g": 5.5,
+        "carbohydrate_g": 74,
+        "sugars_g": 22,
+        "fiber_g": 2.5,
+        "protein_g": 7.5,
+        "salt_g": 0.7
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-BIS-004"
+    },
+    {
+      "id": "GOF-001",
+      "name": "Nobira Fındıklı Gofret",
+      "ingredients": [
+        "şeker",
+        "bitkisel yağ (palm)",
+        "buğday unu",
+        "fındık (%12)",
+        "süt tozu",
+        "kakao",
+        "peynir altı suyu tozu",
+        "emülgatör (soya lesitini)",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz",
+        "aroma verici"
+      ],
+      "warnings": [
+        "gluten",
+        "süt",
+        "fındık",
+        "soya"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 60,
+      "brand_id": "BR-NOBIRA",
+      "brand_name": "Nobira",
+      "series": "Fındıklı Gofret",
+      "product_description": "Fındık kremalı, sütlü çikolata kaplı gofret",
+      "manufacturer_id": "ORG-LORVENA",
+      "manufacturer_name": "Lorvena Gıda Sanayi A.Ş.",
+      "net_weight_g": 36,
+      "serving_g": 36,
+      "nutrition_per_100g": {
+        "energy_kcal": 530,
+        "fat_g": 29,
+        "saturated_fat_g": 14,
+        "carbohydrate_g": 60,
+        "sugars_g": 40,
+        "fiber_g": 2.6,
+        "protein_g": 6.5,
+        "salt_g": 0.2
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-GOF-001"
+    },
+    {
+      "id": "CIK-001",
+      "name": "Nobira Sütlü Tablet",
+      "ingredients": [
+        "şeker",
+        "kakao yağı",
+        "süt tozu (%18)",
+        "kakao kitlesi",
+        "peynir altı suyu tozu",
+        "emülgatör (soya lesitini)",
+        "aroma verici (vanilin)"
+      ],
+      "warnings": [
+        "süt",
+        "soya"
+      ],
+      "may_contain": [
+        "fındık",
+        "gluten"
+      ],
+      "carbs_per_100g": 57,
+      "brand_id": "BR-NOBIRA",
+      "brand_name": "Nobira",
+      "series": "Sütlü Tablet",
+      "product_description": "Sütlü çikolata",
+      "manufacturer_id": "ORG-LORVENA",
+      "manufacturer_name": "Lorvena Gıda Sanayi A.Ş.",
+      "net_weight_g": 80,
+      "serving_g": 25,
+      "nutrition_per_100g": {
+        "energy_kcal": 545,
+        "fat_g": 31,
+        "saturated_fat_g": 19,
+        "carbohydrate_g": 57,
+        "sugars_g": 55,
+        "fiber_g": 1.8,
+        "protein_g": 7.0,
+        "salt_g": 0.25
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-FAB-LRV-04"
+    },
+    {
+      "id": "CPS-001",
+      "name": "Kumbel Klasik Tuzlu",
+      "ingredients": [
+        "patates",
+        "ayçiçek yağı",
+        "tuz"
+      ],
+      "warnings": [],
+      "may_contain": [],
+      "carbs_per_100g": 51,
+      "brand_id": "BR-KUMBEL",
+      "brand_name": "Kumbel",
+      "series": "Klasik Tuzlu",
+      "product_description": "Tuzlu patates cipsi",
+      "manufacturer_id": "ORG-KUMBEL",
+      "manufacturer_name": "Kumbel Atıştırmalık Ürünleri A.Ş.",
+      "net_weight_g": 110,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 535,
+        "fat_g": 33,
+        "saturated_fat_g": 3.2,
+        "carbohydrate_g": 51,
+        "sugars_g": 0.6,
+        "fiber_g": 4.5,
+        "protein_g": 6.3,
+        "salt_g": 1.3
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-CPS-001"
+    },
+    {
+      "id": "CPS-002",
+      "name": "Kumbel Peynirli Mısır",
+      "ingredients": [
+        "mısır unu",
+        "ayçiçek yağı",
+        "peynir çeşnisi (peynir tozu, peynir altı suyu tozu, tuz, aroma vericiler)",
+        "tuz"
+      ],
+      "warnings": [
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 62,
+      "brand_id": "BR-KUMBEL",
+      "brand_name": "Kumbel",
+      "series": "Peynirli Mısır",
+      "product_description": "Peynir çeşnili mısır cipsi",
+      "manufacturer_id": "ORG-KUMBEL",
+      "manufacturer_name": "Kumbel Atıştırmalık Ürünleri A.Ş.",
+      "net_weight_g": 115,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 495,
+        "fat_g": 24,
+        "saturated_fat_g": 2.5,
+        "carbohydrate_g": 62,
+        "sugars_g": 3.0,
+        "fiber_g": 4.6,
+        "protein_g": 6.5,
+        "salt_g": 1.4
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [
+        "glutensiz"
+      ],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-CPS-002"
+    },
+    {
+      "id": "CPS-003",
+      "name": "Kumbel Acı Biberli",
+      "ingredients": [
+        "patates",
+        "ayçiçek yağı",
+        "acı biber çeşnisi (kırmızı biber, sarımsak tozu, tuz, şeker, maltodekstrin, aroma verici)",
+        "tuz"
+      ],
+      "warnings": [],
+      "may_contain": [
+        "süt"
+      ],
+      "carbs_per_100g": 52,
+      "brand_id": "BR-KUMBEL",
+      "brand_name": "Kumbel",
+      "series": "Acı Biberli",
+      "product_description": "Acı biber çeşnili patates cipsi",
+      "manufacturer_id": "ORG-KUMBEL",
+      "manufacturer_name": "Kumbel Atıştırmalık Ürünleri A.Ş.",
+      "net_weight_g": 110,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 530,
+        "fat_g": 32,
+        "saturated_fat_g": 3.0,
+        "carbohydrate_g": 52,
+        "sugars_g": 2.2,
+        "fiber_g": 4.4,
+        "protein_g": 6.1,
+        "salt_g": 1.6
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": null
+    },
+    {
+      "id": "SUT-001",
+      "name": "Yelmira Tam Yağlı Süt",
+      "ingredients": [
+        "inek sütü (%3,3 yağ)"
+      ],
+      "warnings": [
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 4.7,
+      "brand_id": "BR-YELMIRA",
+      "brand_name": "Yelmira",
+      "series": "Tam Yağlı Süt",
+      "product_description": "UHT tam yağlı inek sütü",
+      "manufacturer_id": "ORG-YELMIRA",
+      "manufacturer_name": "Yelmira Süt ve Süt Ürünleri A.Ş.",
+      "net_weight_g": 1000,
+      "serving_g": 200,
+      "nutrition_per_100g": {
+        "energy_kcal": 61,
+        "fat_g": 3.3,
+        "saturated_fat_g": 2.1,
+        "carbohydrate_g": 4.7,
+        "sugars_g": 4.7,
+        "fiber_g": 0.0,
+        "protein_g": 3.1,
+        "salt_g": 0.1
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Açılmadan oda sıcaklığında; açıldıktan sonra buzdolabında 3 gün içinde tüketiniz.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-SUT-001"
+    },
+    {
+      "id": "YOG-001",
+      "name": "Yelmira Süzme Yoğurt",
+      "ingredients": [
+        "pastörize inek sütü",
+        "süt tozu",
+        "yoğurt kültürü"
+      ],
+      "warnings": [
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 4.5,
+      "brand_id": "BR-YELMIRA",
+      "brand_name": "Yelmira",
+      "series": "Süzme Yoğurt",
+      "product_description": "Süzme inek yoğurdu",
+      "manufacturer_id": "ORG-YELMIRA",
+      "manufacturer_name": "Yelmira Süt ve Süt Ürünleri A.Ş.",
+      "net_weight_g": 750,
+      "serving_g": 100,
+      "nutrition_per_100g": {
+        "energy_kcal": 95,
+        "fat_g": 5.0,
+        "saturated_fat_g": 3.3,
+        "carbohydrate_g": 4.5,
+        "sugars_g": 4.5,
+        "fiber_g": 0.0,
+        "protein_g": 8.0,
+        "salt_g": 0.1
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "+2 / +6 °C'de saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-YOG-001"
+    },
+    {
+      "id": "AYR-001",
+      "name": "Yelmira Ayran",
+      "ingredients": [
+        "yoğurt (pastörize inek sütü, yoğurt kültürü)",
+        "su",
+        "tuz"
+      ],
+      "warnings": [
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 2.5,
+      "brand_id": "BR-YELMIRA",
+      "brand_name": "Yelmira",
+      "series": "Ayran",
+      "product_description": "Tuzlu ayran",
+      "manufacturer_id": "ORG-YELMIRA",
+      "manufacturer_name": "Yelmira Süt ve Süt Ürünleri A.Ş.",
+      "net_weight_g": 300,
+      "serving_g": 300,
+      "nutrition_per_100g": {
+        "energy_kcal": 36,
+        "fat_g": 1.8,
+        "saturated_fat_g": 1.2,
+        "carbohydrate_g": 2.5,
+        "sugars_g": 2.5,
+        "fiber_g": 0.0,
+        "protein_g": 2.2,
+        "salt_g": 0.6
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "+2 / +6 °C'de saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-AYR-001"
+    },
+    {
+      "id": "PNR-001",
+      "name": "Yelmira Klasik Beyaz",
+      "ingredients": [
+        "pastörize inek sütü",
+        "tuz",
+        "peynir mayası (mikrobiyal)",
+        "peynir kültürü",
+        "kalsiyum klorür"
+      ],
+      "warnings": [
+        "süt"
+      ],
+      "may_contain": [],
+      "carbs_per_100g": 1.5,
+      "brand_id": "BR-YELMIRA",
+      "brand_name": "Yelmira",
+      "series": "Klasik Beyaz",
+      "product_description": "Tam yağlı inek beyaz peyniri",
+      "manufacturer_id": "ORG-YELMIRA",
+      "manufacturer_name": "Yelmira Süt ve Süt Ürünleri A.Ş.",
+      "net_weight_g": 500,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 270,
+        "fat_g": 22,
+        "saturated_fat_g": 15,
+        "carbohydrate_g": 1.5,
+        "sugars_g": 1.5,
+        "fiber_g": 0.0,
+        "protein_g": 16,
+        "salt_g": 3.0
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "+2 / +6 °C'de, salamura içinde saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-PNR-001"
+    },
+    {
+      "id": "KRK-001",
+      "name": "Tanelio Susamlı Çubuk",
+      "ingredients": [
+        "buğday unu",
+        "bitkisel yağ (ayçiçek)",
+        "susam (%6)",
+        "tuz",
+        "maya",
+        "kabartıcı (sodyum bikarbonat)",
+        "şeker"
+      ],
+      "warnings": [
+        "gluten",
+        "susam"
+      ],
+      "may_contain": [
+        "süt"
+      ],
+      "carbs_per_100g": 64,
+      "brand_id": "BR-TANELIO",
+      "brand_name": "Tanelio",
+      "series": "Susamlı Çubuk",
+      "product_description": "Susamlı tuzlu kraker",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 150,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 470,
+        "fat_g": 18,
+        "saturated_fat_g": 8.0,
+        "carbohydrate_g": 64,
+        "sugars_g": 6.0,
+        "fiber_g": 4.0,
+        "protein_g": 10,
+        "salt_g": 1.8
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-KRK-001"
+    },
+    {
+      "id": "BIS-005",
+      "name": "Mivora Yulaflı",
+      "ingredients": [
+        "yulaf ezmesi (%22)",
+        "tam buğday unu",
+        "şeker",
+        "bitkisel yağ (ayçiçek)",
+        "süt tozu",
+        "kabartıcı (sodyum bikarbonat)",
+        "tuz"
+      ],
+      "warnings": [
+        "gluten",
+        "süt"
+      ],
+      "may_contain": [
+        "fındık"
+      ],
+      "carbs_per_100g": 66,
+      "brand_id": "BR-MIVORA",
+      "brand_name": "Mivora",
+      "series": "Yulaflı",
+      "product_description": "Yulaflı tam buğday bisküvisi",
+      "manufacturer_id": "ORG-VELNORA",
+      "manufacturer_name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "net_weight_g": 150,
+      "serving_g": 30,
+      "nutrition_per_100g": {
+        "energy_kcal": 465,
+        "fat_g": 18,
+        "saturated_fat_g": 8.0,
+        "carbohydrate_g": 66,
+        "sugars_g": 21,
+        "fiber_g": 5.5,
+        "protein_g": 8.0,
+        "salt_g": 0.8
+      },
+      "nutrition_basis": "synthetic_label_declaration",
+      "synthetic": true,
+      "allergen_declaration_status": "declared",
+      "storage_instructions": "Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklayınız.",
+      "traceability_scope": "partial_demo",
+      "cross_contact_assessment": "not_documented",
+      "suitability_assessment": "not_performed",
+      "label_claims": [],
+      "shelf_demo": true,
+      "featured": true,
+      "halal_certificate_id": "HLL-BIS-005"
+    }
+  ],
+  "risk_cases": [
+    {
+      "id": "DEMO-RISK-UN-01",
+      "subject_lot_id": "UN-01",
+      "hazard_code": "DEMO_QUALITY_HOLD",
+      "title": "Örnek hammadde incelemesi",
+      "reason": "Sentetik senaryoda UN-01 un partisinin kalite incelemesine alındığı varsayılmıştır.",
+      "status": "active",
+      "source_evidence_ids": [
+        "EV-UN-01"
+      ],
+      "synthetic": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "TARLA-01",
+      "type": "farm",
+      "label": "Hasvera Kooperatifi · Konya buğday parseli HV-42",
+      "synthetic": true,
+      "organization_id": "ORG-HASVERA"
+    },
+    {
+      "id": "DEGIRMEN-01",
+      "type": "facility",
+      "label": "Tanevra · Karatay Öğütme Tesisi",
+      "synthetic": true,
+      "organization_id": "ORG-TANEVRA",
+      "facility_role": "supplier_processing"
+    },
+    {
+      "id": "UN-01",
+      "type": "ingredient_lot",
+      "label": "Buğday unu partisi UN-01",
+      "synthetic": true
+    },
+    {
+      "id": "SUT-01",
+      "type": "ingredient_lot",
+      "label": "Süt tozu partisi SUT-01",
+      "synthetic": true
+    },
+    {
+      "id": "FINDIK-01",
+      "type": "ingredient_lot",
+      "label": "Fındık partisi FINDIK-01",
+      "synthetic": true
+    },
+    {
+      "id": "MISIR-01",
+      "type": "ingredient_lot",
+      "label": "Mısır unu MISIR-01",
+      "synthetic": true
+    },
+    {
+      "id": "PIRINC-01",
+      "type": "ingredient_lot",
+      "label": "Pirinç unu PIRINC-01",
+      "synthetic": true
+    },
+    {
+      "id": "FAB-01",
+      "type": "facility",
+      "label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "synthetic": true,
+      "organization_id": "ORG-VELNORA",
+      "facility_role": "manufacturing"
+    },
+    {
+      "id": "BIS-001-A",
+      "type": "finished_lot",
+      "label": "Mivora Luniva · parti A",
+      "synthetic": true,
+      "product_id": "BIS-001",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-001-261116-A",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 2400
+    },
+    {
+      "id": "BIS-001-B",
+      "type": "finished_lot",
+      "label": "Mivora Luniva · parti B",
+      "synthetic": true,
+      "product_id": "BIS-001",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-001-261117-B",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 1800
+    },
+    {
+      "id": "BIS-002-A",
+      "type": "finished_lot",
+      "label": "Mivora Kavrino · parti A",
+      "synthetic": true,
+      "product_id": "BIS-002",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-002-261116-A",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 2400
+    },
+    {
+      "id": "BIS-002-B",
+      "type": "finished_lot",
+      "label": "Mivora Kavrino · parti B",
+      "synthetic": true,
+      "product_id": "BIS-002",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-002-261117-B",
+      "production_line_id": "VL-HAT-01",
+      "quantity_packs": 1800
+    },
+    {
+      "id": "BIS-003-A",
+      "type": "finished_lot",
+      "label": "Tanelio Pofira · parti A",
+      "synthetic": true,
+      "product_id": "BIS-003",
+      "production_date": "2026-11-16",
+      "best_before_date": "2027-05-16",
+      "manufacturer_lot_code": "VL-003-261116-A",
+      "production_line_id": "VL-HAT-02",
+      "quantity_packs": 2400
+    },
+    {
+      "id": "BIS-003-B",
+      "type": "finished_lot",
+      "label": "Tanelio Pofira · parti B",
+      "synthetic": true,
+      "product_id": "BIS-003",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "VL-003-261117-B",
+      "production_line_id": "VL-HAT-02",
+      "quantity_packs": 1800
+    },
+    {
+      "id": "TASIMA-01",
+      "type": "transport",
+      "label": "Rotiva Lojistik · Konya dağıtım operasyonu",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "MARKET-01",
+      "type": "market",
+      "label": "Rafelya · Selçuklu mağazası",
+      "synthetic": true,
+      "organization_id": "ORG-RAFELYA"
+    },
+    {
+      "id": "URETIM-BIS-001-A",
+      "type": "production",
+      "label": "Velnora · Mivora Luniva üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-001-B",
+      "type": "production",
+      "label": "Velnora · Mivora Luniva üretimi / B",
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-002-A",
+      "type": "production",
+      "label": "Velnora · Mivora Kavrino üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-002-B",
+      "type": "production",
+      "label": "Velnora · Mivora Kavrino üretimi / B",
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-003-A",
+      "type": "production",
+      "label": "Velnora · Tanelio Pofira üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-003-B",
+      "type": "production",
+      "label": "Velnora · Tanelio Pofira üretimi / B",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-BIS-001-A",
+      "type": "transport",
+      "label": "Rotiva · Mivora Luniva sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "SEVK-BIS-001-B",
+      "type": "transport",
+      "label": "Rotiva · Mivora Luniva sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "SEVK-BIS-002-A",
+      "type": "transport",
+      "label": "Rotiva · Mivora Kavrino sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "SEVK-BIS-002-B",
+      "type": "transport",
+      "label": "Rotiva · Mivora Kavrino sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "SEVK-BIS-003-A",
+      "type": "transport",
+      "label": "Rotiva · Tanelio Pofira sevkiyatı / A",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "SEVK-BIS-003-B",
+      "type": "transport",
+      "label": "Rotiva · Tanelio Pofira sevkiyatı / B",
+      "synthetic": true,
+      "organization_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "FAB-LRV",
+      "type": "facility",
+      "label": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "organization_id": "ORG-LORVENA",
+      "facility_role": "manufacturing",
+      "synthetic": true
+    },
+    {
+      "id": "LRV-HAT-1",
+      "type": "production_line",
+      "label": "Lorvena · Bisküvi hattı 1",
+      "facility_id": "FAB-LRV",
+      "organization_id": "ORG-LORVENA",
+      "families": [
+        "krem bisküvi",
+        "petibör",
+        "kraker"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "LRV-HAT-2",
+      "type": "production_line",
+      "label": "Lorvena · Gofret ve çikolata hattı 2",
+      "facility_id": "FAB-LRV",
+      "organization_id": "ORG-LORVENA",
+      "families": [
+        "gofret",
+        "çikolata"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "FAB-KMB",
+      "type": "facility",
+      "label": "Kumbel · Niğde Cips Tesisi",
+      "organization_id": "ORG-KUMBEL",
+      "facility_role": "manufacturing",
+      "synthetic": true
+    },
+    {
+      "id": "KMB-HAT-1",
+      "type": "production_line",
+      "label": "Kumbel · Patates cipsi hattı",
+      "facility_id": "FAB-KMB",
+      "organization_id": "ORG-KUMBEL",
+      "families": [
+        "patates cipsi"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "KMB-HAT-2",
+      "type": "production_line",
+      "label": "Kumbel · Mısır cipsi ve çeşnilendirme hattı",
+      "facility_id": "FAB-KMB",
+      "organization_id": "ORG-KUMBEL",
+      "families": [
+        "mısır cipsi",
+        "patates cipsi"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "FAB-YLM",
+      "type": "facility",
+      "label": "Yelmira · Bolu Süt İşleme Tesisi",
+      "organization_id": "ORG-YELMIRA",
+      "facility_role": "manufacturing",
+      "synthetic": true
+    },
+    {
+      "id": "YLM-HAT-1",
+      "type": "production_line",
+      "label": "Yelmira · UHT süt ve ayran hattı",
+      "facility_id": "FAB-YLM",
+      "organization_id": "ORG-YELMIRA",
+      "families": [
+        "süt",
+        "ayran"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "YLM-HAT-2",
+      "type": "production_line",
+      "label": "Yelmira · Yoğurt ve peynir hattı",
+      "facility_id": "FAB-YLM",
+      "organization_id": "ORG-YELMIRA",
+      "families": [
+        "yoğurt",
+        "peynir"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "HM-UN-LRV",
+      "type": "ingredient_lot",
+      "label": "Buğday unu partisi HM-UN-LRV",
+      "material": "Buğday unu",
+      "production_date": "2026-10-21",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-TANEVRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-01",
+      "type": "farm",
+      "label": "Hasvera Kooperatifi · Karaman buğday parseli HV-57",
+      "organization_id": "ORG-HASVERA",
+      "material": "Buğday unu",
+      "synthetic": true
+    },
+    {
+      "id": "HM-SEKER-LRV",
+      "type": "ingredient_lot",
+      "label": "Şeker partisi HM-SEKER-LRV",
+      "material": "Şeker",
+      "production_date": "2026-10-21",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-SARISU",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-02",
+      "type": "farm",
+      "label": "Sarısu · Eskişehir şeker pancarı tarlası",
+      "organization_id": "ORG-SARISU",
+      "material": "Şeker",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-01",
+      "type": "facility",
+      "label": "Sarısu · Eskişehir Şeker İşleme Tesisi",
+      "organization_id": "ORG-SARISU",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "HM-KAKAO-LRV",
+      "type": "ingredient_lot",
+      "label": "Kakao partisi HM-KAKAO-LRV",
+      "material": "Kakao",
+      "production_date": "2026-10-21",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-TAVRISA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-03",
+      "type": "farm",
+      "label": "Abrem Kooperatifi · Gana Ashanti kakao bahçesi",
+      "organization_id": "ORG-ABREM",
+      "material": "Kakao",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-02",
+      "type": "facility",
+      "label": "Tavrisa · Mersin Kakao İşleme Tesisi",
+      "organization_id": "ORG-TAVRISA",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "HM-SUTTOZ-LRV",
+      "type": "ingredient_lot",
+      "label": "Süt tozu partisi HM-SUTTOZ-LRV",
+      "material": "Süt tozu",
+      "production_date": "2026-10-21",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-YELMIRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-04",
+      "type": "farm",
+      "label": "Dereköy Çiftliği · Bolu Mengen ahırları",
+      "organization_id": "ORG-MENGENCIFT",
+      "material": "Süt tozu",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-03",
+      "type": "facility",
+      "label": "Yelmira · Bolu Süt Tozu Kurutma Ünitesi",
+      "organization_id": "ORG-YELMIRA",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "KRM-001-A",
+      "type": "finished_lot",
+      "label": "Lorvena Kakaolu Krem · parti A",
+      "product_id": "KRM-001",
+      "production_date": "2026-11-10",
+      "best_before_date": "2027-09-06",
+      "manufacturer_lot_code": "LRV-001-261110-A",
+      "production_line_id": "LRV-HAT-1",
+      "facility_id": "FAB-LRV",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-KRM-001-A",
+      "type": "production",
+      "label": "Lorvena · Kakaolu Krem üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-KRM-001-A",
+      "type": "transport",
+      "label": "Rotiva · Lorvena Kakaolu Krem sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-13",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "BIS-004-A",
+      "type": "finished_lot",
+      "label": "Lorvena Petibör · parti A",
+      "product_id": "BIS-004",
+      "production_date": "2026-11-12",
+      "best_before_date": "2027-09-08",
+      "manufacturer_lot_code": "LRV-004-261112-A",
+      "production_line_id": "LRV-HAT-1",
+      "facility_id": "FAB-LRV",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-004-A",
+      "type": "production",
+      "label": "Lorvena · Petibör üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-BIS-004-A",
+      "type": "transport",
+      "label": "Rotiva · Lorvena Petibör sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-15",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-FINDIK-LRV",
+      "type": "ingredient_lot",
+      "label": "Fındık partisi HM-FINDIK-LRV",
+      "material": "Fındık",
+      "production_date": "2026-10-16",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-PELINOVA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-05",
+      "type": "farm",
+      "label": "Karadere Birliği · Giresun Bulancak fındık bahçesi",
+      "organization_id": "ORG-KARADERE",
+      "material": "Fındık",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-04",
+      "type": "facility",
+      "label": "Pelinova · Giresun Kırma ve Kavurma Tesisi",
+      "organization_id": "ORG-PELINOVA",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "GOF-001-A",
+      "type": "finished_lot",
+      "label": "Nobira Fındıklı Gofret · parti A",
+      "product_id": "GOF-001",
+      "production_date": "2026-11-05",
+      "best_before_date": "2027-08-02",
+      "manufacturer_lot_code": "LRV-001-261105-A",
+      "production_line_id": "LRV-HAT-2",
+      "facility_id": "FAB-LRV",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-GOF-001-A",
+      "type": "production",
+      "label": "Nobira · Fındıklı Gofret üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-GOF-001-A",
+      "type": "transport",
+      "label": "Rotiva · Nobira Fındıklı Gofret sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-08",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "CIK-001-A",
+      "type": "finished_lot",
+      "label": "Nobira Sütlü Tablet · parti A",
+      "product_id": "CIK-001",
+      "production_date": "2026-10-28",
+      "best_before_date": "2027-10-23",
+      "manufacturer_lot_code": "LRV-001-261028-A",
+      "production_line_id": "LRV-HAT-2",
+      "facility_id": "FAB-LRV",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-CIK-001-A",
+      "type": "production",
+      "label": "Nobira · Sütlü Tablet üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-CIK-001-A",
+      "type": "transport",
+      "label": "Rotiva · Nobira Sütlü Tablet sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-10-31",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-PATATE-KMB",
+      "type": "ingredient_lot",
+      "label": "Patates partisi HM-PATATE-KMB",
+      "material": "Patates",
+      "production_date": "2026-10-29",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-KIZILCA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-06",
+      "type": "farm",
+      "label": "Kızılca Kooperatifi · Niğde patates tarlası N-7",
+      "organization_id": "ORG-KIZILCA",
+      "material": "Patates",
+      "synthetic": true
+    },
+    {
+      "id": "HM-AYCICE-KMB",
+      "type": "ingredient_lot",
+      "label": "Ayçiçek yağı partisi HM-AYCICE-KMB",
+      "material": "Ayçiçek yağı",
+      "production_date": "2026-10-29",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-MERICYAG",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-07",
+      "type": "farm",
+      "label": "Ergene Kooperatifi · Edirne ayçiçeği tarlası",
+      "organization_id": "ORG-TRAKYAYAG",
+      "material": "Ayçiçek yağı",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-05",
+      "type": "facility",
+      "label": "Meriçyağ · Edirne Rafineri",
+      "organization_id": "ORG-MERICYAG",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "CPS-001-A",
+      "type": "finished_lot",
+      "label": "Kumbel Klasik Tuzlu · parti A",
+      "product_id": "CPS-001",
+      "production_date": "2026-11-18",
+      "best_before_date": "2027-05-17",
+      "manufacturer_lot_code": "KMB-001-261118-A",
+      "production_line_id": "KMB-HAT-1",
+      "facility_id": "FAB-KMB",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-CPS-001-A",
+      "type": "production",
+      "label": "Kumbel · Klasik Tuzlu üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-CPS-001-A",
+      "type": "transport",
+      "label": "Rotiva · Kumbel Klasik Tuzlu sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-21",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-MISIR-KMB",
+      "type": "ingredient_lot",
+      "label": "Mısır unu partisi HM-MISIR-KMB",
+      "material": "Mısır unu",
+      "production_date": "2026-10-31",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-CUKURTAN",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-08",
+      "type": "farm",
+      "label": "Ovacık İşletmesi · Adana mısır tarlası A-3",
+      "organization_id": "ORG-OVACIK",
+      "material": "Mısır unu",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-06",
+      "type": "facility",
+      "label": "Çukurtan · Ceyhan Mısır İşleme Tesisi",
+      "organization_id": "ORG-CUKURTAN",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "CPS-002-A",
+      "type": "finished_lot",
+      "label": "Kumbel Peynirli Mısır · parti A",
+      "product_id": "CPS-002",
+      "production_date": "2026-11-20",
+      "best_before_date": "2027-05-19",
+      "manufacturer_lot_code": "KMB-002-261120-A",
+      "production_line_id": "KMB-HAT-2",
+      "facility_id": "FAB-KMB",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-CPS-002-A",
+      "type": "production",
+      "label": "Kumbel · Peynirli Mısır üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-CPS-002-A",
+      "type": "transport",
+      "label": "Rotiva · Kumbel Peynirli Mısır sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-23",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "CPS-003-A",
+      "type": "finished_lot",
+      "label": "Kumbel Acı Biberli · parti A",
+      "product_id": "CPS-003",
+      "production_date": "2026-11-21",
+      "best_before_date": "2027-05-20",
+      "manufacturer_lot_code": "KMB-003-261121-A",
+      "production_line_id": "KMB-HAT-2",
+      "facility_id": "FAB-KMB",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-CPS-003-A",
+      "type": "production",
+      "label": "Kumbel · Acı Biberli üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-CPS-003-A",
+      "type": "transport",
+      "label": "Rotiva · Kumbel Acı Biberli sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-24",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-CIGSUT-YLM",
+      "type": "ingredient_lot",
+      "label": "Çiğ inek sütü partisi HM-CIGSUT-YLM",
+      "material": "Çiğ inek sütü",
+      "production_date": "2026-11-05",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-MENGENCIFT",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "SUT-001-A",
+      "type": "finished_lot",
+      "label": "Yelmira Tam Yağlı Süt · parti A",
+      "product_id": "SUT-001",
+      "production_date": "2026-11-25",
+      "best_before_date": "2027-03-25",
+      "manufacturer_lot_code": "YLM-001-261125-A",
+      "production_line_id": "YLM-HAT-1",
+      "facility_id": "FAB-YLM",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-SUT-001-A",
+      "type": "production",
+      "label": "Yelmira · Tam Yağlı Süt üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-SUT-001-A",
+      "type": "transport",
+      "label": "Rotiva · Yelmira Tam Yağlı Süt sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-28",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-SUTTOZ-YLM",
+      "type": "ingredient_lot",
+      "label": "Süt tozu partisi HM-SUTTOZ-YLM",
+      "material": "Süt tozu",
+      "production_date": "2026-11-07",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-YELMIRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "YOG-001-A",
+      "type": "finished_lot",
+      "label": "Yelmira Süzme Yoğurt · parti A",
+      "product_id": "YOG-001",
+      "production_date": "2026-11-27",
+      "best_before_date": "2026-12-18",
+      "manufacturer_lot_code": "YLM-001-261127-A",
+      "production_line_id": "YLM-HAT-2",
+      "facility_id": "FAB-YLM",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-YOG-001-A",
+      "type": "production",
+      "label": "Yelmira · Süzme Yoğurt üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-YOG-001-A",
+      "type": "transport",
+      "label": "Rotiva · Yelmira Süzme Yoğurt sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-30",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "AYR-001-A",
+      "type": "finished_lot",
+      "label": "Yelmira Ayran · parti A",
+      "product_id": "AYR-001",
+      "production_date": "2026-11-28",
+      "best_before_date": "2026-12-19",
+      "manufacturer_lot_code": "YLM-001-261128-A",
+      "production_line_id": "YLM-HAT-1",
+      "facility_id": "FAB-YLM",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-AYR-001-A",
+      "type": "production",
+      "label": "Yelmira · Ayran üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-AYR-001-A",
+      "type": "transport",
+      "label": "Rotiva · Yelmira Ayran sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-12-01",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-PEYNIR-YLM",
+      "type": "ingredient_lot",
+      "label": "Peynir mayası (mikrobiyal) partisi HM-PEYNIR-YLM",
+      "material": "Peynir mayası (mikrobiyal)",
+      "production_date": "2026-10-26",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-FERMENTA",
+      "origin_status": "undocumented",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-07",
+      "type": "facility",
+      "label": "Fermenta · İzmir Maya Üretim Tesisi",
+      "organization_id": "ORG-FERMENTA",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "PNR-001-A",
+      "type": "finished_lot",
+      "label": "Yelmira Klasik Beyaz · parti A",
+      "product_id": "PNR-001",
+      "production_date": "2026-11-15",
+      "best_before_date": "2027-07-13",
+      "manufacturer_lot_code": "YLM-001-261115-A",
+      "production_line_id": "YLM-HAT-2",
+      "facility_id": "FAB-YLM",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-PNR-001-A",
+      "type": "production",
+      "label": "Yelmira · Klasik Beyaz üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-PNR-001-A",
+      "type": "transport",
+      "label": "Rotiva · Yelmira Klasik Beyaz sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-18",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-UN--01",
+      "type": "ingredient_lot",
+      "label": "Buğday unu partisi HM-UN--01",
+      "material": "Buğday unu",
+      "production_date": "2026-10-25",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-TANEVRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "HM-SUSAM--01",
+      "type": "ingredient_lot",
+      "label": "Susam partisi HM-SUSAM--01",
+      "material": "Susam",
+      "production_date": "2026-10-25",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-KALESU",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-09",
+      "type": "farm",
+      "label": "Kalesu · Antalya Serik susam tarlası",
+      "organization_id": "ORG-KALESU",
+      "material": "Susam",
+      "synthetic": true
+    },
+    {
+      "id": "TEDARIK-08",
+      "type": "facility",
+      "label": "Kalesu · Antalya Susam Kavurma Tesisi",
+      "organization_id": "ORG-KALESU",
+      "facility_role": "supplier_processing",
+      "synthetic": true
+    },
+    {
+      "id": "HM-AYCICE--01",
+      "type": "ingredient_lot",
+      "label": "Ayçiçek yağı partisi HM-AYCICE--01",
+      "material": "Ayçiçek yağı",
+      "production_date": "2026-10-25",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-MERICYAG",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KRK-001-A",
+      "type": "finished_lot",
+      "label": "Tanelio Susamlı Çubuk · parti A",
+      "product_id": "KRK-001",
+      "production_date": "2026-11-14",
+      "best_before_date": "2027-08-11",
+      "manufacturer_lot_code": "-01-001-261114-A",
+      "production_line_id": null,
+      "facility_id": "FAB-01",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-KRK-001-A",
+      "type": "production",
+      "label": "Tanelio · Susamlı Çubuk üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-KRK-001-A",
+      "type": "transport",
+      "label": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-17",
+      "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "HM-YULAF--01",
+      "type": "ingredient_lot",
+      "label": "Yulaf ezmesi partisi HM-YULAF--01",
+      "material": "Yulaf ezmesi",
+      "production_date": "2026-10-28",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-TANEVRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "KAYNAK-10",
+      "type": "farm",
+      "label": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12",
+      "organization_id": "ORG-YAYLA",
+      "material": "Yulaf ezmesi",
+      "synthetic": true
+    },
+    {
+      "id": "HM-SUTTOZ--01",
+      "type": "ingredient_lot",
+      "label": "Süt tozu partisi HM-SUTTOZ--01",
+      "material": "Süt tozu",
+      "production_date": "2026-10-28",
+      "quantity": 1200,
+      "unit": "kg",
+      "organization_id": "ORG-YELMIRA",
+      "origin_status": "documented",
+      "synthetic": true
+    },
+    {
+      "id": "BIS-005-A",
+      "type": "finished_lot",
+      "label": "Mivora Yulaflı · parti A",
+      "product_id": "BIS-005",
+      "production_date": "2026-11-17",
+      "best_before_date": "2027-08-14",
+      "manufacturer_lot_code": "-01-005-261117-A",
+      "production_line_id": null,
+      "facility_id": "FAB-01",
+      "quantity_packs": 3000,
+      "synthetic": true
+    },
+    {
+      "id": "URETIM-BIS-005-A",
+      "type": "production",
+      "label": "Mivora · Yulaflı üretimi / A",
+      "synthetic": true
+    },
+    {
+      "id": "SEVK-BIS-005-A",
+      "type": "transport",
+      "label": "Rotiva · Mivora Yulaflı sevkiyatı / A",
+      "organization_id": "ORG-ROTIVA",
+      "shipment_date": "2026-11-20",
+      "quantity_packs": 600,
+      "synthetic": true
+    }
+  ],
+  "edges": [
+    {
+      "from": "TARLA-01",
+      "to": "DEGIRMEN-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-UN-01"
+    },
+    {
+      "from": "DEGIRMEN-01",
+      "to": "UN-01",
+      "kind": "öğütme",
+      "source_id": "EV-UN-01"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "SUT-01",
+      "to": "URETIM-BIS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "URETIM-BIS-001-A",
+      "to": "BIS-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-001-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "SUT-01",
+      "to": "URETIM-BIS-001-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "URETIM-BIS-001-B",
+      "to": "BIS-001-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-001-B"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "FINDIK-01",
+      "to": "URETIM-BIS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "URETIM-BIS-002-A",
+      "to": "BIS-002-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-002-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "UN-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "FINDIK-01",
+      "to": "URETIM-BIS-002-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "URETIM-BIS-002-B",
+      "to": "BIS-002-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-002-B"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "MISIR-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "PIRINC-01",
+      "to": "URETIM-BIS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "URETIM-BIS-003-A",
+      "to": "BIS-003-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-003-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "MISIR-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "PIRINC-01",
+      "to": "URETIM-BIS-003-B",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "URETIM-BIS-003-B",
+      "to": "BIS-003-B",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-003-B"
+    },
+    {
+      "from": "BIS-001-A",
+      "to": "SEVK-BIS-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-001-A"
+    },
+    {
+      "from": "SEVK-BIS-001-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-001-A"
+    },
+    {
+      "from": "BIS-001-B",
+      "to": "SEVK-BIS-001-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-001-B"
+    },
+    {
+      "from": "SEVK-BIS-001-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-001-B"
+    },
+    {
+      "from": "BIS-002-A",
+      "to": "SEVK-BIS-002-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-002-A"
+    },
+    {
+      "from": "SEVK-BIS-002-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-002-A"
+    },
+    {
+      "from": "BIS-002-B",
+      "to": "SEVK-BIS-002-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-002-B"
+    },
+    {
+      "from": "SEVK-BIS-002-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-002-B"
+    },
+    {
+      "from": "BIS-003-A",
+      "to": "SEVK-BIS-003-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-003-A"
+    },
+    {
+      "from": "SEVK-BIS-003-A",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-003-A"
+    },
+    {
+      "from": "BIS-003-B",
+      "to": "SEVK-BIS-003-B",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-003-B"
+    },
+    {
+      "from": "SEVK-BIS-003-B",
+      "to": "MARKET-01",
+      "kind": "market teslimi",
+      "source_id": "EV-SEVK-BIS-003-B"
+    },
+    {
+      "from": "FAB-LRV",
+      "to": "LRV-HAT-1",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-LRV"
+    },
+    {
+      "from": "FAB-LRV",
+      "to": "LRV-HAT-2",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-LRV"
+    },
+    {
+      "from": "FAB-KMB",
+      "to": "KMB-HAT-1",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-KMB"
+    },
+    {
+      "from": "FAB-KMB",
+      "to": "KMB-HAT-2",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-KMB"
+    },
+    {
+      "from": "FAB-YLM",
+      "to": "YLM-HAT-1",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-YLM"
+    },
+    {
+      "from": "FAB-YLM",
+      "to": "YLM-HAT-2",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-YLM"
+    },
+    {
+      "from": "KAYNAK-01",
+      "to": "DEGIRMEN-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-UN-LRV"
+    },
+    {
+      "from": "DEGIRMEN-01",
+      "to": "HM-UN-LRV",
+      "kind": "işleme",
+      "source_id": "EV-HM-UN-LRV"
+    },
+    {
+      "from": "KAYNAK-02",
+      "to": "TEDARIK-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-SEKER-LRV"
+    },
+    {
+      "from": "TEDARIK-01",
+      "to": "HM-SEKER-LRV",
+      "kind": "işleme",
+      "source_id": "EV-HM-SEKER-LRV"
+    },
+    {
+      "from": "KAYNAK-03",
+      "to": "TEDARIK-02",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-KAKAO-LRV"
+    },
+    {
+      "from": "TEDARIK-02",
+      "to": "HM-KAKAO-LRV",
+      "kind": "işleme",
+      "source_id": "EV-HM-KAKAO-LRV"
+    },
+    {
+      "from": "KAYNAK-04",
+      "to": "TEDARIK-03",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-SUTTOZ-LRV"
+    },
+    {
+      "from": "TEDARIK-03",
+      "to": "HM-SUTTOZ-LRV",
+      "kind": "işleme",
+      "source_id": "EV-HM-SUTTOZ-LRV"
+    },
+    {
+      "from": "LRV-HAT-1",
+      "to": "URETIM-KRM-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "HM-UN-LRV",
+      "to": "URETIM-KRM-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "HM-SEKER-LRV",
+      "to": "URETIM-KRM-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "HM-KAKAO-LRV",
+      "to": "URETIM-KRM-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "HM-SUTTOZ-LRV",
+      "to": "URETIM-KRM-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "URETIM-KRM-001-A",
+      "to": "KRM-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-KRM-001-A"
+    },
+    {
+      "from": "KRM-001-A",
+      "to": "SEVK-KRM-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-KRM-001-A"
+    },
+    {
+      "from": "SEVK-KRM-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-KRM-001-A"
+    },
+    {
+      "from": "LRV-HAT-1",
+      "to": "URETIM-BIS-004-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-BIS-004-A"
+    },
+    {
+      "from": "HM-UN-LRV",
+      "to": "URETIM-BIS-004-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-004-A"
+    },
+    {
+      "from": "HM-SEKER-LRV",
+      "to": "URETIM-BIS-004-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-004-A"
+    },
+    {
+      "from": "HM-SUTTOZ-LRV",
+      "to": "URETIM-BIS-004-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-004-A"
+    },
+    {
+      "from": "URETIM-BIS-004-A",
+      "to": "BIS-004-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-004-A"
+    },
+    {
+      "from": "BIS-004-A",
+      "to": "SEVK-BIS-004-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-004-A"
+    },
+    {
+      "from": "SEVK-BIS-004-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-BIS-004-A"
+    },
+    {
+      "from": "KAYNAK-05",
+      "to": "TEDARIK-04",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-FINDIK-LRV"
+    },
+    {
+      "from": "TEDARIK-04",
+      "to": "HM-FINDIK-LRV",
+      "kind": "işleme",
+      "source_id": "EV-HM-FINDIK-LRV"
+    },
+    {
+      "from": "LRV-HAT-2",
+      "to": "URETIM-GOF-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "HM-UN-LRV",
+      "to": "URETIM-GOF-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "HM-FINDIK-LRV",
+      "to": "URETIM-GOF-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "HM-SEKER-LRV",
+      "to": "URETIM-GOF-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "HM-KAKAO-LRV",
+      "to": "URETIM-GOF-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "HM-SUTTOZ-LRV",
+      "to": "URETIM-GOF-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "URETIM-GOF-001-A",
+      "to": "GOF-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-GOF-001-A"
+    },
+    {
+      "from": "GOF-001-A",
+      "to": "SEVK-GOF-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-GOF-001-A"
+    },
+    {
+      "from": "SEVK-GOF-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-GOF-001-A"
+    },
+    {
+      "from": "LRV-HAT-2",
+      "to": "URETIM-CIK-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-CIK-001-A"
+    },
+    {
+      "from": "HM-SEKER-LRV",
+      "to": "URETIM-CIK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CIK-001-A"
+    },
+    {
+      "from": "HM-KAKAO-LRV",
+      "to": "URETIM-CIK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CIK-001-A"
+    },
+    {
+      "from": "HM-SUTTOZ-LRV",
+      "to": "URETIM-CIK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CIK-001-A"
+    },
+    {
+      "from": "URETIM-CIK-001-A",
+      "to": "CIK-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-CIK-001-A"
+    },
+    {
+      "from": "CIK-001-A",
+      "to": "SEVK-CIK-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-CIK-001-A"
+    },
+    {
+      "from": "SEVK-CIK-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-CIK-001-A"
+    },
+    {
+      "from": "KAYNAK-06",
+      "to": "HM-PATATE-KMB",
+      "kind": "hammadde teslimi",
+      "source_id": "EV-HM-PATATE-KMB"
+    },
+    {
+      "from": "KAYNAK-07",
+      "to": "TEDARIK-05",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-AYCICE-KMB"
+    },
+    {
+      "from": "TEDARIK-05",
+      "to": "HM-AYCICE-KMB",
+      "kind": "işleme",
+      "source_id": "EV-HM-AYCICE-KMB"
+    },
+    {
+      "from": "KMB-HAT-1",
+      "to": "URETIM-CPS-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-CPS-001-A"
+    },
+    {
+      "from": "HM-PATATE-KMB",
+      "to": "URETIM-CPS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-001-A"
+    },
+    {
+      "from": "HM-AYCICE-KMB",
+      "to": "URETIM-CPS-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-001-A"
+    },
+    {
+      "from": "URETIM-CPS-001-A",
+      "to": "CPS-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-CPS-001-A"
+    },
+    {
+      "from": "CPS-001-A",
+      "to": "SEVK-CPS-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-CPS-001-A"
+    },
+    {
+      "from": "SEVK-CPS-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-CPS-001-A"
+    },
+    {
+      "from": "KAYNAK-08",
+      "to": "TEDARIK-06",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-MISIR-KMB"
+    },
+    {
+      "from": "TEDARIK-06",
+      "to": "HM-MISIR-KMB",
+      "kind": "işleme",
+      "source_id": "EV-HM-MISIR-KMB"
+    },
+    {
+      "from": "KMB-HAT-2",
+      "to": "URETIM-CPS-002-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-CPS-002-A"
+    },
+    {
+      "from": "HM-MISIR-KMB",
+      "to": "URETIM-CPS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-002-A"
+    },
+    {
+      "from": "HM-AYCICE-KMB",
+      "to": "URETIM-CPS-002-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-002-A"
+    },
+    {
+      "from": "URETIM-CPS-002-A",
+      "to": "CPS-002-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-CPS-002-A"
+    },
+    {
+      "from": "CPS-002-A",
+      "to": "SEVK-CPS-002-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-CPS-002-A"
+    },
+    {
+      "from": "SEVK-CPS-002-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-CPS-002-A"
+    },
+    {
+      "from": "KMB-HAT-2",
+      "to": "URETIM-CPS-003-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-CPS-003-A"
+    },
+    {
+      "from": "HM-PATATE-KMB",
+      "to": "URETIM-CPS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-003-A"
+    },
+    {
+      "from": "HM-AYCICE-KMB",
+      "to": "URETIM-CPS-003-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-CPS-003-A"
+    },
+    {
+      "from": "URETIM-CPS-003-A",
+      "to": "CPS-003-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-CPS-003-A"
+    },
+    {
+      "from": "CPS-003-A",
+      "to": "SEVK-CPS-003-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-CPS-003-A"
+    },
+    {
+      "from": "SEVK-CPS-003-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-CPS-003-A"
+    },
+    {
+      "from": "KAYNAK-04",
+      "to": "HM-CIGSUT-YLM",
+      "kind": "hammadde teslimi",
+      "source_id": "EV-HM-CIGSUT-YLM"
+    },
+    {
+      "from": "YLM-HAT-1",
+      "to": "URETIM-SUT-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-SUT-001-A"
+    },
+    {
+      "from": "HM-CIGSUT-YLM",
+      "to": "URETIM-SUT-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-SUT-001-A"
+    },
+    {
+      "from": "URETIM-SUT-001-A",
+      "to": "SUT-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-SUT-001-A"
+    },
+    {
+      "from": "SUT-001-A",
+      "to": "SEVK-SUT-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-SUT-001-A"
+    },
+    {
+      "from": "SEVK-SUT-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-SUT-001-A"
+    },
+    {
+      "from": "KAYNAK-04",
+      "to": "TEDARIK-03",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-SUTTOZ-YLM"
+    },
+    {
+      "from": "TEDARIK-03",
+      "to": "HM-SUTTOZ-YLM",
+      "kind": "işleme",
+      "source_id": "EV-HM-SUTTOZ-YLM"
+    },
+    {
+      "from": "YLM-HAT-2",
+      "to": "URETIM-YOG-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-YOG-001-A"
+    },
+    {
+      "from": "HM-CIGSUT-YLM",
+      "to": "URETIM-YOG-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-YOG-001-A"
+    },
+    {
+      "from": "HM-SUTTOZ-YLM",
+      "to": "URETIM-YOG-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-YOG-001-A"
+    },
+    {
+      "from": "URETIM-YOG-001-A",
+      "to": "YOG-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-YOG-001-A"
+    },
+    {
+      "from": "YOG-001-A",
+      "to": "SEVK-YOG-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-YOG-001-A"
+    },
+    {
+      "from": "SEVK-YOG-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-YOG-001-A"
+    },
+    {
+      "from": "YLM-HAT-1",
+      "to": "URETIM-AYR-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-AYR-001-A"
+    },
+    {
+      "from": "HM-CIGSUT-YLM",
+      "to": "URETIM-AYR-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-AYR-001-A"
+    },
+    {
+      "from": "URETIM-AYR-001-A",
+      "to": "AYR-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-AYR-001-A"
+    },
+    {
+      "from": "AYR-001-A",
+      "to": "SEVK-AYR-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-AYR-001-A"
+    },
+    {
+      "from": "SEVK-AYR-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-AYR-001-A"
+    },
+    {
+      "from": "TEDARIK-07",
+      "to": "HM-PEYNIR-YLM",
+      "kind": "işleme",
+      "source_id": "EV-HM-PEYNIR-YLM"
+    },
+    {
+      "from": "YLM-HAT-2",
+      "to": "URETIM-PNR-001-A",
+      "kind": "hatta üretim",
+      "source_id": "EV-PNR-001-A"
+    },
+    {
+      "from": "HM-CIGSUT-YLM",
+      "to": "URETIM-PNR-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-PNR-001-A"
+    },
+    {
+      "from": "HM-PEYNIR-YLM",
+      "to": "URETIM-PNR-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-PNR-001-A"
+    },
+    {
+      "from": "URETIM-PNR-001-A",
+      "to": "PNR-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-PNR-001-A"
+    },
+    {
+      "from": "PNR-001-A",
+      "to": "SEVK-PNR-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-PNR-001-A"
+    },
+    {
+      "from": "SEVK-PNR-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-PNR-001-A"
+    },
+    {
+      "from": "KAYNAK-01",
+      "to": "DEGIRMEN-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-UN--01"
+    },
+    {
+      "from": "DEGIRMEN-01",
+      "to": "HM-UN--01",
+      "kind": "işleme",
+      "source_id": "EV-HM-UN--01"
+    },
+    {
+      "from": "KAYNAK-09",
+      "to": "TEDARIK-08",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-SUSAM--01"
+    },
+    {
+      "from": "TEDARIK-08",
+      "to": "HM-SUSAM--01",
+      "kind": "işleme",
+      "source_id": "EV-HM-SUSAM--01"
+    },
+    {
+      "from": "KAYNAK-07",
+      "to": "TEDARIK-05",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-AYCICE--01"
+    },
+    {
+      "from": "TEDARIK-05",
+      "to": "HM-AYCICE--01",
+      "kind": "işleme",
+      "source_id": "EV-HM-AYCICE--01"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-KRK-001-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-KRK-001-A"
+    },
+    {
+      "from": "HM-UN--01",
+      "to": "URETIM-KRK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRK-001-A"
+    },
+    {
+      "from": "HM-SUSAM--01",
+      "to": "URETIM-KRK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRK-001-A"
+    },
+    {
+      "from": "HM-AYCICE--01",
+      "to": "URETIM-KRK-001-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-KRK-001-A"
+    },
+    {
+      "from": "URETIM-KRK-001-A",
+      "to": "KRK-001-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-KRK-001-A"
+    },
+    {
+      "from": "KRK-001-A",
+      "to": "SEVK-KRK-001-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-KRK-001-A"
+    },
+    {
+      "from": "SEVK-KRK-001-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-KRK-001-A"
+    },
+    {
+      "from": "KAYNAK-10",
+      "to": "DEGIRMEN-01",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-YULAF--01"
+    },
+    {
+      "from": "DEGIRMEN-01",
+      "to": "HM-YULAF--01",
+      "kind": "işleme",
+      "source_id": "EV-HM-YULAF--01"
+    },
+    {
+      "from": "KAYNAK-04",
+      "to": "TEDARIK-03",
+      "kind": "hasat teslimi",
+      "source_id": "EV-HM-SUTTOZ--01"
+    },
+    {
+      "from": "TEDARIK-03",
+      "to": "HM-SUTTOZ--01",
+      "kind": "işleme",
+      "source_id": "EV-HM-SUTTOZ--01"
+    },
+    {
+      "from": "FAB-01",
+      "to": "URETIM-BIS-005-A",
+      "kind": "tesiste üretim",
+      "source_id": "EV-BIS-005-A"
+    },
+    {
+      "from": "HM-YULAF--01",
+      "to": "URETIM-BIS-005-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-005-A"
+    },
+    {
+      "from": "HM-UN--01",
+      "to": "URETIM-BIS-005-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-005-A"
+    },
+    {
+      "from": "HM-SUTTOZ--01",
+      "to": "URETIM-BIS-005-A",
+      "kind": "üretim girdisi",
+      "source_id": "EV-BIS-005-A"
+    },
+    {
+      "from": "URETIM-BIS-005-A",
+      "to": "BIS-005-A",
+      "kind": "üretim çıktısı",
+      "source_id": "EV-BIS-005-A"
+    },
+    {
+      "from": "BIS-005-A",
+      "to": "SEVK-BIS-005-A",
+      "kind": "sevkiyat",
+      "source_id": "EV-SEVK-BIS-005-A"
+    },
+    {
+      "from": "SEVK-BIS-005-A",
+      "to": "MARKET-01",
+      "kind": "teslim",
+      "source_id": "EV-SEVK-BIS-005-A"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EV-UN-01",
+      "title": "Tanevra · UN-01 hammadde kabul ve öğütme kaydı",
+      "body": "SENTETİK KAYIT. Hasvera Tarım Kooperatifi Konya HV-42 parselinden gelen buğday, Tanevra Karatay Öğütme Tesisi tarafından kabul edilerek UN-01 buğday unu partisiyle ilişkilendirilmiştir. Bu belge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir.",
+      "synthetic": true,
+      "issuer_id": "ORG-TANEVRA"
+    },
+    {
+      "id": "EV-BIS-001-A",
+      "title": "Velnora · Mivora Luniva / BIS-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-01 hattında Mivora Luniva (Süt tozlu buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-001-A; tesis parti kodu: VL-001-261116-A; miktar: 2400 paket, paket başına 125 g. Grafla izlenen girdiler: UN-01, SUT-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-BIS-001-B",
+      "title": "Velnora · Mivora Luniva / BIS-001-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-01 hattında Mivora Luniva (Süt tozlu buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-001-B; tesis parti kodu: VL-001-261117-B; miktar: 1800 paket, paket başına 125 g. Grafla izlenen girdiler: UN-01, SUT-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-BIS-002-A",
+      "title": "Velnora · Mivora Kavrino / BIS-002-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-01 hattında Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretilmiştir. Bitmiş parti: BIS-002-A; tesis parti kodu: VL-002-261116-A; miktar: 2400 paket, paket başına 110 g. Grafla izlenen girdiler: UN-01, FINDIK-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-BIS-002-B",
+      "title": "Velnora · Mivora Kavrino / BIS-002-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-01 hattında Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretilmiştir. Bitmiş parti: BIS-002-B; tesis parti kodu: VL-002-261117-B; miktar: 1800 paket, paket başına 110 g. Grafla izlenen girdiler: UN-01, FINDIK-01. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: declared. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-BIS-003-A",
+      "title": "Velnora · Tanelio Pofira / BIS-003-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-16 tarihinde VL-HAT-02 hattında Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretilmiştir. Bitmiş parti: BIS-003-A; tesis parti kodu: VL-003-261116-A; miktar: 2400 paket, paket başına 90 g. Grafla izlenen girdiler: MISIR-01, PIRINC-01. Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: incomplete. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-BIS-003-B",
+      "title": "Velnora · Tanelio Pofira / BIS-003-B üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde 2026-11-17 tarihinde VL-HAT-02 hattında Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretilmiştir. Bitmiş parti: BIS-003-B; tesis parti kodu: VL-003-261117-B; miktar: 1800 paket, paket başına 90 g. Grafla izlenen girdiler: MISIR-01, PIRINC-01. Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir. Alerjen beyanı durumu: incomplete. Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-SEVK-BIS-001-A",
+      "title": "Rotiva · Mivora Luniva / BIS-001-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-001-A (VL-001-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Luniva; ambalaj: 125 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-SEVK-BIS-001-B",
+      "title": "Rotiva · Mivora Luniva / BIS-001-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-001-B (VL-001-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Luniva; ambalaj: 125 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-SEVK-BIS-002-A",
+      "title": "Rotiva · Mivora Kavrino / BIS-002-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-002-A (VL-002-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Kavrino; ambalaj: 110 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-SEVK-BIS-002-B",
+      "title": "Rotiva · Mivora Kavrino / BIS-002-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-002-B (VL-002-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Mivora Kavrino; ambalaj: 110 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-SEVK-BIS-003-A",
+      "title": "Rotiva · Tanelio Pofira / BIS-003-A teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-003-A (VL-003-261116-A) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Tanelio Pofira; ambalaj: 90 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-SEVK-BIS-003-B",
+      "title": "Rotiva · Tanelio Pofira / BIS-003-B teslimat kaydı",
+      "body": "SENTETİK KAYIT. Rotiva Lojistik, Velnora Selçuklu tesisinden BIS-003-B (VL-003-261117-B) partisini Rafelya Selçuklu mağazasına sevk etmiştir. Ürün: Tanelio Pofira; ambalaj: 90 g. Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-FAB-LRV",
+      "title": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesis ve hat kaydı",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi için kayıtlı üretim hatları: Lorvena · Bisküvi hattı 1 (krem bisküvi, petibör, kraker); Lorvena · Gofret ve çikolata hattı 2 (gofret, çikolata).",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-FAB-KMB",
+      "title": "Kumbel · Niğde Cips Tesisi tesis ve hat kaydı",
+      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi için kayıtlı üretim hatları: Kumbel · Patates cipsi hattı (patates cipsi); Kumbel · Mısır cipsi ve çeşnilendirme hattı (mısır cipsi, patates cipsi).",
+      "synthetic": true,
+      "issuer_id": "ORG-KUMBEL"
+    },
+    {
+      "id": "EV-FAB-YLM",
+      "title": "Yelmira · Bolu Süt İşleme Tesisi tesis ve hat kaydı",
+      "body": "SENTETİK KAYIT. Yelmira · Bolu Süt İşleme Tesisi için kayıtlı üretim hatları: Yelmira · UHT süt ve ayran hattı (süt, ayran); Yelmira · Yoğurt ve peynir hattı (yoğurt, peynir).",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-HM-UN-LRV",
+      "title": "Buğday unu · HM-UN-LRV hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-UN-LRV numaralı buğday unu partisi Hasvera Kooperatifi · Karaman buğday parseli HV-57 kaynağından alınmıştır ve Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-21; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-TANEVRA"
+    },
+    {
+      "id": "EV-HM-SEKER-LRV",
+      "title": "Şeker · HM-SEKER-LRV hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-SEKER-LRV numaralı şeker partisi Sarısu · Eskişehir şeker pancarı tarlası kaynağından alınmıştır ve Sarısu · Eskişehir Şeker İşleme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-21; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-SARISU"
+    },
+    {
+      "id": "EV-HM-KAKAO-LRV",
+      "title": "Kakao · HM-KAKAO-LRV hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-KAKAO-LRV numaralı kakao partisi Abrem Kooperatifi · Gana Ashanti kakao bahçesi kaynağından alınmıştır ve Tavrisa · Mersin Kakao İşleme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-21; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-TAVRISA"
+    },
+    {
+      "id": "EV-HM-SUTTOZ-LRV",
+      "title": "Süt tozu · HM-SUTTOZ-LRV hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-SUTTOZ-LRV numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmıştır ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir. Kabul tarihi 2026-10-21; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-KRM-001-A",
+      "title": "Lorvena · Lorvena Kakaolu Krem / KRM-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-11-10 tarihinde Lorvena · Bisküvi hattı 1 üzerinde Lorvena Kakaolu Krem (Kakaolu kremalı sandviç bisküvi) üretilmiştir. Bitmiş parti: KRM-001-A; miktar: 3000 paket, birim başına 100 g. Grafla izlenen girdiler: HM-UN-LRV, HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (palm, ayçiçek), kakao (%4,5), glikoz şurubu, süt tozu, kabartıcılar (amonyum bikarbonat, sodyum bikarbonat), emülgatör (soya lesitini), tuz, aroma verici (vanilin). Alerjen beyanı: gluten, süt, soya içerir. Önlem beyanı: eser miktarda fındık içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-SEVK-KRM-001-A",
+      "title": "Rotiva · Lorvena Kakaolu Krem / KRM-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. KRM-001-A partisinden 600 paket 2026-11-13 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-KRM-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1037 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1037 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Lorvena Kakaolu Krem ürününü ve Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Emülgatör soya lesitini, bitkisel kaynaklı; Aroma vericide alkol bazlı taşıyıcı kullanılmıyor.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-BIS-004-A",
+      "title": "Lorvena · Lorvena Petibör / BIS-004-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-11-12 tarihinde Lorvena · Bisküvi hattı 1 üzerinde Lorvena Petibör (Sade petibör bisküvi) üretilmiştir. Bitmiş parti: BIS-004-A; miktar: 3000 paket, birim başına 175 g. Grafla izlenen girdiler: HM-UN-LRV, HM-SEKER-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (palm), glikoz-fruktoz şurubu, süt tozu, kabartıcılar (amonyum bikarbonat, sodyum bikarbonat), tuz, aroma verici (vanilin). Alerjen beyanı: gluten, süt içerir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-SEVK-BIS-004-A",
+      "title": "Rotiva · Lorvena Petibör / BIS-004-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. BIS-004-A partisinden 600 paket 2026-11-15 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-BIS-004",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1074 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1074 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Lorvena Petibör ürününü ve Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Hayvansal kaynaklı yağ kullanılmıyor.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-FINDIK-LRV",
+      "title": "Fındık · HM-FINDIK-LRV hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-FINDIK-LRV numaralı fındık partisi Karadere Birliği · Giresun Bulancak fındık bahçesi kaynağından alınmıştır ve Pelinova · Giresun Kırma ve Kavurma Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-16; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-PELINOVA"
+    },
+    {
+      "id": "EV-GOF-001-A",
+      "title": "Nobira · Nobira Fındıklı Gofret / GOF-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-11-05 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde Nobira Fındıklı Gofret (Fındık kremalı, sütlü çikolata kaplı gofret) üretilmiştir. Bitmiş parti: GOF-001-A; miktar: 3000 paket, birim başına 36 g. Grafla izlenen girdiler: HM-UN-LRV, HM-FINDIK-LRV, HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: şeker, bitkisel yağ (palm), buğday unu, fındık (%12), süt tozu, kakao, peynir altı suyu tozu, emülgatör (soya lesitini), kabartıcı (sodyum bikarbonat), tuz, aroma verici. Alerjen beyanı: gluten, süt, fındık, soya içerir. Alerjen içeren izlenen girdiler: Buğday unu, Fındık, Süt tozu.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-SEVK-GOF-001-A",
+      "title": "Rotiva · Nobira Fındıklı Gofret / GOF-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. GOF-001-A partisinden 600 paket 2026-11-08 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-RAP-GOF-001-A-1",
+      "title": "Kalvion Laboratuvarı · GOF-001-A analiz raporu",
+      "body": "SENTETİK KAYIT. GOF-001-A partisinden 2026-11-06 tarihinde alınan numunede: aflatoksin B1: 0.6 µg/kg. Sonuçlar yasal sınırla karşılaştırılmamıştır.",
+      "synthetic": true,
+      "issuer_id": "ORG-KALVION"
+    },
+    {
+      "id": "EV-HLL-GOF-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1111 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1111 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Nobira Fındıklı Gofret ürününü ve Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Peynir altı suyu tozu: helal belgeli tedarikçiden; Emülgatör bitkisel kaynaklı.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-CIK-001-A",
+      "title": "Nobira · Nobira Sütlü Tablet / CIK-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-10-28 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde Nobira Sütlü Tablet (Sütlü çikolata) üretilmiştir. Bitmiş parti: CIK-001-A; miktar: 3000 paket, birim başına 80 g. Grafla izlenen girdiler: HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: şeker, kakao yağı, süt tozu (%18), kakao kitlesi, peynir altı suyu tozu, emülgatör (soya lesitini), aroma verici (vanilin). Alerjen beyanı: süt, soya içerir. Önlem beyanı: eser miktarda fındık, gluten içerebilir. Alerjen içeren izlenen girdiler: Süt tozu.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-SEVK-CIK-001-A",
+      "title": "Rotiva · Nobira Sütlü Tablet / CIK-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. CIK-001-A partisinden 600 paket 2026-10-31 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-CIK-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1148 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1148 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisini kapsar; ürün listesinde Nobira Sütlü Tablet yer almamaktadır. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Tesis belgesinde bu ürün listelenmemiş (kapsam dışı).",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-PATATE-KMB",
+      "title": "Patates · HM-PATATE-KMB hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-PATATE-KMB numaralı patates partisi Kızılca Kooperatifi · Niğde patates tarlası N-7 kaynağından alınmıştır. Kabul tarihi 2026-10-29; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-KIZILCA"
+    },
+    {
+      "id": "EV-HM-AYCICE-KMB",
+      "title": "Ayçiçek yağı · HM-AYCICE-KMB hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-AYCICE-KMB numaralı ayçiçek yağı partisi Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmıştır ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Kabul tarihi 2026-10-29; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-MERICYAG"
+    },
+    {
+      "id": "EV-CPS-001-A",
+      "title": "Kumbel · Kumbel Klasik Tuzlu / CPS-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi tesisinde 2026-11-18 tarihinde Kumbel · Patates cipsi hattı üzerinde Kumbel Klasik Tuzlu (Tuzlu patates cipsi) üretilmiştir. Bitmiş parti: CPS-001-A; miktar: 3000 paket, birim başına 110 g. Grafla izlenen girdiler: HM-PATATE-KMB, HM-AYCICE-KMB. Etiket içerik beyanı: patates, ayçiçek yağı, tuz. Etikette alerjen beyanı yoktur. ",
+      "synthetic": true,
+      "issuer_id": "ORG-KUMBEL"
+    },
+    {
+      "id": "EV-SEVK-CPS-001-A",
+      "title": "Rotiva · Kumbel Klasik Tuzlu / CPS-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. CPS-001-A partisinden 600 paket 2026-11-21 tarihinde Kumbel · Niğde Cips Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-RAP-CPS-001-A-1",
+      "title": "Kalvion Laboratuvarı · CPS-001-A analiz raporu",
+      "body": "SENTETİK KAYIT. CPS-001-A partisinden 2026-11-19 tarihinde alınan numunede: akrilamid: 410.0 µg/kg. Sonuçlar yasal sınırla karşılaştırılmamıştır.",
+      "synthetic": true,
+      "issuer_id": "ORG-KALVION"
+    },
+    {
+      "id": "EV-HLL-CPS-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1185 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1185 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Kumbel Klasik Tuzlu ürününü ve Kumbel · Niğde Cips Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Kızartma yağı yalnız bitkisel.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-MISIR-KMB",
+      "title": "Mısır unu · HM-MISIR-KMB hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-MISIR-KMB numaralı mısır unu partisi Ovacık İşletmesi · Adana mısır tarlası A-3 kaynağından alınmıştır ve Çukurtan · Ceyhan Mısır İşleme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-31; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-CUKURTAN"
+    },
+    {
+      "id": "EV-CPS-002-A",
+      "title": "Kumbel · Kumbel Peynirli Mısır / CPS-002-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi tesisinde 2026-11-20 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Peynirli Mısır (Peynir çeşnili mısır cipsi) üretilmiştir. Bitmiş parti: CPS-002-A; miktar: 3000 paket, birim başına 115 g. Grafla izlenen girdiler: HM-MISIR-KMB, HM-AYCICE-KMB. Etiket içerik beyanı: mısır unu, ayçiçek yağı, peynir çeşnisi (peynir tozu, peynir altı suyu tozu, tuz, aroma vericiler), tuz. Alerjen beyanı: süt içerir. ",
+      "synthetic": true,
+      "issuer_id": "ORG-KUMBEL"
+    },
+    {
+      "id": "EV-SEVK-CPS-002-A",
+      "title": "Rotiva · Kumbel Peynirli Mısır / CPS-002-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. CPS-002-A partisinden 600 paket 2026-11-23 tarihinde Kumbel · Niğde Cips Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-CPS-002",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1222 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1222 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Kumbel Peynirli Mısır ürününü ve Kumbel · Niğde Cips Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Peynir tozu: mikrobiyal maya ile üretilmiş; Aroma vericide alkol kullanılmıyor.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-CPS-003-A",
+      "title": "Kumbel · Kumbel Acı Biberli / CPS-003-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi tesisinde 2026-11-21 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Acı Biberli (Acı biber çeşnili patates cipsi) üretilmiştir. Bitmiş parti: CPS-003-A; miktar: 3000 paket, birim başına 110 g. Grafla izlenen girdiler: HM-PATATE-KMB, HM-AYCICE-KMB. Etiket içerik beyanı: patates, ayçiçek yağı, acı biber çeşnisi (kırmızı biber, sarımsak tozu, tuz, şeker, maltodekstrin, aroma verici), tuz. Etikette alerjen beyanı yoktur. Önlem beyanı: eser miktarda süt içerebilir. ",
+      "synthetic": true,
+      "issuer_id": "ORG-KUMBEL"
+    },
+    {
+      "id": "EV-SEVK-CPS-003-A",
+      "title": "Rotiva · Kumbel Acı Biberli / CPS-003-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. CPS-003-A partisinden 600 paket 2026-11-24 tarihinde Kumbel · Niğde Cips Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HM-CIGSUT-YLM",
+      "title": "Çiğ inek sütü · HM-CIGSUT-YLM hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-CIGSUT-YLM numaralı çiğ inek sütü partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmıştır. Kabul tarihi 2026-11-05; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-MENGENCIFT"
+    },
+    {
+      "id": "EV-SUT-001-A",
+      "title": "Yelmira · Yelmira Tam Yağlı Süt / SUT-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Yelmira · Bolu Süt İşleme Tesisi tesisinde 2026-11-25 tarihinde Yelmira · UHT süt ve ayran hattı üzerinde Yelmira Tam Yağlı Süt (UHT tam yağlı inek sütü) üretilmiştir. Bitmiş parti: SUT-001-A; miktar: 3000 kutu, birim başına 1000 g. Grafla izlenen girdiler: HM-CIGSUT-YLM. Etiket içerik beyanı: inek sütü (%3,3 yağ). Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdiler: Çiğ inek sütü.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-SEVK-SUT-001-A",
+      "title": "Rotiva · Yelmira Tam Yağlı Süt / SUT-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. SUT-001-A partisinden 600 kutu 2026-11-28 tarihinde Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-RAP-SUT-001-A-1",
+      "title": "Kalvion Laboratuvarı · SUT-001-A analiz raporu",
+      "body": "SENTETİK KAYIT. SUT-001-A partisinden 2026-11-26 tarihinde alınan numunede: süt yağı: 3.3 %; aflatoksin M1: tespit edilmedi (LOQ 0.01 µg/kg). Sonuçlar yasal sınırla karşılaştırılmamıştır.",
+      "synthetic": true,
+      "issuer_id": "ORG-KALVION"
+    },
+    {
+      "id": "EV-HLL-SUT-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1296 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1296 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Yelmira Tam Yağlı Süt ürününü ve Yelmira · Bolu Süt İşleme Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Tek bileşenli ürün; katkı maddesi yok.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-SUTTOZ-YLM",
+      "title": "Süt tozu · HM-SUTTOZ-YLM hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-SUTTOZ-YLM numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmıştır ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir. Kabul tarihi 2026-11-07; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-YOG-001-A",
+      "title": "Yelmira · Yelmira Süzme Yoğurt / YOG-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Yelmira · Bolu Süt İşleme Tesisi tesisinde 2026-11-27 tarihinde Yelmira · Yoğurt ve peynir hattı üzerinde Yelmira Süzme Yoğurt (Süzme inek yoğurdu) üretilmiştir. Bitmiş parti: YOG-001-A; miktar: 3000 kap, birim başına 750 g. Grafla izlenen girdiler: HM-CIGSUT-YLM, HM-SUTTOZ-YLM. Etiket içerik beyanı: pastörize inek sütü, süt tozu, yoğurt kültürü. Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdiler: Süt tozu, Çiğ inek sütü.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-SEVK-YOG-001-A",
+      "title": "Rotiva · Yelmira Süzme Yoğurt / YOG-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. YOG-001-A partisinden 600 kap 2026-11-30 tarihinde Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-YOG-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1333 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1333 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Yelmira Süzme Yoğurt ürününü ve Yelmira · Bolu Süt İşleme Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Jelatin ve nişasta kullanılmıyor.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-AYR-001-A",
+      "title": "Yelmira · Yelmira Ayran / AYR-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Yelmira · Bolu Süt İşleme Tesisi tesisinde 2026-11-28 tarihinde Yelmira · UHT süt ve ayran hattı üzerinde Yelmira Ayran (Tuzlu ayran) üretilmiştir. Bitmiş parti: AYR-001-A; miktar: 3000 şişe, birim başına 300 g. Grafla izlenen girdiler: HM-CIGSUT-YLM. Etiket içerik beyanı: yoğurt (pastörize inek sütü, yoğurt kültürü), su, tuz. Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdiler: Çiğ inek sütü.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-SEVK-AYR-001-A",
+      "title": "Rotiva · Yelmira Ayran / AYR-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. AYR-001-A partisinden 600 şişe 2026-12-01 tarihinde Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-AYR-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1370 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1370 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Yelmira Ayran ürününü ve Yelmira · Bolu Süt İşleme Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). ",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-PEYNIR-YLM",
+      "title": "Peynir mayası (mikrobiyal) · HM-PEYNIR-YLM hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-PEYNIR-YLM numaralı peynir mayası (mikrobiyal) partisi kaynak kaydı bulunmayan tedarik kaynağından alınmıştır ve Fermenta · İzmir Maya Üretim Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-26; miktar 1200 kg. Tarla veya üretici kaynağı belgelenmemiştir.",
+      "synthetic": true,
+      "issuer_id": "ORG-FERMENTA"
+    },
+    {
+      "id": "EV-PNR-001-A",
+      "title": "Yelmira · Yelmira Klasik Beyaz / PNR-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Yelmira · Bolu Süt İşleme Tesisi tesisinde 2026-11-15 tarihinde Yelmira · Yoğurt ve peynir hattı üzerinde Yelmira Klasik Beyaz (Tam yağlı inek beyaz peyniri) üretilmiştir. Bitmiş parti: PNR-001-A; miktar: 3000 teneke, birim başına 500 g. Grafla izlenen girdiler: HM-CIGSUT-YLM, HM-PEYNIR-YLM. Etiket içerik beyanı: pastörize inek sütü, tuz, peynir mayası (mikrobiyal), peynir kültürü, kalsiyum klorür. Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdiler: Çiğ inek sütü.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-SEVK-PNR-001-A",
+      "title": "Rotiva · Yelmira Klasik Beyaz / PNR-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. PNR-001-A partisinden 600 teneke 2026-11-18 tarihinde Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-PNR-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-24-1407 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-24-1407 numaralı helal uygunluk belgesi 2024-11-01 tarihinde düzenlenmiş, geçerlilik bitişi 2026-10-31'dir. Belge Yelmira Klasik Beyaz ürününü ve Yelmira · Bolu Süt İşleme Tesisi tesisini kapsar. Son denetim 2025-10-20 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Peynir mayası mikrobiyal kaynaklı; hayvansal şirden mayası kullanılmıyor.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-UN--01",
+      "title": "Buğday unu · HM-UN--01 hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-UN--01 numaralı buğday unu partisi Hasvera Kooperatifi · Karaman buğday parseli HV-57 kaynağından alınmıştır ve Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-25; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-TANEVRA"
+    },
+    {
+      "id": "EV-HM-SUSAM--01",
+      "title": "Susam · HM-SUSAM--01 hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-SUSAM--01 numaralı susam partisi Kalesu · Antalya Serik susam tarlası kaynağından alınmıştır ve Kalesu · Antalya Susam Kavurma Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-25; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-KALESU"
+    },
+    {
+      "id": "EV-HM-AYCICE--01",
+      "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-AYCICE--01 numaralı ayçiçek yağı partisi Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmıştır ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Kabul tarihi 2026-10-25; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-MERICYAG"
+    },
+    {
+      "id": "EV-KRK-001-A",
+      "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-14 tarihinde Tanelio Susamlı Çubuk (Susamlı tuzlu kraker) üretilmiştir. Bitmiş parti: KRK-001-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-UN--01, HM-SUSAM--01, HM-AYCICE--01. Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Susam.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-SEVK-KRK-001-A",
+      "title": "Rotiva · Tanelio Susamlı Çubuk / KRK-001-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. KRK-001-A partisinden 600 paket 2026-11-17 tarihinde Velnora · Selçuklu Atıştırmalık Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-KRK-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1444 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). ",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HM-YULAF--01",
+      "title": "Yulaf ezmesi · HM-YULAF--01 hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-YULAF--01 numaralı yulaf ezmesi partisi Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 kaynağından alınmıştır ve Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir. Kabul tarihi 2026-10-28; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-TANEVRA"
+    },
+    {
+      "id": "EV-HM-SUTTOZ--01",
+      "title": "Süt tozu · HM-SUTTOZ--01 hammadde kabul kaydı",
+      "body": "SENTETİK KAYIT. HM-SUTTOZ--01 numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmıştır ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir. Kabul tarihi 2026-10-28; miktar 1200 kg.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-BIS-005-A",
+      "title": "Mivora · Mivora Yulaflı / BIS-005-A üretim kaydı",
+      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-17 tarihinde Mivora Yulaflı (Yulaflı tam buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-005-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-YULAF--01, HM-UN--01, HM-SUTTOZ--01. Etiket içerik beyanı: yulaf ezmesi (%22), tam buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Alerjen beyanı: gluten, süt içerir. Önlem beyanı: eser miktarda fındık içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu, Yulaf ezmesi.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-SEVK-BIS-005-A",
+      "title": "Rotiva · Mivora Yulaflı / BIS-005-A sevk irsaliyesi",
+      "body": "SENTETİK KAYIT. BIS-005-A partisinden 600 paket 2026-11-20 tarihinde Velnora · Selçuklu Atıştırmalık Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "synthetic": true,
+      "issuer_id": "ORG-ROTIVA"
+    },
+    {
+      "id": "EV-HLL-BIS-005",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1481 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1481 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Mivora Yulaflı ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). ",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HLL-BIS-001",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1518 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1518 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Mivora Luniva ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Süt tozu helal belgeli tedarikçiden.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HLL-BIS-002",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1555 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1555 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Mivora Kavrino ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Kritik kontrol noktaları: Kakao ve fındık bitkisel; alkol içeren aroma yok.",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-HLL-BIS-003",
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1592 helal uygunluk belgesi",
+      "body": "SENTETİK KAYIT. MZN-H-26-1592 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Tanelio Pofira ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). ",
+      "synthetic": true,
+      "issuer_id": "ORG-MIZAN"
+    }
+  ],
+  "dataset": {
+    "id": "foodatlas-shelf-v1",
+    "synthetic": true,
+    "description": "Fiziksel raf gösterimi için 16 sentetik ürün. Ürün türleri ve etiket değerleri sıradan market ürünlerinden esinlenmiştir; marka, kuruluş ve belge adları hayalîdir.",
+    "traceability_scope": "partial_demo",
+    "untraced_materials_note": "Graf ana hammaddeleri kapsar; reçetedeki her yardımcı girdinin tedarik geçmişi henüz modellenmemiştir.",
+    "content_sha256": "f3586105446a93a6e06db6c3274e6b12ef319b1f6343dd1d40491d01147432b1"
+  },
+  "brands": [
+    {
+      "id": "BR-MIVORA",
+      "name": "Mivora",
+      "owner_id": "ORG-VELNORA",
+      "tagline": "Fırından gelen küçük keşifler",
+      "synthetic": true
+    },
+    {
+      "id": "BR-TANELIO",
+      "name": "Tanelio",
+      "owner_id": "ORG-VELNORA",
+      "tagline": "Tanelerden doğan çıtırtı",
+      "synthetic": true
+    },
+    {
+      "id": "BR-LORVENA",
+      "name": "Lorvena",
+      "owner_id": "ORG-LORVENA",
+      "tagline": "Her lokmada fırın sıcaklığı",
+      "synthetic": true
+    },
+    {
+      "id": "BR-NOBIRA",
+      "name": "Nobira",
+      "owner_id": "ORG-LORVENA",
+      "tagline": "Çikolatanın en yumuşak hali",
+      "synthetic": true
+    },
+    {
+      "id": "BR-KUMBEL",
+      "name": "Kumbel",
+      "owner_id": "ORG-KUMBEL",
+      "tagline": "Çıtırın en sade hali",
+      "synthetic": true
+    },
+    {
+      "id": "BR-YELMIRA",
+      "name": "Yelmira",
+      "owner_id": "ORG-YELMIRA",
+      "tagline": "Dereköy'den sofraya",
+      "synthetic": true
+    }
+  ],
+  "organizations": [
+    {
+      "id": "ORG-VELNORA",
+      "name": "Velnora Atıştırmalık Gıda A.Ş.",
+      "role": "manufacturer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-HASVERA",
+      "name": "Hasvera Tarım Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-TANEVRA",
+      "name": "Tanevra Değirmencilik A.Ş.",
+      "role": "miller",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-ROTIVA",
+      "name": "Rotiva Lojistik A.Ş.",
+      "role": "carrier",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-RAFELYA",
+      "name": "Rafelya Marketçilik A.Ş.",
+      "role": "retailer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-LORVENA",
+      "name": "Lorvena Gıda Sanayi A.Ş.",
+      "role": "manufacturer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-KUMBEL",
+      "name": "Kumbel Atıştırmalık Ürünleri A.Ş.",
+      "role": "manufacturer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-YELMIRA",
+      "name": "Yelmira Süt ve Süt Ürünleri A.Ş.",
+      "role": "manufacturer",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-MIZAN",
+      "name": "Mizan Helal Belgelendirme A.Ş.",
+      "role": "certification_body",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-KARADERE",
+      "name": "Karadere Fındık Üreticileri Birliği",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-PELINOVA",
+      "name": "Pelinova Fındık Kırma ve Kavurma",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-ABREM",
+      "name": "Abrem Kakao Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-TAVRISA",
+      "name": "Tavrisa Kakao İşleme",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-KIZILCA",
+      "name": "Kızılca Tarım Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-OVACIK",
+      "name": "Ovacık Tarım İşletmesi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-CUKURTAN",
+      "name": "Çukurtan Mısır İşleme",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-TRAKYAYAG",
+      "name": "Ergene Yağlı Tohum Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-MERICYAG",
+      "name": "Meriçyağ Rafineri",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-SARISU",
+      "name": "Sarısu Şeker İşleme",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-YAYLA",
+      "name": "Yaylaönü Tarım Kooperatifi",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-KALESU",
+      "name": "Kalesu Susam Kavurma",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-MENGENCIFT",
+      "name": "Dereköy Süt Çiftliği",
+      "role": "grower",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-FERMENTA",
+      "name": "Fermenta Biyoteknoloji",
+      "role": "processor",
+      "synthetic": true
+    },
+    {
+      "id": "ORG-KALVION",
+      "name": "Kalvion Gıda Analiz Laboratuvarı",
+      "role": "laboratory",
+      "synthetic": true
+    }
+  ],
+  "analyses": [
+    {
+      "id": "RAP-GOF-001-A-1-P1",
+      "lot_id": "GOF-001-A",
+      "sample_id": "NMN-GOF-001-A-1",
+      "lab_id": "ORG-KALVION",
+      "report_id": "RAP-GOF-001-A-1",
+      "report_version": 1,
+      "evidence_id": "EV-RAP-GOF-001-A-1",
+      "parameter": "aflatoksin B1",
+      "method": "HPLC-FLD (sentetik yöntem kodu M-21)",
+      "unit": "µg/kg",
+      "loq": 0.2,
+      "result_status": "quantified",
+      "value": 0.6,
+      "sampled_on": "2026-11-06",
+      "threshold": null,
+      "threshold_basis": "none_defined",
+      "synthetic": true
+    },
+    {
+      "id": "RAP-CPS-001-A-1-P1",
+      "lot_id": "CPS-001-A",
+      "sample_id": "NMN-CPS-001-A-1",
+      "lab_id": "ORG-KALVION",
+      "report_id": "RAP-CPS-001-A-1",
+      "report_version": 1,
+      "evidence_id": "EV-RAP-CPS-001-A-1",
+      "parameter": "akrilamid",
+      "method": "LC-MS/MS (sentetik yöntem kodu M-30)",
+      "unit": "µg/kg",
+      "loq": 20.0,
+      "result_status": "quantified",
+      "value": 410.0,
+      "sampled_on": "2026-11-19",
+      "threshold": null,
+      "threshold_basis": "none_defined",
+      "synthetic": true
+    },
+    {
+      "id": "RAP-SUT-001-A-1-P1",
+      "lot_id": "SUT-001-A",
+      "sample_id": "NMN-SUT-001-A-1",
+      "lab_id": "ORG-KALVION",
+      "report_id": "RAP-SUT-001-A-1",
+      "report_version": 1,
+      "evidence_id": "EV-RAP-SUT-001-A-1",
+      "parameter": "süt yağı",
+      "method": "Gerber yöntemi (sentetik yöntem kodu M-02)",
+      "unit": "%",
+      "loq": 0.1,
+      "result_status": "quantified",
+      "value": 3.3,
+      "sampled_on": "2026-11-26",
+      "threshold": null,
+      "threshold_basis": "none_defined",
+      "synthetic": true
+    },
+    {
+      "id": "RAP-SUT-001-A-1-P2",
+      "lot_id": "SUT-001-A",
+      "sample_id": "NMN-SUT-001-A-1",
+      "lab_id": "ORG-KALVION",
+      "report_id": "RAP-SUT-001-A-1",
+      "report_version": 1,
+      "evidence_id": "EV-RAP-SUT-001-A-1",
+      "parameter": "aflatoksin M1",
+      "method": "ELISA (sentetik yöntem kodu M-14)",
+      "unit": "µg/kg",
+      "loq": 0.01,
+      "result_status": "not_detected",
+      "value": null,
+      "sampled_on": "2026-11-26",
+      "threshold": null,
+      "threshold_basis": "none_defined",
+      "synthetic": true
+    }
+  ],
+  "certificates": [
+    {
+      "id": "HLL-KRM-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1037",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-LRV",
+      "facility_label": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "KRM-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Emülgatör soya lesitini, bitkisel kaynaklı",
+        "Aroma vericide alkol bazlı taşıyıcı kullanılmıyor"
+      ],
+      "evidence_id": "EV-HLL-KRM-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-BIS-004",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1074",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-LRV",
+      "facility_label": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "BIS-004"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Hayvansal kaynaklı yağ kullanılmıyor"
+      ],
+      "evidence_id": "EV-HLL-BIS-004",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-GOF-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1111",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-LRV",
+      "facility_label": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "GOF-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Peynir altı suyu tozu: helal belgeli tedarikçiden",
+        "Emülgatör bitkisel kaynaklı"
+      ],
+      "evidence_id": "EV-HLL-GOF-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-FAB-LRV-04",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1148",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-LRV",
+      "facility_label": "Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "scope": "facility",
+      "product_ids": [],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Tesis belgesinde bu ürün listelenmemiş (kapsam dışı)"
+      ],
+      "evidence_id": "EV-HLL-CIK-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-CPS-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1185",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-KMB",
+      "facility_label": "Kumbel · Niğde Cips Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "CPS-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Kızartma yağı yalnız bitkisel"
+      ],
+      "evidence_id": "EV-HLL-CPS-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-CPS-002",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1222",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-KMB",
+      "facility_label": "Kumbel · Niğde Cips Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "CPS-002"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Peynir tozu: mikrobiyal maya ile üretilmiş",
+        "Aroma vericide alkol kullanılmıyor"
+      ],
+      "evidence_id": "EV-HLL-CPS-002",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-SUT-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1296",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-YLM",
+      "facility_label": "Yelmira · Bolu Süt İşleme Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "SUT-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Tek bileşenli ürün; katkı maddesi yok"
+      ],
+      "evidence_id": "EV-HLL-SUT-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-YOG-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1333",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-YLM",
+      "facility_label": "Yelmira · Bolu Süt İşleme Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "YOG-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Jelatin ve nişasta kullanılmıyor"
+      ],
+      "evidence_id": "EV-HLL-YOG-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-AYR-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1370",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-YLM",
+      "facility_label": "Yelmira · Bolu Süt İşleme Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "AYR-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [],
+      "evidence_id": "EV-HLL-AYR-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-PNR-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-24-1407",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-YLM",
+      "facility_label": "Yelmira · Bolu Süt İşleme Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "PNR-001"
+      ],
+      "issued_on": "2024-11-01",
+      "valid_until": "2026-10-31",
+      "last_audit_on": "2025-10-20",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Peynir mayası mikrobiyal kaynaklı; hayvansal şirden mayası kullanılmıyor"
+      ],
+      "evidence_id": "EV-HLL-PNR-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-KRK-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1444",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-01",
+      "facility_label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "KRK-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [],
+      "evidence_id": "EV-HLL-KRK-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-BIS-005",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1481",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-01",
+      "facility_label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "BIS-005"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [],
+      "evidence_id": "EV-HLL-BIS-005",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-BIS-001",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1518",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-01",
+      "facility_label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "BIS-001"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Süt tozu helal belgeli tedarikçiden"
+      ],
+      "evidence_id": "EV-HLL-BIS-001",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-BIS-002",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1555",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-01",
+      "facility_label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "BIS-002"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [
+        "Kakao ve fındık bitkisel; alkol içeren aroma yok"
+      ],
+      "evidence_id": "EV-HLL-BIS-002",
+      "synthetic": true
+    },
+    {
+      "id": "HLL-BIS-003",
+      "type": "halal",
+      "certificate_no": "MZN-H-26-1592",
+      "issuer_id": "ORG-MIZAN",
+      "issuer_name": "Mizan Helal Belgelendirme A.Ş.",
+      "standard": "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)",
+      "facility_id": "FAB-01",
+      "facility_label": "Velnora · Selçuklu Atıştırmalık Tesisi",
+      "scope": "product",
+      "product_ids": [
+        "BIS-003"
+      ],
+      "issued_on": "2026-03-01",
+      "valid_until": "2027-02-28",
+      "last_audit_on": "2026-09-15",
+      "last_audit_result": "uygun",
+      "critical_points": [],
+      "evidence_id": "EV-HLL-BIS-003",
+      "synthetic": true
+    }
+  ]
+}

@@ -36,6 +36,33 @@ ANALYSIS_STATUS = {
 }
 
 
+HALAL_STATUS = {
+    "valid": ("Helal belgesi geçerli", "ok"),
+    "expiring": ("Helal belgesi yakında bitiyor", "warn"),
+    "expired": ("Helal belgesinin süresi dolmuş", "alert"),
+    "out_of_scope": ("Ürün helal belgesi kapsamında değil", "warn"),
+    "none": ("Helal belgesi yok", "muted"),
+}
+
+
+def halal_status(product: dict, cert: dict | None, today: date) -> dict:
+    """Certificate state for this product on ``today``. A facility certificate that does not list the
+    product is reported as out of scope, never as covering it."""
+    if not cert:
+        status = "none"
+    elif cert.get("product_ids") and product["id"] not in cert["product_ids"] or not cert.get("product_ids"):
+        status = "out_of_scope"
+    elif date.fromisoformat(cert["valid_until"]) < today:
+        status = "expired"
+    elif (date.fromisoformat(cert["valid_until"]) - today).days <= 30:
+        status = "expiring"
+    else:
+        status = "valid"
+    days_left = (date.fromisoformat(cert["valid_until"]) - today).days if cert else None
+    text, tone = HALAL_STATUS[status]
+    return {"status": status, "text": text, "tone": tone, "certificate": cert, "days_left": days_left}
+
+
 def tr_date(value: str | None) -> str:
     if not value:
         return "—"
@@ -77,6 +104,10 @@ class KioskData:
 
     def analyses(self, lot_id: str) -> dict:
         return store.lot_analyses(lot_id)
+
+    def halal(self, product: dict, today: date | None = None) -> dict:
+        return halal_status(product, store.one_record("certificates", product.get("halal_certificate_id") or "")
+                            if product.get("halal_certificate_id") else None, today or date.today())
 
     def answer(self, lot_id: str, question_type: str) -> Answer:
         result = retrieve(RetrievalRequest(lot_id=lot_id, question_type=question_type,

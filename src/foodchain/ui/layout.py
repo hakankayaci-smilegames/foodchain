@@ -52,6 +52,16 @@ STAGE_TITLES = {"ingredients": "Hammadde", "production": "Üretim", "package": "
 _LOT_SUFFIX = re.compile(r"\s+partisi\b.*$", re.IGNORECASE)
 
 
+_MONTHS = ("Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara")
+
+
+def short_date(iso: str | None) -> str:
+    """'2026-11-24' -> '24 Kas 2026'; anything else is returned unchanged."""
+    if not iso or len(iso) < 10 or iso[4] != "-":
+        return iso or ""
+    return f"{int(iso[8:10])} {_MONTHS[int(iso[5:7]) - 1]} {iso[:4]}"
+
+
 def _short(label: str) -> str:
     return split_label(label)[0]
 
@@ -120,7 +130,7 @@ def build_stages(nodes: list[dict], edges: list[dict], max_rows: int = 4) -> Sta
     for node_id in of_type("transport"):
         title, org = split_label(by_id[node_id].get("label", node_id))
         columns["transport"].append(StageItem(node_id, "transport", org or title,
-                                              by_id[node_id].get("shipment_date") or "Sevkiyat", {node_id}))
+                                              short_date(by_id[node_id].get("shipment_date")) or "Sevkiyat", {node_id}))
     for node_id in of_type("market"):
         title, org = split_label(by_id[node_id].get("label", node_id))
         columns["market"].append(StageItem(node_id, "market", title, org, {node_id}))

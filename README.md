@@ -55,6 +55,16 @@ QT_QPA_PLATFORM=offscreen uv run python -m foodchain.ui --size 800x480 --shots e
 
 Akış: bekleme ekranı → dokun → kamera ile QR okut (ya da örnek ürün) → ürün ekranı: üstte ad, alerjenler ve tarihler; ortada 5 aşamalı yolculuk grafı (kutuya dokununca o adımın ayrıntısı ve kaynak belgesi); altta sabit soru düğmeleri ile etiket/laboratuvar ekranı. Hiçbir ekran kaymaz; uzun metin "Önceki/Sonraki sayfa" düğmeleriyle sayfalanır. 60 saniye dokunulmazsa bekleme ekranına döner. Soru cevapları şimdilik kayıtlardan kalıpla üretilir ve "Kayıtlardan otomatik özet" diye etiketlenir; LLM cevabı sonraki adımdır (D23). Eski Tkinter kiosk (`foodchain.kiosk`) geçiş süresince duruyor.
 
+### Raf gösterimi: 16 ürün ve A4 QR sayfası
+
+```bash
+uv run python -m foodchain.shelf                                   # data/shelf.json üretir (deterministik)
+FOODCHAIN_DATASET=data/shelf.json uv run python -m foodchain.qr --sheet demo_qr/raf-qr-a4   # A4 PDF + PNG
+FOODCHAIN_DATASET=data/shelf.json uv run python -m foodchain.ui    # kiosk raf verisiyle
+```
+
+Raf veri seti 16 hayalî markalı ürün içerir (Mivora, Tanelio, Lorvena, Nobira, Kumbel, Yelmira): bisküvi, kraker, gofret, çikolata, üç cips, süt, ayran, yoğurt, beyaz peynir. Her ürünün etiket bilgileri, "eser miktarda içerebilir" beyanı ve helal sertifikası vardır. Senaryolar: peynirde belgenin süresi dolmuş, çikolatada belge yalnız tesisi kapsıyor, acı biberli cipste belge yok, mısır cipsinde "glutensiz" beyanı var. Ürün ekranındaki helal düğmesi sertifika ayrıntısını açar.
+
 ### Raspberry Pi (3 Aralık 2026'da Pi 3B üzerinde denendi)
 
 32 bit Raspberry Pi OS için PyPI'da OpenCV tekerleği olmadığından bağımlılıklar `apt` ile kurulur ve depo sistem Python'uyla çalıştırılır (zincir/`web3` Pi'de kullanılmaz):

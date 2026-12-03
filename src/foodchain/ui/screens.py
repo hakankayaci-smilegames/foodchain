@@ -19,7 +19,8 @@ from foodchain.ui.widgets import back_button, button, card, chip, font, label, t
 if TYPE_CHECKING:
     from foodchain.ui.main import KioskWindow
 
-TONE = {"ok": (t.OK, t.OK_SOFT), "warn": (t.WARN, t.WARN_SOFT), "alert": (t.ALERT, t.ALERT_SOFT)}
+TONE = {"ok": (t.OK, t.OK_SOFT), "warn": (t.WARN, t.WARN_SOFT), "alert": (t.ALERT, t.ALERT_SOFT),
+        "muted": (t.MUTED, "#ECE8DF")}
 
 NODE_FACTS = [
     ("production_date", "Üretim tarihi", tr_date),
@@ -216,8 +217,9 @@ class ScanScreen(QWidget):
 
 
 # 3. Product ------------------------------------------------------------------------------------
-def allergen_chips(th, warnings: list[str]) -> QWidget:
+def allergen_chips(th, warnings: list[str], may_contain: list[str] | None = None) -> QWidget:
     holder = QWidget()
+    holder.setStyleSheet("background:transparent;")
     grid = QGridLayout(holder)
     grid.setContentsMargins(0, 0, 0, 0)
     grid.setHorizontalSpacing(th.px(6))
@@ -227,9 +229,15 @@ def allergen_chips(th, warnings: list[str]) -> QWidget:
         grid.addWidget(chip(th, ALLERGEN_TEXT.get(item, item.capitalize()) + " içerir", t.ALERT, t.ALERT_SOFT),
                        i // 2, i % 2, Qt.AlignmentFlag.AlignLeft)
     row = (len(items) + 1) // 2
+    traces = [m for m in (may_contain or []) if m not in items]
+    if traces:
+        names = ", ".join(ALLERGEN_TEXT.get(m, m).lower() for m in traces)
+        grid.addWidget(chip(th, f"Eser miktarda {names} içerebilir", t.WARN, t.WARN_SOFT),
+                       row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
+        row += 1
     if INCOMPLETE in warnings:
         grid.addWidget(chip(th, "Alerjen beyanı eksik", t.WARN, t.WARN_SOFT), row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
-    elif not items:
+    elif not items and not traces:
         grid.addWidget(chip(th, "Etikette alerjen uyarısı yok", t.MUTED, "#ECE8DF"), row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
     return holder
 
@@ -250,7 +258,8 @@ def product_screen(w: "KioskWindow") -> QWidget:
     who.addWidget(label(th, brand.upper(), th.caption, color=t.MUTED, bold=True, wrap=False))
     who.addWidget(label(th, product.get("product_description") or product.get("name", ""), th.title, bold=True))
     info.addLayout(who, 1)
-    info.addWidget(allergen_chips(th, product.get("warnings", [])), 0, Qt.AlignmentFlag.AlignVCenter)
+    info.addWidget(allergen_chips(th, product.get("warnings", []), product.get("may_contain")), 0,
+                   Qt.AlignmentFlag.AlignVCenter)
     dates = QVBoxLayout()
     dates.setSpacing(th.px(2))
     for title, value in (("Üretim", tr_date(lot.get("production_date"))),
@@ -264,7 +273,23 @@ def product_screen(w: "KioskWindow") -> QWidget:
     missing = p.get("missing_evidence", [])
     status = (chip(th, f"{len(missing)} belge eksik", t.WARN, t.WARN_SOFT, size=th.caption) if missing
               else chip(th, f"{len(p['evidence'])} belgeyle kayıtlı", t.OK, t.OK_SOFT, size=th.caption))
-    dates.addWidget(status, 0, Qt.AlignmentFlag.AlignRight)
+    status_row = QHBoxLayout()
+    status_row.setSpacing(th.px(6))
+    status_row.addStretch()
+    status_row.addWidget(status)
+    if product.get("shelf_demo") or product.get("halal_certificate_id"):
+        halal = w.data.halal(product)
+        fg, bg = TONE.get(halal["tone"], (t.MUTED, "#ECE8DF"))
+        short = {"valid": "Helal ✓", "expiring": "Helal · bitiyor", "expired": "Helal · süresi dolmuş",
+                 "out_of_scope": "Helal · kapsam dışı", "none": "Helal belgesi yok"}[halal["status"]]
+        hb = button(th, short + "  ›", w.show_certificate, height=th.px(30))
+        hb.setFont(font(th, th.caption, QFont.Weight.Bold))
+        hb.setMinimumWidth(1)
+        hb.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        hb.setStyleSheet(f"QPushButton{{background:{bg}; color:{fg}; border:none; border-radius:{th.px(10)}px;"
+                         f" padding:0 {th.px(10)}px;}} QPushButton:pressed{{background:{t.LINE};}}")
+        status_row.addWidget(hb)
+    dates.addLayout(status_row)
     info.addLayout(dates)
     body.addWidget(info_w)
 
@@ -520,5 +545,59 @@ def label_screen(w: "KioskWindow", page_index: int = 0) -> QWidget:
         lab.addWidget(label(th, "Sonuçlar yasal sınırla karşılaştırılmadı.", th.caption, color=t.MUTED))
         lab.addWidget(pager(th, pages, page_index, lambda i: w.show_label(i, push=False), noun=""))
     row.addWidget(lab_w)
+    body.addLayout(row, 1)
+    return root
+
+
+# 9. Halal certificate --------------------------------------------------------------------------
+def certificate_screen(w: "KioskWindow") -> QWidget:
+    th, p = w.th, w.passport
+    product = p["product"]
+    halal = w.data.halal(product)
+    cert = halal["certificate"]
+    root, body = page(th, top_bar(th, back_button(th, "← Ürüne dön", w.show_product), "Helal sertifikası"))
+    row = QHBoxLayout()
+    row.setSpacing(th.px(12))
+
+    left_w, left = card(th, padding=18, spacing=8)
+    left.addWidget(chip(th, halal["text"], *TONE[halal["tone"]]))
+    if cert is None:
+        left.addWidget(label(th, f"{product['name']} için kayıtlı bir helal uygunluk belgesi yok.", th.title, bold=True))
+        left.addWidget(label(th, "Belge olmaması ürünün helal olmadığı anlamına gelmez; yalnız bu kayıtlarda "
+                                 "doğrulanamadığını gösterir.", th.body, color=t.MUTED))
+        left.addStretch()
+        row.addWidget(left_w, 1)
+        body.addLayout(row, 1)
+        return root
+    left.addWidget(label(th, cert["issuer_name"], th.title, bold=True))
+    rows = [("Belge no", cert["certificate_no"]),
+            ("Kapsam", "Ürün ve tesis" if cert["scope"] == "product" else "Yalnız tesis (ürün listede yok)"),
+            ("Tesis", cert["facility_label"].split("·")[-1].strip()),
+            ("Düzenlenme", tr_date(cert["issued_on"])),
+            ("Geçerlilik bitişi", tr_date(cert["valid_until"])
+             + ("" if halal["days_left"] is None or halal["days_left"] < 0 else f"  ({halal['days_left']} gün kaldı)")),
+            ("Son denetim", f"{tr_date(cert['last_audit_on'])} · {cert['last_audit_result']}")]
+    for caption, value in rows:
+        line = QHBoxLayout()
+        line.addWidget(label(th, caption, th.small, color=t.MUTED, wrap=False))
+        line.addStretch()
+        line.addWidget(label(th, value, th.small, bold=True, wrap=False))
+        left.addLayout(line)
+    left.addStretch()
+    left.addWidget(label(th, "Sentetik belge; gerçek bir belgelendirme kuruluşuna ait değildir.", th.caption, color=t.MUTED))
+    row.addWidget(left_w, 3)
+
+    right_w, right = card(th, padding=16, spacing=8)
+    right.addWidget(label(th, "Kritik kontrol noktaları", th.title, bold=True))
+    points = cert.get("critical_points") or []
+    if not points:
+        right.addWidget(label(th, "Belgede ayrıca belirtilmiş kontrol noktası yok.", th.body, color=t.MUTED))
+    for point in points[:4]:
+        right.addWidget(label(th, "• " + point, th.small))
+    right.addStretch()
+    doc = button(th, "Belgenin tamamını oku", lambda: w.show_document(cert["evidence_id"]), kind="quiet",
+                 height=th.px(48))
+    right.addWidget(doc)
+    row.addWidget(right_w, 2)
     body.addLayout(row, 1)
     return root

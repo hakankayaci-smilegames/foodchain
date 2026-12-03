@@ -1,5 +1,12 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — Raf veri seti, helal sertifikası ve A4 QR sayfası
+
+- `foodchain.shelf`: fiziksel raf için 16 ürün (13 yeni + 3 başlangıç bisküvisi), her biri tarladan markete izlenen hammadde partileri, tesis ve hat, üretim, sevkiyat ve belgelerle; bazı ürünlerde laboratuvar sonucu. Çıktı deterministik ve `data/shelf.json` olarak depoda.
+- Helal sertifikası ürün kaydına bağlı yeni `certificates` kaydı; kiosk durumu bugünün tarihine göre hesaplar ve ayrıntı ekranında gösterir. Belge yoksa "helal değil" denmez, "doğrulanamadı" denir.
+- Ürün ekranında "Eser miktarda … içerebilir" önlem beyanı ayrı turuncu rozetle gösteriliyor.
+- `python -m foodchain.qr --sheet`: 4×4 A4 QR sayfası (300 dpi PDF + PNG), kesim çizgili; 16 kodun tamamı sayfadan geri okundu.
+
 ## 2026-12-03 — Menü çökmeleri ve geçişler
 
 - Bazı menülerde (soru düğmeleri, kaynak belge) kiosk kapanıyordu: Qt'nin `clicked(bool)` sinyali düğme lambda'larının varsayılan argümanını `False` ile eziyordu; PyQt6 yakalanmamış istisnada süreci sonlandırır. Düzeltme tek yerde (`widgets.button`).
