@@ -1,5 +1,12 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — Raspberry Pi 3B üzerinde ilk kiosk denemesi
+
+- QR çözme `QRWorker` ile ayrı iş parçacığına alındı; arayüz yalnız en son kareyi teslim eder.
+- `pyzbar` kuruluysa zbar çözücü kullanılır (Pi'de ≈100 ms, OpenCV ≈480 ms ve ekran QR'ında başarısız); yoksa OpenCV yedektir.
+- labwc/XWayland'de tam ekran, pencere açıldıktan sonra yeniden isteniyor.
+- README'ye apt tabanlı Pi kurulumu, docs/09'a Pi ölçümleri, docs/05'e D21 eklendi.
+
 ## 2026-11-30 — Manifest bütünlük kontrolü ve sağlayıcı sınırları
 
 - Retrieval öncesi belge gövdesi SHA-256/byte uzunluğu ile, her parçanın kimliği ve içeriği de kaynak metinden tekrar hesaplanarak denetleniyor; uyuşmayan parçalar dışarıda bırakılıyor.

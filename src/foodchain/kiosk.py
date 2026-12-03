@@ -10,7 +10,7 @@ import tkinter.font as tkfont
 
 from foodchain.app import all_records, first_lot_codes
 from foodchain.kiosk_core import load_passport
-from foodchain.qr import decode_frame
+from foodchain.qr import QRWorker
 
 
 BG = "#071426"
@@ -31,6 +31,7 @@ class Kiosk:
         self.reset_after = None
         self.frame_number = 0
         self.preview_image = None
+        self.qr_worker = QRWorker()
 
         root.title("FoodChain · Gıda pasaportu")
         root.configure(bg=BG)
@@ -38,6 +39,8 @@ class Kiosk:
         root.minsize(800, 480)
         if not windowed:
             root.attributes("-fullscreen", True)
+            # labwc/XWayland on Raspberry Pi OS can ignore the request made before the window maps.
+            root.after(800, lambda: root.attributes("-fullscreen", True))
         root.bind("<Escape>", lambda _: root.attributes("-fullscreen", False))
         root.bind("<ButtonPress>", self._touch)
         root.bind("<KeyPress>", self._touch)
@@ -164,14 +167,15 @@ class Kiosk:
     def _camera_tick(self):
         if self.capture is None:
             return
+        code = self.qr_worker.take_result()
+        if code:
+            self.show_passport(code)
+            if self.capture is None:
+                return
         ok, frame = self.capture.read()
         if ok:
             self.frame_number += 1
-            if self.frame_number % 4 == 0:
-                code = decode_frame(frame)
-                if code:
-                    self.show_passport(code)
-                    return
+            self.qr_worker.submit(frame)
             width = max(1, self.preview.winfo_width() - 16)
             height = max(1, self.preview.winfo_height() - 16)
             scale = min(width / frame.shape[1], height / frame.shape[0])
@@ -189,6 +193,7 @@ class Kiosk:
         if self.capture is not None:
             self.capture.release()
             self.capture = None
+        self.qr_worker.clear()
         self.preview_image = None
 
     def show_passport(self, code: str):
@@ -292,6 +297,7 @@ class Kiosk:
 
     def close(self):
         self.stop_camera()
+        self.qr_worker.stop()
         self.root.destroy()
 
 

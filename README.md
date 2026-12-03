@@ -45,6 +45,18 @@ uv run python -m foodchain.qr --output demo_qr
 
 Bu PNG dosyalarını yazdırın veya başka bir ekranda açıp webcam'e gösterin. QR içeriği yalnızca `FC-BIS-001-A` biçiminde sentetik parti kimliğidir; URL, sağlık verisi veya blockchain kanıtı içermez. **GS1 uyumlu ticari kod değildir.** Raspberry Pi, webcam ve dokunmatik ekranın birlikte çalışması gerçek cihazda ayrıca sınanmalıdır.
 
+### Raspberry Pi (3 Aralık 2026'da Pi 3B üzerinde denendi)
+
+32 bit Raspberry Pi OS için PyPI'da OpenCV tekerleği olmadığından bağımlılıklar `apt` ile kurulur ve depo sistem Python'uyla çalıştırılır (zincir/`web3` Pi'de kullanılmaz):
+
+```bash
+sudo apt install python3-opencv python3-networkx python3-fastapi python3-pydantic python3-qrcode python3-tk python3-pil.imagetk python3-pyzbar python3-pytest python3-httpx
+cd foodchain && PYTHONPATH=src python3 -m pytest -q --ignore=tests/test_blockchain.py
+PYTHONPATH=src python3 -m foodchain.kiosk
+```
+
+SSH üzerinden masaüstüne açmak için başa `DISPLAY=:0` ekleyin. `pyzbar` kuruluysa QR çözücü olarak zbar kullanılır, yoksa OpenCV'ye düşülür. QR çözme arayüzü dondurmamak için ayrı iş parçacığında çalışır. Pi 3 için resmî 5,1 V / 2,5 A adaptör kullanın; düşük voltaj kamerayı ve çözmeyi yavaşlatır.
+
 Geniş sentetik katalog (63 ürün, 306 parti) için:
 
 ```bash

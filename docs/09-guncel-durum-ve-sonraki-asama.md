@@ -66,6 +66,18 @@ Kullanıcı üç ürünün yeterli olmadığını ve çok sayıda sentetik ürü
 
 **Ölçüm (masaüstü x86_64, Python 3.12, Raspberry Pi değil):** 1.186 düğüm / 2.815 kenar / 1.022 belge. Seed + belge sürüm senkronu ≈1,0 s (boş veritabanı), graf kurulumu ≈28 ms, kiosk pasaportu p50 ≈8 ms (en çok 12 ms), retrieval p50 4–7 ms, ortak hammadde etki hesabı ≈150 ms, en yüksek bellek ≈68 MB. 20 örnek partide yol kesilmesi görülmedi. Komut: `FOODCHAIN_DATASET=data/catalog-large.json FOODCHAIN_DB=/tmp/fc.sqlite3 uv run python -m foodchain.benchmark`.
 
+### Raspberry Pi denemesi — 3 Aralık 2026
+
+Donanım: Raspberry Pi 3 Model B (1 GB, armv7l), Raspberry Pi OS 13 trixie, labwc/Wayland, LG HDMI ekran, USB UVC webcam (0c45:6367, MJPG 640×480). Okul ağı HTTPS'i `MEB-CERT-TTVPN` ile araya girerek açtığından Pi GitHub'a TLS ile bağlanamadı; depo SSH/rsync ile kopyalandı, paketler apt (HTTP) ile kuruldu. Ölçümler:
+
+- Zincir dışı testler Pi'de: 24 geçti (≈24 s). Zincir testleri `web3` olmadığı için Pi'de çalıştırılmadı.
+- Kamera kare okuma p50 ≈32 ms; pasaport yükleme 22–36 ms.
+- OpenCV `QRCodeDetector`: 640×480 sahnede ≈480 ms/kare, QR'sız kare ≈260 ms; laptop ekranından gösterilen QR'ı çözemedi. zbar aynı kareyi ≈99 ms'de çözdü (D21).
+- Kiosk tam ekran çalıştı, QR okuma kullanıcı tarafından "iyi hızda" bulundu. labwc altında tam ekranın pencere açıldıktan sonra tekrar istenmesi gerekti.
+- Pi düşük voltaj bildirdi (`get_throttled=0x50000`); güç kaynağı değişmeli.
+
+Kalan: dokunmatik ekran denemesi, basılı QR etiketiyle ışık/mesafe denemesi, otomatik başlatma, raf ürünü–sentetik kayıt eşlemesi (D20).
+
 ### Kabul ölçütleri
 
 Durum (30 Kasım): 1–6 numaralı ölçütler `tests/test_large_catalog.py` ile otomatik sınanıyor; "eski belge sürümü retrieval'a karışmıyor" kısmı için ayrı senaryo testi henüz yok; Raspberry Pi ölçümü yapılmadı.

@@ -46,6 +46,7 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D18 | Ürün kimliği lot metninden türetilmez; `finished_lot.product_id` otoritedir | çok aileli kimlik biçimi ve geriye uyumlu QR | 30 Kasım uygulandı |
 | D19 | Çalışma TÜBİTAK 2204-A (lise) projesidir | kullanıcı 3 Aralık'ta netleştirdi | kayıt |
 | D20 | Sunum prototipinde fiziksel market rafına markası kapatılmış gerçek gıdalar konur; her pakete sentetik ürün/parti kaydına bağlı QR etiketi yapıştırılır. Üretim geçmişi, belgeler ve analizler sentetik kalır | gerçek görünümlü sergi, gerçek firma verisi veya iddiası olmadan | 3 Aralık kararı; ürün eşlemesi henüz yapılmadı |
+| D21 | QR çözücü: `pyzbar` (zbar) varsa o, yoksa OpenCV; çözme ayrı iş parçacığında | Pi 3B'de OpenCV ekrandan gösterilen QR'ı ≈480 ms/karede çözemedi, zbar aynı kareyi ≈100 ms'de çözdü; ana döngüde çözme önizlemeyi donduruyordu | 3 Aralık uygulandı ve Pi'de denendi |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 
