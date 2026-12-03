@@ -33,7 +33,7 @@ GraphRAG entegrasyonu yeni kullanıcı gereksinimidir. Ek araştırma sorusu: ay
 | WP6 Deneyler | karşılaştırmalar, saldırı/arıza testleri, ölçümler | tekrar üretilebilir ham sonuç ve analiz mevcut |
 | WP7 Rapor ve sergi | yöntem, sınırlılıklar, sonuçlar, sunum | iddialar ölçüm ve kaynaklara bağlı |
 
-Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve donanım bilinmiyor. 2204-A resmî sayfasında 2026–2027 dönemi çağrısı bulunmaktadır; A/B seçimi kullanıcıdan henüz gelmedi. Başvuru koşulları ve öğrenci özgün katkısı güncel rehberle ayrıca kontrol edilir. [S11]
+Takvim henüz verilmez: okul düzeyi, hedef dönem, ekip ve donanım bilinmiyor. 2204-A resmî sayfasında 2026–2027 dönemi çağrısı bulunmaktadır; Kullanıcı 3 Aralık'ta çalışmanın 2204-A olduğunu netleştirdi (D19). Başvuru koşulları ve öğrenci özgün katkısı güncel rehberle ayrıca kontrol edilir. [S11]
 
 ## Ölçülebilir hipotezler ve deneyler
 

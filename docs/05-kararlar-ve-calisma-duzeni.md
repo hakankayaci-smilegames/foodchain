@@ -44,6 +44,8 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D16 | Geniş katalog elle yazılmış JSON değil, sabit seed'li Python üreticisidir; referans cevaplar üretim günlüğünden gelir | tekrar üretilebilirlik ve döngüsel doğrulamadan kaçınma | 30 Kasım uygulandı (`catalog_gen.py`) |
 | D17 | Küçük fixture varsayılan kalır; geniş veri `FOODCHAIN_DATASET` ile seçilir ve kendi SQLite dosyasını kullanır | testlerin kararlılığı; append-only belge geçmişinin veri setleri arasında karışmaması | 30 Kasım uygulandı |
 | D18 | Ürün kimliği lot metninden türetilmez; `finished_lot.product_id` otoritedir | çok aileli kimlik biçimi ve geriye uyumlu QR | 30 Kasım uygulandı |
+| D19 | Çalışma TÜBİTAK 2204-A (lise) projesidir | kullanıcı 3 Aralık'ta netleştirdi | kayıt |
+| D20 | Sunum prototipinde fiziksel market rafına markası kapatılmış gerçek gıdalar konur; her pakete sentetik ürün/parti kaydına bağlı QR etiketi yapıştırılır. Üretim geçmişi, belgeler ve analizler sentetik kalır | gerçek görünümlü sergi, gerçek firma verisi veya iddiası olmadan | 3 Aralık kararı; ürün eşlemesi henüz yapılmadı |
 
 Karar değişirse eski satır silinmez; neden ve yerine geçen karar tarihli eklenir. “Önerildi”, “kullanıcı kabul etti”, “uygulandı”, “doğrulandı” ayrı durumlardır.
 

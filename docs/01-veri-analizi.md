@@ -317,7 +317,7 @@ Bu alanlar öneridir; gerçek LLM veya embedding seçimi yapılmadı.
 
 - Üç hayalî bisküvi ve altı parti için hangi ek lot/olay senaryoları gösterilecek?
 - Sentetik veri setinin boyutu, sabit başlangıç durumu ve demo sıfırlama davranışı ne olacak?
-- Çalışma 2204-A mı 2204-B mi; hedef çağrı ve takvim hangisi?
+- Çalışma 2204-A'dır (3 Aralık, D19); hedef çağrı takvimi hangisi?
 - Raspberry Pi işletim sistemi, webcam/dokunmatik model ve gerçek cihazdaki QR okuma koşulları neler?
 - Hangi kuruluş kendi imza anahtarını ve ileride kendi düğümünü yönetecek?
 - Sağlık kurallarının içerik incelemesini hangi nitelikte uzman yapabilecek?
