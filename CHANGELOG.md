@@ -1,5 +1,11 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — Menü çökmeleri ve geçişler
+
+- Bazı menülerde (soru düğmeleri, kaynak belge) kiosk kapanıyordu: Qt'nin `clicked(bool)` sinyali düğme lambda'larının varsayılan argümanını `False` ile eziyordu; PyQt6 yakalanmamış istisnada süreci sonlandırır. Düzeltme tek yerde (`widgets.button`).
+- `python -m foodchain.ui.crawl`: her ekrandaki her düğmeye ve graf kutusuna dokunup hataları toplar; demo ve geniş katalog uç senaryolarında (eksik belge, çelişen analiz, kökensiz girdi, +N kutusu) 0 hata, Pi'de de 0 hata. `tests/test_ui.py` bunu demo verisiyle çalıştırır.
+- Ekran geçişleri: önceki ekranın görüntüsü kayarak çıkar (derine gidince sola, geri gelince sağa, 220 ms); `FOODCHAIN_UI_ANIM=0` ile kapatılır.
+
 ## 2026-12-03 — PyQt6 dokunmatik arayüz (`foodchain.ui`)
 
 - Bekleme → okutma → ürün → adım / belge / soru / etiket-laboratuvar ekranları; 800×480 taban, ekrana göre ölçeklenir; hiçbir ekran kaymaz, uzun metin sayfalanır; 60 sn hareketsizlikte başa döner.

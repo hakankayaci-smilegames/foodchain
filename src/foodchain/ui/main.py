@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 from pathlib import Path
 from typing import Callable
 
-from PyQt6.QtCore import QEvent, QObject, QTimer
+from PyQt6.QtCore import QEasingCurve, QEvent, QObject, QPoint, QPropertyAnimation, QTimer
 from PyQt6.QtGui import QFontDatabase
-from PyQt6.QtWidgets import QApplication, QMainWindow, QStackedWidget, QWidget
+from PyQt6.QtWidgets import QApplication, QLabel, QMainWindow, QStackedWidget, QWidget
 
 from foodchain.qr import QRWorker
 from foodchain.ui import screens
@@ -20,6 +21,10 @@ from foodchain.ui.theme import make_theme
 
 IDLE_AFTER_MS = 60_000   # product pages fall back to the attract screen
 SCAN_IDLE_MS = 30_000    # an abandoned camera screen turns the camera off sooner
+SLIDE_MS = 220
+
+# Screen depth decides slide direction: deeper slides in from the right, shallower from the left.
+DEPTH = {"IdleScreen": 0, "ScanScreen": 1, "product": 2, "detail": 3, "leaf": 4}
 
 
 class KioskWindow(QMainWindow):
@@ -34,6 +39,11 @@ class KioskWindow(QMainWindow):
         self._answers: dict[str, Answer] = {}
         self._history: list[Callable[[], None]] = []
         self._current: Callable[[], None] | None = None
+        self._depth = 0
+        self._overlay: QLabel | None = None
+        # Off for headless renders/tests and when FOODCHAIN_UI_ANIM=0 (e.g. a slow display).
+        self.animate = (QApplication.platformName() != "offscreen"
+                        and os.environ.get("FOODCHAIN_UI_ANIM", "1") != "0")
         self.stack = QStackedWidget()
         self.setCentralWidget(self.stack)
         self.idle_timer = QTimer(self)
@@ -43,22 +53,46 @@ class KioskWindow(QMainWindow):
 
     # navigation -----------------------------------------------------------------------------
     def _show(self, widget: QWidget, rebuild: Callable[[], None], *, push: bool = True,
-              idle_ms: int | None = IDLE_AFTER_MS) -> None:
+              idle_ms: int | None = IDLE_AFTER_MS, depth: int = DEPTH["detail"]) -> None:
         old = self.stack.currentWidget()
         if isinstance(old, screens.ScanScreen) and not isinstance(widget, screens.ScanScreen):
             old.stop()
         if push and self._current is not None:
             self._history.append(self._current)
         self._current = rebuild
+        snapshot = old.grab() if old is not None and self.animate else None
         self.stack.addWidget(widget)
         self.stack.setCurrentWidget(widget)
         if old is not None:
             self.stack.removeWidget(old)
             old.deleteLater()
+        if snapshot is not None:
+            self._slide_out(snapshot, direction=1 if depth >= self._depth else -1)
+        self._depth = depth
         if idle_ms:
             self.idle_timer.start(idle_ms)
         else:
             self.idle_timer.stop()
+
+    def _slide_out(self, snapshot, direction: int) -> None:
+        """Slide a still image of the previous screen off the edge. Moving one pixmap is cheap
+        enough for a Raspberry Pi 3, unlike animating the live widget tree."""
+        if self._overlay is not None:
+            self._overlay.deleteLater()
+        overlay = QLabel(self.stack)
+        overlay.setPixmap(snapshot)
+        overlay.setGeometry(0, 0, self.stack.width(), self.stack.height())
+        overlay.show()
+        overlay.raise_()
+        anim = QPropertyAnimation(overlay, b"pos", overlay)
+        anim.setDuration(SLIDE_MS)
+        anim.setStartValue(QPoint(0, 0))
+        anim.setEndValue(QPoint(-direction * self.stack.width(), 0))
+        anim.setEasingCurve(QEasingCurve.Type.OutCubic)
+        anim.finished.connect(overlay.deleteLater)
+        anim.start()
+        self._overlay = overlay
+        overlay.destroyed.connect(lambda: setattr(self, "_overlay", None) if self._overlay is overlay else None)
 
     def back(self) -> None:
         if self._history:
@@ -77,12 +111,12 @@ class KioskWindow(QMainWindow):
         self._reset_history()
         self.passport = None
         self._answers.clear()
-        self._show(screens.idle_screen(self), self.show_idle, push=False, idle_ms=None)
+        self._show(screens.idle_screen(self), self.show_idle, push=False, idle_ms=None, depth=DEPTH["IdleScreen"])
 
     def show_scan(self) -> None:
         self._reset_history()
         scan = screens.ScanScreen(self)
-        self._show(scan, self.show_scan, push=False, idle_ms=SCAN_IDLE_MS)
+        self._show(scan, self.show_scan, push=False, idle_ms=SCAN_IDLE_MS, depth=DEPTH["ScanScreen"])
         scan.start()
 
     def open_code(self, code: str) -> None:
@@ -102,7 +136,7 @@ class KioskWindow(QMainWindow):
             return self.show_idle()
         self._history.clear()
         self._current = None
-        self._show(screens.product_screen(self), self.show_product, push=False)
+        self._show(screens.product_screen(self), self.show_product, push=False, depth=DEPTH["product"])
 
     def show_node(self, node_id: str) -> None:
         # Steps replace each other (prev/next); "back" from a step always returns to the journey.
@@ -119,11 +153,11 @@ class KioskWindow(QMainWindow):
                           lambda n=node_id: self.show_node(n)))
         self._show(screens.list_screen(self, "Diğer kayıtlar", items, page_index,
                                        lambda i: self.show_node_list(node_ids, i, push=False)),
-                   lambda: self.show_node_list(node_ids, page_index, push=False), push=push)
+                   lambda: self.show_node_list(node_ids, page_index, push=False), push=push, depth=DEPTH["leaf"])
 
     def show_document(self, evidence_id: str, page_index: int = 0, push: bool = True) -> None:
         self._show(screens.document_screen(self, evidence_id, page_index),
-                   lambda: self.show_document(evidence_id, page_index, push=False), push=push)
+                   lambda: self.show_document(evidence_id, page_index, push=False), push=push, depth=DEPTH["leaf"])
 
     def answer(self, qtype: str) -> Answer:
         if qtype not in self._answers:
@@ -141,7 +175,7 @@ class KioskWindow(QMainWindow):
         items = [("", s["title"], lambda e=s["id"]: self.show_document(e)) for s in sources]
         self._show(screens.list_screen(self, "Dayandığı belgeler", items, page_index,
                                        lambda i: self.show_sources(sources, i, push=False)),
-                   lambda: self.show_sources(sources, page_index, push=False), push=push)
+                   lambda: self.show_sources(sources, page_index, push=False), push=push, depth=DEPTH["leaf"])
 
     def show_label(self, page_index: int = 0, push: bool = True) -> None:
         if push:

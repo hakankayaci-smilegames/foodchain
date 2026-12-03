@@ -9,6 +9,16 @@ from foodchain.ui.layout import build_stages, journey_order, paginate
 
 
 @pytest.fixture(scope="module")
+def qapp():
+    """One QApplication for the module; it must stay referenced or Qt aborts on the next widget."""
+    pytest.importorskip("PyQt6.QtWidgets")
+    os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+    from PyQt6.QtWidgets import QApplication
+
+    return QApplication.instance() or QApplication([])
+
+
+@pytest.fixture(scope="module")
 def passport():
     return load_passport("FC-BIS-001-A")
 
@@ -57,14 +67,9 @@ def test_template_answers_never_claim_safety():
     assert "beyanı eksik" in warning and "sağlık önerisi değildir" in warning
 
 
-def test_every_screen_fits_7_inch_display(tmp_path):
-    pytest.importorskip("PyQt6.QtWidgets")
-    os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
-    from PyQt6.QtWidgets import QApplication
-
+def test_every_screen_fits_7_inch_display(tmp_path, qapp):
     from foodchain.ui.main import KioskWindow, render_shots
 
-    app = QApplication.instance() or QApplication([])
     window = KioskWindow(800, 480)
     window.resize(800, 480)
     window.show()
@@ -78,4 +83,18 @@ def test_every_screen_fits_7_inch_display(tmp_path):
     for shot in shots:
         image = QImage(str(shot))
         assert (image.width(), image.height()) == (800, 480), shot.name
-    assert app is not None
+
+
+def test_tapping_every_button_and_graph_box_raises_nothing(qapp):
+    """PyQt6 aborts on an exception in a slot; on the Pi that looked like the kiosk closing."""
+    from foodchain.ui.crawl import crawl
+    from foodchain.ui.main import KioskWindow
+
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    try:
+        errors = crawl(window, ["FC-BIS-001-A", "FC-BIS-002-A"], max_actions=600)
+    finally:
+        window.close()
+    assert errors == [], "\n\n".join(errors)

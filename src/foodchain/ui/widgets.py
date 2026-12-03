@@ -50,7 +50,8 @@ def button(th: Theme, text: str, on_click: Callable[[], None], *, kind: str = "p
         f" border-radius:{th.px(12)}px; padding:0 {th.px(14)}px;}}"
         f"QPushButton:pressed{{background:{pressed};}}"
         f"QPushButton:disabled{{color:{t.MUTED}; background:#ECE8DF; border-color:#ECE8DF;}}")
-    b.clicked.connect(on_click)
+    # clicked(bool) would overwrite default args of callers' lambdas (lambda q=x: ...); drop it.
+    b.clicked.connect(lambda _checked=False: on_click())
     return b
 
 
