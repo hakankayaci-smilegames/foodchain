@@ -1,5 +1,14 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — PyQt6 dokunmatik arayüz (`foodchain.ui`)
+
+- Bekleme → okutma → ürün → adım / belge / soru / etiket-laboratuvar ekranları; 800×480 taban, ekrana göre ölçeklenir; hiçbir ekran kaymaz, uzun metin sayfalanır; 60 sn hareketsizlikte başa döner.
+- Ürün özgeçmişi 5 aşamalı dokunulabilir graf olarak çiziliyor; tarla ve tedarikçi tesisi hammaddeye, fabrika ve hat üretim adımına katlanıyor; sığmayan kutular "+N daha" listesine gidiyor.
+- Soru ekranı GraphRAG yolunu grafta vurguluyor; cevap LLM bağlanana kadar kayıtlardan kalıp cümleyle üretiliyor ve öyle etiketleniyor.
+- Kamera ayrı iş parçacığında; QR çözme `QRWorker` ile.
+- Pasaporta graf kenarları eklendi; demo verisinde tesis rolleri (`facility_role`) tanımlandı.
+- `--shots` ile tüm ekranlar ekransız PNG olarak çizilebiliyor; `tests/test_ui.py` her ekranın 800×480'e sığdığını sınıyor.
+
 ## 2026-12-03 — Raspberry Pi 3B üzerinde ilk kiosk denemesi
 
 - QR çözme `QRWorker` ile ayrı iş parçacığına alındı; arayüz yalnız en son kareyi teslim eder.

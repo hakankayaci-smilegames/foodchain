@@ -78,6 +78,19 @@ Donanım: Raspberry Pi 3 Model B (1 GB, armv7l), Raspberry Pi OS 13 trixie, labw
 
 Kalan: dokunmatik ekran denemesi, basılı QR etiketiyle ışık/mesafe denemesi, otomatik başlatma, raf ürünü–sentetik kayıt eşlemesi (D20).
 
+### Arayüz yenileme ve LLM planı — 3 Aralık 2026
+
+Kullanıcı mevcut kiosku okunaksız ve market senaryosuna uygunsuz buldu; 7" dokunmatik ekran kullanılacak, okutma dokunarak başlayabilir, LLM önbelleği kabul edildi (D22, D23). Plan ve durum:
+
+1. Tasarım tabanı 800×480, ölçekleme, kaymayan sayfalı ekranlar — **uygulandı** (`foodchain.ui`).
+2. Ürün ekranı ve 5 aşamalı özgeçmiş grafı — **uygulandı**; ham kayıtlar yolculuk sırasıyla (kaynak → market) adım ekranlarında.
+3. Adım ayrıntısı, kaynak belge (SHA-256 manifest kontrolü), etiket ve laboratuvar ekranları — **uygulandı**.
+4. LLM sağlayıcısı (OpenAI), iddia–kaynak doğrulayıcısı, sahte sağlayıcıyla testler — yapılmadı.
+5. Önbellek üretimi (`foodchain.answers build`) ve soru ekranının önbellekten okuması — yapılmadı; şimdilik kalıp cevap.
+6. Pi'de performans ölçümü, otomatik başlatma, Tkinter kioskunun kaldırılması — yapılmadı. Arayüz Pi 3B'de HDMI 1280×720'de açıldı; 7" ekranda denenmedi.
+
+Demo verisinde un değirmeni rol bilgisi olmadığı için "aynı tesis" sorusuna ekleniyordu; `facility_role` alanları eklendi.
+
 ### Kabul ölçütleri
 
 Durum (30 Kasım): 1–6 numaralı ölçütler `tests/test_large_catalog.py` ile otomatik sınanıyor; "eski belge sürümü retrieval'a karışmıyor" kısmı için ayrı senaryo testi henüz yok; Raspberry Pi ölçümü yapılmadı.

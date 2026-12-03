@@ -154,7 +154,8 @@
       "type": "facility",
       "label": "Tanevra · Karatay Öğütme Tesisi",
       "synthetic": true,
-      "organization_id": "ORG-TANEVRA"
+      "organization_id": "ORG-TANEVRA",
+      "facility_role": "supplier_processing"
     },
     {
       "id": "UN-01",
@@ -191,7 +192,8 @@
       "type": "facility",
       "label": "Velnora · Selçuklu Atıştırmalık Tesisi",
       "synthetic": true,
-      "organization_id": "ORG-VELNORA"
+      "organization_id": "ORG-VELNORA",
+      "facility_role": "manufacturing"
     },
     {
       "id": "BIS-001-A",

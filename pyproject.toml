@@ -9,6 +9,7 @@ dependencies = [
     "opencv-python-headless>=4.10,<5",
     "qrcode[pil]>=8,<9",
     "web3>=7,<8",
+    "pyqt6>=6.6,<7",
 ]
 
 [dependency-groups]

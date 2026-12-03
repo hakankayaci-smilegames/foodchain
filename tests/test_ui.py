@@ -1,0 +1,81 @@
+"""Kiosk UI: Qt-free layout helpers and an offscreen render of every screen at 7" size."""
+import os
+
+import pytest
+
+from foodchain.kiosk_core import load_passport
+from foodchain.ui.data import template_answer
+from foodchain.ui.layout import build_stages, journey_order, paginate
+
+
+@pytest.fixture(scope="module")
+def passport():
+    return load_passport("FC-BIS-001-A")
+
+
+def test_stages_fold_raw_lineage_into_five_consumer_steps(passport):
+    graph = build_stages(passport["history"], passport["edges"])
+    assert [col[0].stage for col in graph.columns] == ["ingredients", "production", "package", "transport", "market"]
+    ingredients = {item.title: item for item in graph.columns[0]}
+    assert set(ingredients) == {"Buğday unu", "Süt tozu"}
+    assert "TARLA-01" in ingredients["Buğday unu"].members and "DEGIRMEN-01" in ingredients["Buğday unu"].members
+    assert ingredients["Süt tozu"].warn and ingredients["Süt tozu"].subtitle == "Kaynak kaydı yok"
+    production = graph.columns[1][0]
+    assert {"FAB-01", "URETIM-BIS-001-A"} <= production.members and "DEGIRMEN-01" not in production.members
+    covered = {m for col in graph.columns for item in col for m in item.members}
+    assert covered == {n["id"] for n in passport["history"]}
+
+
+def test_stage_columns_fold_overflow_instead_of_scrolling(passport):
+    nodes = passport["history"] + [{"id": f"X-{i}", "type": "ingredient_lot", "label": f"Ek girdi {i}"} for i in range(6)]
+    edges = passport["edges"] + [{"from": f"X-{i}", "to": "URETIM-BIS-001-A", "source_id": "EV"} for i in range(6)]
+    graph = build_stages(nodes, edges, max_rows=4)
+    assert len(graph.columns[0]) == 3 and len(graph.hidden[0]) == 5
+
+
+def test_journey_order_reads_from_source_to_shop(passport):
+    order = journey_order(passport["history"], passport["edges"])
+    assert order.index("TARLA-01") < order.index("UN-01") < order.index("URETIM-BIS-001-A")
+    assert order.index("BIS-001-A") < order.index("SEVK-BIS-001-A") < order.index("MARKET-01")
+    assert sorted(order) == sorted(n["id"] for n in passport["history"])
+
+
+def test_paginate_respects_budget_and_keeps_all_words():
+    text = "Birinci cümle kısa. " * 30 + "Ç" * 50
+    pages = paginate(text, 120)
+    assert all(len(p) <= 122 for p in pages)
+    assert " ".join(pages).replace(" …", "").split() == text.split()
+
+
+def test_template_answers_never_claim_safety():
+    shared = template_answer("shared_facility", {"product_name": "Ürün", "shared_facilities": ["A · Tesis"],
+                                                 "other_lots_in_shared_facility": [{"label": "Başka · parti"}]},
+                             "retrieved_only")
+    assert "temas olduğu anlamına gelmez" in shared
+    warning = template_answer("why_warning", {"product_name": "Ürün", "declared_warnings": ["süt", "bilgi_yetersiz"]},
+                              "retrieved_only")
+    assert "beyanı eksik" in warning and "sağlık önerisi değildir" in warning
+
+
+def test_every_screen_fits_7_inch_display(tmp_path):
+    pytest.importorskip("PyQt6.QtWidgets")
+    os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+    from PyQt6.QtWidgets import QApplication
+
+    from foodchain.ui.main import KioskWindow, render_shots
+
+    app = QApplication.instance() or QApplication([])
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    try:
+        render_shots(window, tmp_path, "FC-BIS-001-A")
+    finally:
+        window.close()
+    shots = sorted(tmp_path.glob("*.png"))
+    assert len(shots) >= 8
+    from PyQt6.QtGui import QImage
+    for shot in shots:
+        image = QImage(str(shot))
+        assert (image.width(), image.height()) == (800, 480), shot.name
+    assert app is not None

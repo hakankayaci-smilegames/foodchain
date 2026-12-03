@@ -41,6 +41,7 @@ def load_passport(code: str) -> dict:
             "lot_id": lot_id,
             "product": store.lot(lot_id),
             "history": [by_id[node_id] for node_id in ordered_ids],
+            "edges": backward["edges"] + forward["edges"],
             "evidence": [dict(item, demo=True) for item in found.values() if item],
             # A missing source document is shown as a gap, not hidden and not fatal for the lot.
             "missing_evidence": [eid for eid, item in found.items() if item is None],
