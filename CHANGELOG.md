@@ -112,4 +112,4 @@
 - Retrieval: ata altgrafıyla sınırlı yol araması, yinelenen yol ayıklama, görünür kesilme, kökeni belgelenmemiş girdi notu, hat bazlı paylaşım sorgusu; tedarikçi tesisi "aynı fabrika" sayılmıyor.
 - Kiosk: tek eksik kanıt belgesi partiyi "bulunamadı" yapmıyor, eksik olarak gösteriliyor; kısayollar en fazla 3; porsiyon metni ürünün `serving_g` değerini kullanıyor; yeni alerjen metinleri. Ürün API'sindeki eski "henüz entegre edilmedi" durum metinleri düzeltildi.
 - `GET /api/lots/{id}/analyses`, `benchmark.py`; seed tek işlemde `executemany`, graf seed başına bir kez kurulup donduruluyor.
-- Doğrulama: `uv run pytest -q` → 26 geçti, 1 canlı zincir testi atlandı. Geniş katalog benchmark'ı masaüstünde çalıştırıldı (sonuçlar docs/09). Gerçek kiosk penceresi, Raspberry Pi ve canlı zincir testi bu turda çalıştırılmadı. Değişiklikler `feat/large-synthetic-catalog` dalında pull request olarak sunuldu.
+- Doğrulama: `uv run pytest -q` → 26 geçti, 1 canlı zincir testi atlandı. Geniş katalog benchmark'ı masaüstünde çalıştırıldı (sonuçlar docs/09). Gerçek kiosk penceresi, Raspberry Pi ve canlı zincir testi bu turda çalıştırılmadı. Değişiklikler `main`e işlendi.

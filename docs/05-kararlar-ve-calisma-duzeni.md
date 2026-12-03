@@ -95,4 +95,4 @@ Tasarımda büyük veri hacminin okunaklı sunulması önceliklidir; dış tasar
 
 ## Geniş veri dilimi — 30 Kasım 2026 (devam)
 
-docs/09'daki iş paketinin 1–6. adımları büyük ölçüde, 7. adım kısmen uygulandı (D16–D18). 8 marka/60 ürün/300+ parti asistanın çalışma hedefiydi; üretici bu boyutu varsayılan olarak üretir ve parametreyle değiştirilebilir. Kullanıcı kesin sayı vermemiştir. Değişiklikler kullanıcının isteğiyle ayrı bir dalda pull request olarak sunuldu (`feat/large-synthetic-catalog`).
+docs/09'daki iş paketinin 1–6. adımları büyük ölçüde, 7. adım kısmen uygulandı (D16–D18). 8 marka/60 ürün/300+ parti asistanın çalışma hedefiydi; üretici bu boyutu varsayılan olarak üretir ve parametreyle değiştirilebilir. Kullanıcı kesin sayı vermemiştir. Değişiklikler kullanıcının isteğiyle doğrudan `main`e işlendi.
