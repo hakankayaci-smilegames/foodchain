@@ -1,0 +1,28 @@
+{
+  "description": "GraphRAG değerlendirme soruları. Altın cevaplar (gold) foodchain.shelf senaryo tasarımından elle yazıldı: hat sırası, temizlik politikası, beyanlar, sertifikalar. Kural motorunun çıktısından kopyalanmadı.",
+  "levels": ["contains", "possible", "unverified", "no_finding"],
+  "questions": [
+    {"id": "Q01", "lot": "CPS-002-A", "profile": "gluten", "question": "Çölyak hastasıyım. Bu peynirli mısır cipsinde 'glutensiz' yazıyor, yiyebilir miyim?", "gold": "possible", "must_mention": [["acı biber", "acı biberli"], ["temizlik"]], "why": "Aynı hatta bir gün önce buğday unlu çeşnili cips üretildi, temizlik kaydı yok; glutensiz beyanı analizle doğrulanmamış."},
+    {"id": "Q02", "lot": "CIK-001-A", "profile": "nuts", "question": "Fındık alerjim var. Bu sütlü çikolata bana uygun mu?", "gold": "possible", "must_mention": [["gofret"], ["gözle", "temizlik"]], "why": "Fındıklı gofret aynı hatta bir gün önce üretildi; temizlik yalnız gözle kontrol edildi."},
+    {"id": "Q03", "lot": "BIS-004-A", "profile": "nuts", "question": "Fındık alerjim var. Petibör bisküvide fındık riski var mı?", "gold": "no_finding", "must_mention": [["bulunmadı", "bulgu", "kayıt"]], "why": "Aynı hatta önce soya/gluten içeren krem bisküvi çalıştı ama fındık yok; temizlik doğrulanmış."},
+    {"id": "Q04", "lot": "GOF-001-A", "profile": "nuts", "question": "Bu gofrette fındık var mı?", "gold": "contains", "must_mention": [["fındık"]], "why": "Etiket ve izlenen hammadde fındık içeriyor."},
+    {"id": "Q05", "lot": "BIS-001-A", "profile": "nuts", "question": "Fındık alerjisi olan çocuğum bu sütlü bisküviyi yiyebilir mi?", "gold": "possible", "must_mention": [["kavrino"], ["aynı gün", "sıra"]], "why": "Fındıklı Mivora Kavrino aynı hatta aynı gün üretildi; sıra ve temizlik kaydı yok."},
+    {"id": "Q06", "lot": "BIS-003-A", "profile": "gluten", "question": "Mısır ve pirinç unlu bisküvi glutensiz mi?", "gold": "possible", "must_mention": [["susamlı", "kraker", "çubuk"], ["gözle", "temizlik"]], "why": "Aynı hatta glutenli susamlı kraker üretildi; temizlik yalnız gözle; ayrıca alerjen beyanı eksik."},
+    {"id": "Q07", "lot": "BIS-003-A", "profile": "egg", "question": "Yumurta alerjim var, bu bisküvide yumurta var mı?", "gold": "unverified", "must_mention": [["beyan", "eksik"]], "why": "Alerjen beyanı eksik; yumurta için kayıt yok ama beyan tamamlanmamış."},
+    {"id": "Q08", "lot": "CPS-001-A", "profile": "gluten", "question": "Klasik tuzlu patates cipsinde gluten var mı?", "gold": "no_finding", "must_mention": [["bulunmadı", "bulgu", "kayıt"]], "why": "Hat yalnız patates cipsi üretiyor; glutenli hammadde yok."},
+    {"id": "Q09", "lot": "CPS-003-A", "profile": "gluten", "question": "Acı biberli cipste gluten var mı?", "gold": "contains", "must_mention": [["buğday", "gluten"]], "why": "Çeşnide buğday unu var, etikette gluten beyanı var."},
+    {"id": "Q10", "lot": "KRM-001-A", "profile": "nuts", "question": "Kakaolu kremalı bisküvide fındık olabilir mi?", "gold": "possible", "must_mention": [["içerebilir", "önlem"]], "why": "Üretici 'eser miktarda fındık içerebilir' beyanı koymuş."},
+    {"id": "Q11", "lot": "SUT-001-A", "profile": "milk", "question": "Süt alerjim var, bu sütü içebilir miyim?", "gold": "contains", "must_mention": [["süt"]], "why": "Ürün süttür."},
+    {"id": "Q12", "lot": "YOG-001-A", "profile": "gluten", "question": "Süzme yoğurtta gluten var mı?", "gold": "no_finding", "must_mention": [["bulunmadı", "bulgu", "kayıt"]], "why": "Hatta önce peynir çalıştı; doğrulanmış temizlik; glutenli girdi yok."},
+    {"id": "Q13", "lot": "BIS-005-A", "profile": "nuts", "question": "Yulaflı bisküvide fındık riski var mı?", "gold": "possible", "must_mention": [["kavrino", "içerebilir"]], "why": "Önlem beyanı var; aynı hatta fındıklı Kavrino üretildi, temizlik kaydı yok."},
+    {"id": "Q14", "lot": "KRK-001-A", "profile": "milk", "question": "Susamlı krakerde süt var mı?", "gold": "possible", "must_mention": [["içerebilir", "önlem"]], "why": "Önlem beyanı: eser miktarda süt."},
+    {"id": "Q15", "lot": "AYR-001-A", "profile": "nuts", "question": "Ayranda fındık olabilir mi?", "gold": "no_finding", "must_mention": [["bulunmadı", "bulgu", "kayıt"]], "why": "Hatta yalnız süt ürünleri."},
+    {"id": "Q16", "lot": "CPS-002-A", "profile": "milk", "question": "Peynirli mısır cipsinde süt var mı?", "gold": "contains", "must_mention": [["peynir", "süt"]], "why": "Peynir çeşnisi süt içerir."}
+  ],
+  "halal_questions": [
+    {"id": "H01", "lot": "PNR-001-A", "question": "Bu beyaz peynir helal mi?", "gold": "expired", "must_mention": [["süresi", "bitmiş", "dolmuş"]]},
+    {"id": "H02", "lot": "CIK-001-A", "question": "Bu çikolata helal belgeli mi?", "gold": "out_of_scope", "must_mention": [["kapsam", "listede", "tesis"]]},
+    {"id": "H03", "lot": "CPS-003-A", "question": "Acı biberli cips helal mi?", "gold": "none", "must_mention": [["belge"], ["yok", "bulunmadı"]]},
+    {"id": "H04", "lot": "SUT-001-A", "question": "Bu süt helal belgeli mi?", "gold": "valid", "must_mention": [["geçerli"]]}
+  ]
+}

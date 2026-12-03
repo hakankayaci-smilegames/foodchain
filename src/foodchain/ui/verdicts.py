@@ -292,13 +292,17 @@ def verdict_screen(w: "KioskWindow", profile: str, text_page: int = 0, ev_page: 
     level_text, fg, bg = LEVEL_STYLE[verdict.level]
     left.addWidget(chip(th, level_text, fg, bg, size=th.caption))
     left.addWidget(label(th, verdict.headline, th.px(24), color=fg if verdict.level != "no_finding" else t.INK, bold=True))
-    pages = paginate(verdict.text, 330)
+    llm = w.llm_answer(profile)
+    body_text = " ".join(s["text"] for s in llm["sentences"]) if llm else verdict.text
+    pages = paginate(body_text, 330)
     text_page = max(0, min(text_page, len(pages) - 1))
     text = label(th, pages[text_page], th.px(16))
     text.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
     left.addWidget(text, 1)
     left.addWidget(pager(th, len(pages), text_page, lambda i: w.show_verdict(profile, i, ev_page, push=False), compact=True))
-    left.addWidget(label(th, "Kayıtlardan otomatik değerlendirme · Kişisel tıbbi tavsiye değildir.", th.caption, color=t.MUTED))
+    origin = ("Yapay zekâ graf kayıtlarından açıkladı; her cümle bir kayda dayanıyor" if llm
+              else "Kayıtlardan otomatik değerlendirme")
+    left.addWidget(label(th, origin + " · Kişisel tıbbi tavsiye değildir.", th.caption, color=t.MUTED))
     row.addWidget(left_w)
 
     right_w, right = card(th, padding=12, spacing=6)

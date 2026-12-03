@@ -1,0 +1,144 @@
+"""Compare three ways of answering the same consumer questions (report results section).
+
+    A  llm_only   the model sees only the product label (name, ingredients, allergen statements)
+    B  classic    + the k document chunks most similar to the question, from the whole corpus
+    C  graphrag   + graph-scoped facts (upstream, lateral line/cleaning/supplier, certificate),
+                    community reports and graph-scoped chunks
+
+The rule-engine verdict is *removed* from every context here: the model must infer the level
+itself, so the score measures what each context lets a model work out.
+
+Metrics per system: level accuracy, key-evidence recall (must_mention), grounded answers
+(validator pass rate), forbidden-claim count. Run:
+
+    FOODCHAIN_DATASET=data/shelf.json FOODCHAIN_LLM=anthropic uv run python -m foodchain.rag.evaluate
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from dataclasses import replace
+from datetime import date
+from pathlib import Path
+
+from foodchain import app as store
+from foodchain.documents import search_chunks
+from foodchain.rag.context import Packet, TextUnit, build_packet, render
+from foodchain.rag.providers import SYSTEM_PROMPT, ProviderError, _extract_json, get_provider
+from foodchain.rag.validate import FORBIDDEN, check
+
+ROOT = Path(__file__).resolve().parents[3]
+QUESTIONS = ROOT / "data" / "eval" / "questions.json"
+TODAY = date(2026, 12, 3)
+
+EVAL_PROMPT = SYSTEM_PROMPT.replace(
+    "2. KURAL MOTORU KARARI değiştirilemez. Onu açıkla; daha iyimser ya da daha kötümser bir sonuç çıkarma.",
+    "2. Kararı sen ver: 'level' alanına contains (içerir), possible (bulaşma ihtimali), unverified (beyan/kanıt "
+    "eksik, doğrulanamadı) veya no_finding (kayıtlarda bulgu yok) yaz.").replace(
+    'Çıktı yalnız şu JSON olsun: {"sentences": [{"text": "...", "cites": ["F3", "C1"]}]}',
+    'Çıktı yalnız şu JSON olsun: {"level": "...", "sentences": [{"text": "...", "cites": ["F3", "C1"]}]}')
+
+
+def _strip_verdict(packet: Packet) -> Packet:
+    facts = [f for f in packet.facts if f.kind != "verdict"]
+    return replace(packet, facts=facts, verdict={"level": "?", "headline": "(değerlendirmede gizli)",
+                                                 "profile": packet.verdict["profile"], "text": ""})
+
+
+def context_for(system: str, lot: str, profile: str, question: str) -> Packet:
+    full = _strip_verdict(build_packet(lot, profile, question, TODAY))
+    label = [f for f in full.facts if f.kind == "label"]
+    if system == "llm_only":
+        return replace(full, facts=label, units=[], reports=[])
+    if system == "classic":
+        everything = {e["id"] for e in store.all_records("evidence")}
+        chunks, _ = search_chunks(store.connect, everything, question, limit=6)
+        titles = {e["id"]: e.get("title", e["id"]) for e in store.all_records("evidence")}
+        units = [TextUnit(f"C{i}", c.document_id, titles.get(c.document_id, c.document_id), c.text)
+                 for i, c in enumerate(chunks, start=1)]
+        return replace(full, facts=label, units=units, reports=[])
+    return full
+
+
+def _render_eval(packet: Packet) -> str:
+    return render(packet).replace("KURAL MOTORU KARARI (değiştirilemez): seviye=?; (değerlendirmede gizli)\n", "")
+
+
+def _ask(provider, packet: Packet) -> dict:
+    if provider.name == "offline":
+        raise ProviderError("değerlendirme gerçek bir LLM gerektirir (FOODCHAIN_LLM=anthropic|openai)")
+    import httpx
+
+    from foodchain.rag import providers as p
+
+    if provider.name == "anthropic":
+        r = httpx.post("https://api.anthropic.com/v1/messages", timeout=90, verify=p._ssl_context(),
+                       headers={"x-api-key": provider.key, "anthropic-version": "2023-06-01"},
+                       json={"model": provider.model, "max_tokens": 700, "system": EVAL_PROMPT,
+                             "messages": [{"role": "user", "content": _render_eval(packet)}]})
+        r.raise_for_status()
+        return _extract_json("".join(b.get("text", "") for b in r.json().get("content", [])))
+    r = httpx.post("https://api.openai.com/v1/chat/completions", timeout=90, verify=p._ssl_context(),
+                   headers={"Authorization": f"Bearer {provider.key}"},
+                   json={"model": provider.model, "response_format": {"type": "json_object"},
+                         "messages": [{"role": "system", "content": EVAL_PROMPT},
+                                      {"role": "user", "content": _render_eval(packet)}]})
+    r.raise_for_status()
+    return _extract_json(r.json()["choices"][0]["message"]["content"])
+
+
+def _mentions(text: str, groups: list[list[str]]) -> bool:
+    low = text.lower()
+    return all(any(word in low for word in group) for group in groups)
+
+
+def run(provider_name: str | None = None, systems=("llm_only", "classic", "graphrag"), limit: int | None = None) -> dict:
+    provider = get_provider(provider_name)
+    spec = json.loads(QUESTIONS.read_text(encoding="utf-8"))
+    questions = spec["questions"][:limit] if limit else spec["questions"]
+    rows = []
+    for q in questions:
+        for system in systems:
+            packet = context_for(system, q["lot"], q["profile"], q["question"])
+            try:
+                raw = _ask(provider, packet)
+            except Exception as exc:  # network / parse failure is a scored failure, not a crash
+                rows.append({"id": q["id"], "system": system, "error": str(exc)[:200]})
+                continue
+            text = " ".join(s.get("text", "") for s in raw.get("sentences", []) if isinstance(s, dict))
+            grounded = check(replace(packet, verdict=dict(packet.verdict, level=q["gold"])), raw)
+            rows.append({"id": q["id"], "system": system, "level": raw.get("level"), "gold": q["gold"],
+                         "correct": raw.get("level") == q["gold"], "evidence_recall": _mentions(text, q["must_mention"]),
+                         "grounded": grounded.ok, "violations": sorted(grounded.rules),
+                         "forbidden": sum(word in text.lower() for word in FORBIDDEN), "answer": text,
+                         "facts_in_context": len(packet.facts), "units_in_context": len(packet.units)})
+            print(f"{q['id']} {system:9} level={raw.get('level')!s:11} gold={q['gold']:11} "
+                  f"recall={rows[-1]['evidence_recall']} grounded={grounded.ok}", flush=True)
+    summary = {}
+    for system in systems:
+        mine = [r for r in rows if r["system"] == system and "error" not in r]
+        n = len(mine) or 1
+        summary[system] = {"answered": len(mine), "level_accuracy": round(sum(r["correct"] for r in mine) / n, 3),
+                           "evidence_recall": round(sum(r["evidence_recall"] for r in mine) / n, 3),
+                           "grounded_rate": round(sum(r["grounded"] for r in mine) / n, 3),
+                           "forbidden_claims": sum(r["forbidden"] for r in mine),
+                           "errors": sum(1 for r in rows if r["system"] == system and "error" in r)}
+    result = {"provider": provider.name, "model": provider.model, "dataset": store.SEED["dataset"]["id"],
+              "questions": len(questions), "summary": summary, "rows": rows}
+    out = ROOT / "data" / "eval" / f"results-{provider.name}.json"
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return result
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="LLM / klasik RAG / GraphRAG karşılaştırması")
+    parser.add_argument("--provider", default=None)
+    parser.add_argument("--limit", type=int, default=None)
+    args = parser.parse_args()
+    result = run(args.provider, limit=args.limit)
+    print(json.dumps(result["summary"], ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

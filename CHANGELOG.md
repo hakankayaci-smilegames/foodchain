@@ -1,5 +1,15 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — GraphRAG paketi ve değerlendirme düzeneği
+
+- `foodchain.rag.context`: parti + profil için yukarı/aşağı/yanal graf yürüyüşü; numaralı olgular, graf kapsamlı belge parçaları, SHA-256 bağlam özeti.
+- `foodchain.rag.communities`: Louvain topluluklar (market hariç) ve kayıtlardan topluluk raporları.
+- `foodchain.rag.providers` (offline / OpenAI / Anthropic, anahtar yalnız ortam değişkeninde), `validate` (atıf, sayı, yasak ifade, seviye çelişkisi), `cache` (kiosk ağsız okur; kayıt değişince eski cevap gösterilmez), `evaluate` (A yalnız LLM / B klasik RAG / C GraphRAG).
+- `data/eval/questions.json`: 16 alerjen + 4 helal sorusu, altın cevaplar senaryo tasarımından.
+- Kanıta erişim ölçümü: 8/16, 9/16, 16/16; aynı hattan bulaşma sorularında 0/4, 0/4, 4/4.
+- Kiosk profil kartı, geçerli ve güncel bir LLM cevabı varsa onu "Yapay zekâ graf kayıtlarından açıkladı" etiketiyle gösterir.
+- docs/11 GraphRAG mimarisi; D26.
+
 ## 2026-12-03 — Analiz motoru, profil cevapları ve Kanıt Yeterlilik Endeksi
 
 - `foodchain.analysis`: alerjen (beyan, izlenen hammadde, önlem beyanı, ortak hat + temizlik doğrulaması, tedarikçi tesis, doğrulanmamış "glutensiz" beyanı, analiz), helal, karbonhidrat ve genel bakış kararları; her karar kanıt listesiyle. "Güvenli" seviyesi yok; "bulgu yok" her zaman "içermediğinin kanıtı değildir" notuyla.

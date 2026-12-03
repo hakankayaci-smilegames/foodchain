@@ -207,6 +207,27 @@ class KioskWindow(QMainWindow):
     def halal(self) -> dict:
         return self._cached("halal", lambda: analysis.product_halal(self.passport["product"]))
 
+    def llm_answer(self, profile: str) -> dict | None:
+        """Validated, still-current GraphRAG answer from the offline cache (D23), if any.
+        Offline-template entries are not shown as AI answers."""
+        def find():
+            try:
+                from foodchain.rag import cache
+                entry = cache.lookup(self.passport["lot_id"], profile, self._answer_cache())
+            except Exception:  # a broken cache must never take the kiosk down
+                return None
+            return entry if entry and entry.get("provider") != "offline" else None
+        return self._cached(f"llm:{profile}", find)
+
+    def _answer_cache(self) -> dict:
+        if not hasattr(self, "_answers_file"):
+            from foodchain.rag import cache
+            try:
+                self._answers_file = cache.load()
+            except Exception:
+                self._answers_file = {"entries": {}}
+        return self._answers_file
+
     def show_verdict(self, profile: str, text_page: int = 0, ev_page: int = 0, push: bool = True) -> None:
         if push:
             self._history = [self.show_product]
