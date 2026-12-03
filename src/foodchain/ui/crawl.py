@@ -45,12 +45,16 @@ def crawl(window, codes: list[str], max_actions: int = 4000) -> list[str]:
 
     def screen_key() -> tuple:
         widget = window.stack.currentWidget()
-        texts = tuple(sorted(b.text() for b in widget.findChildren(QPushButton)))
+        texts = tuple(sorted(str(b.property("crawl_name") or b.text()) for b in widget.findChildren(QPushButton)))
         return (type(widget).__name__, texts, id(window._current) if False else window.windowTitle())
 
     def targets():
         widget = window.stack.currentWidget()
-        found = [("button", b.text(), b) for b in widget.findChildren(QPushButton) if b.isEnabled() and b.isVisible()]
+        # Composite buttons (tiles, evidence rows) draw their text in child labels; they carry a
+        # crawl_name so each one is a distinct target instead of all sharing the empty text.
+        found = [("button", b.property("crawl_name") or b.text(), b) for b in widget.findChildren(QPushButton)
+                 if b.isEnabled() and b.isVisible()
+                 and not b.testAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)]
         for view in widget.findChildren(LineageView):
             view._place()
             for item_id, rect in view.rects.items():

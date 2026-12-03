@@ -442,10 +442,12 @@
       "ingredients": [
         "patates",
         "ayçiçek yağı",
-        "acı biber çeşnisi (kırmızı biber, sarımsak tozu, tuz, şeker, maltodekstrin, aroma verici)",
+        "acı biber çeşnisi (kırmızı biber, buğday unu, sarımsak tozu, tuz, şeker, aroma verici)",
         "tuz"
       ],
-      "warnings": [],
+      "warnings": [
+        "gluten"
+      ],
       "may_contain": [
         "süt"
       ],
@@ -1302,9 +1304,9 @@
       "type": "finished_lot",
       "label": "Nobira Sütlü Tablet · parti A",
       "product_id": "CIK-001",
-      "production_date": "2026-10-28",
-      "best_before_date": "2027-10-23",
-      "manufacturer_lot_code": "LRV-001-261028-A",
+      "production_date": "2026-11-06",
+      "best_before_date": "2027-11-01",
+      "manufacturer_lot_code": "LRV-001-261106-A",
       "production_line_id": "LRV-HAT-2",
       "facility_id": "FAB-LRV",
       "quantity_packs": 3000,
@@ -1321,7 +1323,7 @@
       "type": "transport",
       "label": "Rotiva · Nobira Sütlü Tablet sevkiyatı / A",
       "organization_id": "ORG-ROTIVA",
-      "shipment_date": "2026-10-31",
+      "shipment_date": "2026-11-09",
       "quantity_packs": 600,
       "synthetic": true
     },
@@ -1462,9 +1464,9 @@
       "type": "finished_lot",
       "label": "Kumbel Acı Biberli · parti A",
       "product_id": "CPS-003",
-      "production_date": "2026-11-21",
-      "best_before_date": "2027-05-20",
-      "manufacturer_lot_code": "KMB-003-261121-A",
+      "production_date": "2026-11-19",
+      "best_before_date": "2027-05-18",
+      "manufacturer_lot_code": "KMB-003-261119-A",
       "production_line_id": "KMB-HAT-2",
       "facility_id": "FAB-KMB",
       "quantity_packs": 3000,
@@ -1481,7 +1483,7 @@
       "type": "transport",
       "label": "Rotiva · Kumbel Acı Biberli sevkiyatı / A",
       "organization_id": "ORG-ROTIVA",
-      "shipment_date": "2026-11-24",
+      "shipment_date": "2026-11-22",
       "quantity_packs": 600,
       "synthetic": true
     },
@@ -1701,7 +1703,7 @@
       "production_date": "2026-11-14",
       "best_before_date": "2027-08-11",
       "manufacturer_lot_code": "-01-001-261114-A",
-      "production_line_id": null,
+      "production_line_id": "VL-HAT-02",
       "facility_id": "FAB-01",
       "quantity_packs": 3000,
       "synthetic": true
@@ -1761,7 +1763,7 @@
       "production_date": "2026-11-17",
       "best_before_date": "2027-08-14",
       "manufacturer_lot_code": "-01-005-261117-A",
-      "production_line_id": null,
+      "production_line_id": "VL-HAT-01",
       "facility_id": "FAB-01",
       "quantity_packs": 3000,
       "synthetic": true
@@ -1779,6 +1781,29 @@
       "organization_id": "ORG-ROTIVA",
       "shipment_date": "2026-11-20",
       "quantity_packs": 600,
+      "synthetic": true
+    },
+    {
+      "id": "VL-HAT-01",
+      "type": "production_line",
+      "label": "Velnora · Bisküvi hattı 1",
+      "facility_id": "FAB-01",
+      "organization_id": "ORG-VELNORA",
+      "families": [
+        "bisküvi"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "VL-HAT-02",
+      "type": "production_line",
+      "label": "Velnora · Çıtır ürünler hattı 2",
+      "facility_id": "FAB-01",
+      "organization_id": "ORG-VELNORA",
+      "families": [
+        "çıtır bisküvi",
+        "kraker"
+      ],
       "synthetic": true
     }
   ],
@@ -2624,9 +2649,9 @@
       "source_id": "EV-HM-AYCICE--01"
     },
     {
-      "from": "FAB-01",
+      "from": "VL-HAT-02",
       "to": "URETIM-KRK-001-A",
-      "kind": "tesiste üretim",
+      "kind": "hatta üretim",
       "source_id": "EV-KRK-001-A"
     },
     {
@@ -2690,9 +2715,9 @@
       "source_id": "EV-HM-SUTTOZ--01"
     },
     {
-      "from": "FAB-01",
+      "from": "VL-HAT-01",
       "to": "URETIM-BIS-005-A",
-      "kind": "tesiste üretim",
+      "kind": "hatta üretim",
       "source_id": "EV-BIS-005-A"
     },
     {
@@ -2730,6 +2755,18 @@
       "to": "MARKET-01",
       "kind": "teslim",
       "source_id": "EV-SEVK-BIS-005-A"
+    },
+    {
+      "from": "FAB-01",
+      "to": "VL-HAT-01",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-01"
+    },
+    {
+      "from": "FAB-01",
+      "to": "VL-HAT-02",
+      "kind": "tesis hattı",
+      "source_id": "EV-FAB-01"
     }
   ],
   "evidence": [
@@ -2953,14 +2990,14 @@
     {
       "id": "EV-CIK-001-A",
       "title": "Nobira · Nobira Sütlü Tablet / CIK-001-A üretim kaydı",
-      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-10-28 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde Nobira Sütlü Tablet (Sütlü çikolata) üretilmiştir. Bitmiş parti: CIK-001-A; miktar: 3000 paket, birim başına 80 g. Grafla izlenen girdiler: HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: şeker, kakao yağı, süt tozu (%18), kakao kitlesi, peynir altı suyu tozu, emülgatör (soya lesitini), aroma verici (vanilin). Alerjen beyanı: süt, soya içerir. Önlem beyanı: eser miktarda fındık, gluten içerebilir. Alerjen içeren izlenen girdiler: Süt tozu.",
+      "body": "SENTETİK KAYIT. Lorvena · Gebze Bisküvi ve Çikolata Tesisi tesisinde 2026-11-06 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde Nobira Sütlü Tablet (Sütlü çikolata) üretilmiştir. Bitmiş parti: CIK-001-A; miktar: 3000 paket, birim başına 80 g. Grafla izlenen girdiler: HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV. Etiket içerik beyanı: şeker, kakao yağı, süt tozu (%18), kakao kitlesi, peynir altı suyu tozu, emülgatör (soya lesitini), aroma verici (vanilin). Alerjen beyanı: süt, soya içerir. Önlem beyanı: eser miktarda fındık, gluten içerebilir. Alerjen içeren izlenen girdiler: Süt tozu.",
       "synthetic": true,
       "issuer_id": "ORG-LORVENA"
     },
     {
       "id": "EV-SEVK-CIK-001-A",
       "title": "Rotiva · Nobira Sütlü Tablet / CIK-001-A sevk irsaliyesi",
-      "body": "SENTETİK KAYIT. CIK-001-A partisinden 600 paket 2026-10-31 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "body": "SENTETİK KAYIT. CIK-001-A partisinden 600 paket 2026-11-09 tarihinde Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
       "synthetic": true,
       "issuer_id": "ORG-ROTIVA"
     },
@@ -3044,14 +3081,14 @@
     {
       "id": "EV-CPS-003-A",
       "title": "Kumbel · Kumbel Acı Biberli / CPS-003-A üretim kaydı",
-      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi tesisinde 2026-11-21 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Acı Biberli (Acı biber çeşnili patates cipsi) üretilmiştir. Bitmiş parti: CPS-003-A; miktar: 3000 paket, birim başına 110 g. Grafla izlenen girdiler: HM-PATATE-KMB, HM-AYCICE-KMB. Etiket içerik beyanı: patates, ayçiçek yağı, acı biber çeşnisi (kırmızı biber, sarımsak tozu, tuz, şeker, maltodekstrin, aroma verici), tuz. Etikette alerjen beyanı yoktur. Önlem beyanı: eser miktarda süt içerebilir. ",
+      "body": "SENTETİK KAYIT. Kumbel · Niğde Cips Tesisi tesisinde 2026-11-19 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Acı Biberli (Acı biber çeşnili patates cipsi) üretilmiştir. Bitmiş parti: CPS-003-A; miktar: 3000 paket, birim başına 110 g. Grafla izlenen girdiler: HM-PATATE-KMB, HM-AYCICE-KMB. Etiket içerik beyanı: patates, ayçiçek yağı, acı biber çeşnisi (kırmızı biber, buğday unu, sarımsak tozu, tuz, şeker, aroma verici), tuz. Alerjen beyanı: gluten içerir. Önlem beyanı: eser miktarda süt içerebilir. ",
       "synthetic": true,
       "issuer_id": "ORG-KUMBEL"
     },
     {
       "id": "EV-SEVK-CPS-003-A",
       "title": "Rotiva · Kumbel Acı Biberli / CPS-003-A sevk irsaliyesi",
-      "body": "SENTETİK KAYIT. CPS-003-A partisinden 600 paket 2026-11-24 tarihinde Kumbel · Niğde Cips Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
+      "body": "SENTETİK KAYIT. CPS-003-A partisinden 600 paket 2026-11-22 tarihinde Kumbel · Niğde Cips Tesisi çıkışlı olarak Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma ortam sıcaklığı kayıtlıdır.",
       "synthetic": true,
       "issuer_id": "ORG-ROTIVA"
     },
@@ -3191,7 +3228,7 @@
     {
       "id": "EV-KRK-001-A",
       "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı",
-      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-14 tarihinde Tanelio Susamlı Çubuk (Susamlı tuzlu kraker) üretilmiştir. Bitmiş parti: KRK-001-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-UN--01, HM-SUSAM--01, HM-AYCICE--01. Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Susam.",
+      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-14 tarihinde Velnora · Çıtır ürünler hattı 2 üzerinde Tanelio Susamlı Çubuk (Susamlı tuzlu kraker) üretilmiştir. Bitmiş parti: KRK-001-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-UN--01, HM-SUSAM--01, HM-AYCICE--01. Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Susam.",
       "synthetic": true,
       "issuer_id": "ORG-VELNORA"
     },
@@ -3226,7 +3263,7 @@
     {
       "id": "EV-BIS-005-A",
       "title": "Mivora · Mivora Yulaflı / BIS-005-A üretim kaydı",
-      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-17 tarihinde Mivora Yulaflı (Yulaflı tam buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-005-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-YULAF--01, HM-UN--01, HM-SUTTOZ--01. Etiket içerik beyanı: yulaf ezmesi (%22), tam buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Alerjen beyanı: gluten, süt içerir. Önlem beyanı: eser miktarda fındık içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu, Yulaf ezmesi.",
+      "body": "SENTETİK KAYIT. Velnora · Selçuklu Atıştırmalık Tesisi tesisinde 2026-11-17 tarihinde Velnora · Bisküvi hattı 1 üzerinde Mivora Yulaflı (Yulaflı tam buğday bisküvisi) üretilmiştir. Bitmiş parti: BIS-005-A; miktar: 3000 paket, birim başına 150 g. Grafla izlenen girdiler: HM-YULAF--01, HM-UN--01, HM-SUTTOZ--01. Etiket içerik beyanı: yulaf ezmesi (%22), tam buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz. Alerjen beyanı: gluten, süt içerir. Önlem beyanı: eser miktarda fındık içerebilir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu, Yulaf ezmesi.",
       "synthetic": true,
       "issuer_id": "ORG-VELNORA"
     },
@@ -3264,6 +3301,55 @@
       "body": "SENTETİK KAYIT. MZN-H-26-1592 numaralı helal uygunluk belgesi 2026-03-01 tarihinde düzenlenmiş, geçerlilik bitişi 2027-02-28'dir. Belge Tanelio Pofira ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Son denetim 2026-09-15 tarihinde yapılmış, sonuç: uygun. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). ",
       "synthetic": true,
       "issuer_id": "ORG-MIZAN"
+    },
+    {
+      "id": "EV-FAB-01",
+      "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı",
+      "body": "SENTETİK KAYIT. Velnora Selçuklu tesisinde kayıtlı üretim hatları: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker).",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-TMZ-LRV-HAT-1-01",
+      "title": "LRV-HAT-1 hat geçiş temizliği · 2026-11-12",
+      "body": "SENTETİK KAYIT. KRM-001-A partisinden sonra, BIS-004-A partisinden önce LRV-HAT-1 hattında: Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-TMZ-LRV-HAT-2-01",
+      "title": "LRV-HAT-2 hat geçiş temizliği · 2026-11-06",
+      "body": "SENTETİK KAYIT. GOF-001-A partisinden sonra, CIK-001-A partisinden önce LRV-HAT-2 hattında: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "synthetic": true,
+      "issuer_id": "ORG-LORVENA"
+    },
+    {
+      "id": "EV-TMZ-VL-HAT-02-01",
+      "title": "VL-HAT-02 hat geçiş temizliği · 2026-11-16",
+      "body": "SENTETİK KAYIT. KRK-001-A partisinden sonra, BIS-003-A partisinden önce VL-HAT-02 hattında: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-TMZ-VL-HAT-02-02",
+      "title": "VL-HAT-02 hat geçiş temizliği · 2026-11-17",
+      "body": "SENTETİK KAYIT. BIS-003-A partisinden sonra, BIS-003-B partisinden önce VL-HAT-02 hattında: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "synthetic": true,
+      "issuer_id": "ORG-VELNORA"
+    },
+    {
+      "id": "EV-TMZ-YLM-HAT-1-01",
+      "title": "YLM-HAT-1 hat geçiş temizliği · 2026-11-28",
+      "body": "SENTETİK KAYIT. SUT-001-A partisinden sonra, AYR-001-A partisinden önce YLM-HAT-1 hattında: Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
+    },
+    {
+      "id": "EV-TMZ-YLM-HAT-2-01",
+      "title": "YLM-HAT-2 hat geçiş temizliği · 2026-11-27",
+      "body": "SENTETİK KAYIT. PNR-001-A partisinden sonra, YOG-001-A partisinden önce YLM-HAT-2 hattında: Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "synthetic": true,
+      "issuer_id": "ORG-YELMIRA"
     }
   ],
   "dataset": {
@@ -3272,7 +3358,7 @@
     "description": "Fiziksel raf gösterimi için 16 sentetik ürün. Ürün türleri ve etiket değerleri sıradan market ürünlerinden esinlenmiştir; marka, kuruluş ve belge adları hayalîdir.",
     "traceability_scope": "partial_demo",
     "untraced_materials_note": "Graf ana hammaddeleri kapsar; reçetedeki her yardımcı girdinin tedarik geçmişi henüz modellenmemiştir.",
-    "content_sha256": "f3586105446a93a6e06db6c3274e6b12ef319b1f6343dd1d40491d01147432b1"
+    "content_sha256": "40852fa70076a975135b9c04fb78d322e7c5ddf63c78e8585d4e92f6fa8a92ee"
   },
   "brands": [
     {
@@ -3879,6 +3965,74 @@
       "last_audit_result": "uygun",
       "critical_points": [],
       "evidence_id": "EV-HLL-BIS-003",
+      "synthetic": true
+    }
+  ],
+  "cleanings": [
+    {
+      "id": "TMZ-LRV-HAT-1-01",
+      "line_id": "LRV-HAT-1",
+      "date": "2026-11-12",
+      "after_lot": "KRM-001-A",
+      "before_lot": "BIS-004-A",
+      "allergen_validated": true,
+      "method": "Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "evidence_id": "EV-TMZ-LRV-HAT-1-01",
+      "synthetic": true
+    },
+    {
+      "id": "TMZ-LRV-HAT-2-01",
+      "line_id": "LRV-HAT-2",
+      "date": "2026-11-06",
+      "after_lot": "GOF-001-A",
+      "before_lot": "CIK-001-A",
+      "allergen_validated": false,
+      "method": "Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "evidence_id": "EV-TMZ-LRV-HAT-2-01",
+      "synthetic": true
+    },
+    {
+      "id": "TMZ-VL-HAT-02-01",
+      "line_id": "VL-HAT-02",
+      "date": "2026-11-16",
+      "after_lot": "KRK-001-A",
+      "before_lot": "BIS-003-A",
+      "allergen_validated": false,
+      "method": "Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "evidence_id": "EV-TMZ-VL-HAT-02-01",
+      "synthetic": true
+    },
+    {
+      "id": "TMZ-VL-HAT-02-02",
+      "line_id": "VL-HAT-02",
+      "date": "2026-11-17",
+      "after_lot": "BIS-003-A",
+      "before_lot": "BIS-003-B",
+      "allergen_validated": false,
+      "method": "Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+      "evidence_id": "EV-TMZ-VL-HAT-02-02",
+      "synthetic": true
+    },
+    {
+      "id": "TMZ-YLM-HAT-1-01",
+      "line_id": "YLM-HAT-1",
+      "date": "2026-11-28",
+      "after_lot": "SUT-001-A",
+      "before_lot": "AYR-001-A",
+      "allergen_validated": true,
+      "method": "Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "evidence_id": "EV-TMZ-YLM-HAT-1-01",
+      "synthetic": true
+    },
+    {
+      "id": "TMZ-YLM-HAT-2-01",
+      "line_id": "YLM-HAT-2",
+      "date": "2026-11-27",
+      "after_lot": "PNR-001-A",
+      "before_lot": "YOG-001-A",
+      "allergen_validated": true,
+      "method": "Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+      "evidence_id": "EV-TMZ-YLM-HAT-2-01",
       "synthetic": true
     }
   ]

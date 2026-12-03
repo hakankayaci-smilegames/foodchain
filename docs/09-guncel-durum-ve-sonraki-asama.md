@@ -91,6 +91,14 @@ Kullanıcı mevcut kiosku okunaksız ve market senaryosuna uygunsuz buldu; 7" do
 
 Demo verisinde un değirmeni rol bilgisi olmadığı için "aynı tesis" sorusuna ekleniyordu; `facility_role` alanları eklendi.
 
+### Analiz motoru ve profil cevapları — 3 Aralık 2026 (D25)
+
+- `foodchain.analysis`: profil başına karar + kanıt; Kanıt Yeterlilik Endeksi. Raf verisine hat geçiş temizliği kayıtları (`cleanings`: doğrulanmış / yalnız gözle / kayıt yok) eklendi; senaryolar: "glutensiz" mısır cipsi buğdaylı çeşninin üretildiği hatta temizlik kaydı olmadan, çikolata fındıklı gofretten sonra yalnız gözle temizlenmiş hatta.
+- Ürün ekranı: alerjen bandı (İçerir / Bulaşma ihtimali / Doğrulanamadı), 8 profil kutusu (her biri kendi sonucunu renkle gösterir), helal ve kanıt halkası; yolculuk grafı ayrı ekranda.
+- Pi 3B ölçümü: QR sonrası analiz ≈0,5 s (8 profil ≈0,28 s, alerjen özeti ≈0,13 s, endeks ≈0,04 s, pasaport ≈0,05–0,1 s). Alerjen özeti profil kararlarını tekrar hesaplıyor; gerekirse paylaşılabilir.
+- Tarayıcı (crawl) 16 raf ürününde tüm düğme, kutu ve kanıt satırlarına dokundu: 0 hata.
+- Yapılmadı: LLM açıklama önbelleği ve iddia–kanıt doğrulayıcı; 7" ekranda dokunmatik deneme; otomatik başlatma.
+
 ### Kabul ölçütleri
 
 Durum (30 Kasım): 1–6 numaralı ölçütler `tests/test_large_catalog.py` ile otomatik sınanıyor; "eski belge sürümü retrieval'a karışmıyor" kısmı için ayrı senaryo testi henüz yok; Raspberry Pi ölçümü yapılmadı.

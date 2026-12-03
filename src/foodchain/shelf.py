@@ -74,6 +74,24 @@ FACTORIES = {
 }
 
 
+# Starter factory (FAB-01) lines; the starter fixture names them on its lots but has no line nodes.
+STARTER_LINES = {
+    "VL-HAT-01": ("Velnora · Bisküvi hattı 1", ["bisküvi"]),
+    "VL-HAT-02": ("Velnora · Çıtır ürünler hattı 2", ["çıtır bisküvi", "kraker"]),
+}
+
+# How each line is cleaned between consecutive runs. validated = allergen cleaning verified by a
+# protein swab; visual = only a visual check (no allergen verification); none = no record at all.
+CLEANING_POLICY = {
+    "LRV-HAT-1": "validated", "LRV-HAT-2": "visual", "KMB-HAT-1": "validated", "KMB-HAT-2": "none",
+    "YLM-HAT-1": "validated", "YLM-HAT-2": "validated", "VL-HAT-01": "none", "VL-HAT-02": "visual",
+}
+CLEANING_TEXT = {
+    "validated": "Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+    "visual": "Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+}
+
+
 @dataclass(frozen=True)
 class Material:
     """A graph-traced raw material: farm -> optional supplier plant -> ingredient lot."""
@@ -157,7 +175,7 @@ SPECS = [
          ["şeker", "kakao yağı", "süt tozu (%18)", "kakao kitlesi", "peynir altı suyu tozu", "emülgatör (soya lesitini)",
           "aroma verici (vanilin)"],
          ["seker", "kakao", "sut_tozu"], ["süt", "soya"], ["fındık", "gluten"],
-         (545, 31, 19, 57, 55, 1.8, 7.0, 0.25), "2026-10-28", 360, "out_of_scope",
+         (545, 31, 19, 57, 55, 1.8, 7.0, 0.25), "2026-11-06", 360, "out_of_scope",
          ["Tesis belgesinde bu ürün listelenmemiş (kapsam dışı)"]),
     Spec("CPS-001", "Kumbel", "Klasik Tuzlu", "Tuzlu patates cipsi", "FAB-KMB", "KMB-HAT-1", 110, 30,
          ["patates", "ayçiçek yağı", "tuz"],
@@ -172,9 +190,9 @@ SPECS = [
          ["Peynir tozu: mikrobiyal maya ile üretilmiş", "Aroma vericide alkol kullanılmıyor"],
          claims=["glutensiz"]),
     Spec("CPS-003", "Kumbel", "Acı Biberli", "Acı biber çeşnili patates cipsi", "FAB-KMB", "KMB-HAT-2", 110, 30,
-         ["patates", "ayçiçek yağı", "acı biber çeşnisi (kırmızı biber, sarımsak tozu, tuz, şeker, maltodekstrin, aroma verici)", "tuz"],
-         ["patates", "aycicek"], [], ["süt"],
-         (530, 32, 3.0, 52, 2.2, 4.4, 6.1, 1.6), "2026-11-21", 180, "none", []),
+         ["patates", "ayçiçek yağı", "acı biber çeşnisi (kırmızı biber, buğday unu, sarımsak tozu, tuz, şeker, aroma verici)", "tuz"],
+         ["patates", "aycicek"], ["gluten"], ["süt"],
+         (530, 32, 3.0, 52, 2.2, 4.4, 6.1, 1.6), "2026-11-19", 180, "none", []),
     Spec("SUT-001", "Yelmira", "Tam Yağlı Süt", "UHT tam yağlı inek sütü", "FAB-YLM", "YLM-HAT-1", 1000, 200,
          ["inek sütü (%3,3 yağ)"],
          ["cig_sut"], ["süt"], [],
@@ -200,11 +218,11 @@ SPECS = [
          (270, 22, 15, 1.5, 1.5, 0.0, 16, 3.0), "2026-11-15", 240, "expired",
          ["Peynir mayası mikrobiyal kaynaklı; hayvansal şirden mayası kullanılmıyor"],
          storage="+2 / +6 °C'de, salamura içinde saklayınız.", unit_word="teneke"),
-    Spec("KRK-001", "Tanelio", "Susamlı Çubuk", "Susamlı tuzlu kraker", "FAB-01", "", 150, 30,
+    Spec("KRK-001", "Tanelio", "Susamlı Çubuk", "Susamlı tuzlu kraker", "FAB-01", "VL-HAT-02", 150, 30,
          ["buğday unu", "bitkisel yağ (ayçiçek)", "susam (%6)", "tuz", "maya", "kabartıcı (sodyum bikarbonat)", "şeker"],
          ["un", "susam", "aycicek"], ["gluten", "susam"], ["süt"],
          (470, 18, 8.0, 64, 6.0, 4.0, 10, 1.8), "2026-11-14", 270, "valid", []),
-    Spec("BIS-005", "Mivora", "Yulaflı", "Yulaflı tam buğday bisküvisi", "FAB-01", "", 150, 30,
+    Spec("BIS-005", "Mivora", "Yulaflı", "Yulaflı tam buğday bisküvisi", "FAB-01", "VL-HAT-01", 150, 30,
          ["yulaf ezmesi (%22)", "tam buğday unu", "şeker", "bitkisel yağ (ayçiçek)", "süt tozu", "kabartıcı (sodyum bikarbonat)", "tuz"],
          ["yulaf", "un", "sut_tozu"], ["gluten", "süt"], ["fındık"],
          (465, 18, 8.0, 66, 21, 5.5, 8.0, 0.8), "2026-11-17", 270, "valid", []),
@@ -215,6 +233,13 @@ STARTER_HALAL = {  # the three starter biscuits get their own certificates too
     "BIS-002": ("valid", ["Kakao ve fındık bitkisel; alkol içeren aroma yok"]),
     "BIS-003": ("valid", []),
 }
+
+
+def _line_label(line: str) -> str:
+    for _org, _label, _role, lines in FACTORIES.values():
+        if line in lines:
+            return lines[line][0]
+    return STARTER_LINES[line][0]
 
 
 def _short_date(iso: str) -> str:
@@ -379,7 +404,7 @@ def build(starter_path: Path = STARTER) -> dict:
         data["edges"].append({"from": ship_id, "to": MARKET, "kind": "teslim", "source_id": f"EV-{ship_id}"})
         add_doc(doc, f"{spec.brand} · {name} / {lot_id} üretim kaydı",
                 f"{facility_label} tesisinde {spec.production_date} tarihinde "
-                + (f"{FACTORIES[spec.factory][3][spec.line][0]} üzerinde " if spec.line else "")
+                + (f"{_line_label(spec.line)} üzerinde " if spec.line else "")
                 + f"{name} ({spec.description}) üretilmiştir. Bitmiş parti: {lot_id}; miktar: 3000 {spec.unit_word}, "
                 f"birim başına {spec.net_g} g. Grafla izlenen girdiler: {', '.join(traced_lots)}. "
                 f"Etiket içerik beyanı: {', '.join(spec.ingredients)}. "
@@ -414,6 +439,15 @@ def build(starter_path: Path = STARTER) -> dict:
         _attach_certificate(data, add_doc, product_id, product["name"], "FAB-01",
                             "Velnora · Selçuklu Atıştırmalık Tesisi", status, points, offset)
 
+    for lid, (llabel, families) in STARTER_LINES.items():
+        add_node({"id": lid, "type": "production_line", "label": llabel, "facility_id": "FAB-01",
+                  "organization_id": "ORG-VELNORA", "families": families})
+        data["edges"].append({"from": "FAB-01", "to": lid, "kind": "tesis hattı", "source_id": "EV-FAB-01"})
+    add_doc("EV-FAB-01", "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı",
+            "Velnora Selçuklu tesisinde kayıtlı üretim hatları: " + "; ".join(
+                f"{l} ({', '.join(f)})" for l, f in STARTER_LINES.values()) + ".", "ORG-VELNORA")
+    _add_cleanings(data, add_doc)
+
     if not any(o["id"] == "ORG-KALVION" for o in data["organizations"]):
         data["organizations"].append({"id": "ORG-KALVION", "name": "Kalvion Gıda Analiz Laboratuvarı",
                                       "role": "laboratory", "synthetic": True})
@@ -423,6 +457,35 @@ def build(starter_path: Path = STARTER) -> dict:
     body = json.dumps({k: v for k, v in data.items() if k != "dataset"}, ensure_ascii=False, sort_keys=True)
     data["dataset"]["content_sha256"] = hashlib.sha256(body.encode("utf-8")).hexdigest()
     return data
+
+
+def _add_cleanings(data: dict, add_doc) -> None:
+    """Changeover cleaning records between consecutive runs on each line (per CLEANING_POLICY)."""
+    runs: dict[str, list[dict]] = {}
+    for node in data["nodes"]:
+        if node["type"] == "finished_lot" and node.get("production_line_id"):
+            runs.setdefault(node["production_line_id"], []).append(node)
+    data["cleanings"] = []
+    for line, lots in sorted(runs.items()):
+        policy = CLEANING_POLICY.get(line, "none")
+        lots.sort(key=lambda n: (n["production_date"], n["id"]))
+        for n, (before, after) in enumerate(zip(lots, lots[1:]), start=1):
+            if policy == "none":
+                continue
+            record_id = f"TMZ-{line}-{n:02d}"
+            data["cleanings"].append({
+                "id": record_id, "line_id": line, "date": after["production_date"],
+                "after_lot": before["id"], "before_lot": after["id"],
+                "allergen_validated": policy == "validated", "method": CLEANING_TEXT[policy],
+                "evidence_id": f"EV-{record_id}", "synthetic": True})
+            add_doc(f"EV-{record_id}", f"{line} hat geçiş temizliği · {after['production_date']}",
+                    f"{before['id']} partisinden sonra, {after['id']} partisinden önce {line} hattında: "
+                    + CLEANING_TEXT[policy], data_owner(data, line))
+
+
+def data_owner(data: dict, line: str) -> str:
+    node = next((n for n in data["nodes"] if n["id"] == line), {})
+    return node.get("organization_id", "ORG-VELNORA")
 
 
 def _attach_certificate(data, add_doc, product_id, name, facility, facility_label, status, points, index) -> None:

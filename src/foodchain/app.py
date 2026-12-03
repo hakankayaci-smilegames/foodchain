@@ -23,7 +23,8 @@ if not SEED_PATH.exists():
 SEED = json.loads(SEED_PATH.read_text(encoding='utf-8'))
 # Each dataset gets its own DB so append-only document history never mixes datasets.
 DB_PATH = Path(os.environ.get('FOODCHAIN_DB', SEED_PATH.with_suffix('.sqlite3')))
-RECORD_KINDS = ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases', 'analyses', 'certificates')
+RECORD_KINDS = ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases', 'analyses',
+                'certificates', 'cleanings')
 _GRAPH_CACHE: nx.MultiDiGraph | None = None
 app = FastAPI(title='FoodChain Demo')
 

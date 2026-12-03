@@ -11,7 +11,7 @@ from PyQt6.QtGui import QColor, QFont, QImage, QPainter, QPen, QPixmap
 from PyQt6.QtWidgets import QGridLayout, QHBoxLayout, QLabel, QSizePolicy, QVBoxLayout, QWidget
 
 from foodchain.ui import theme as t
-from foodchain.ui.data import ALLERGEN_TEXT, ANALYSIS_STATUS, INCOMPLETE, QUESTIONS, tr_date
+from foodchain.ui.data import ANALYSIS_STATUS, tr_date
 from foodchain.ui.layout import TYPE_EXPLAINERS, TYPE_TITLES, journey_order, paginate, split_label
 from foodchain.ui.lineage import LineageView
 from foodchain.ui.widgets import back_button, button, card, chip, font, label, top_bar
@@ -49,7 +49,8 @@ def page(th, bar: QWidget, *, bg: str = t.PAPER) -> tuple[QWidget, QVBoxLayout]:
     return root, body
 
 
-def pager(th, total: int, index: int, go: Callable[[int], None], *, noun: str = "sayfa") -> QWidget:
+def pager(th, total: int, index: int, go: Callable[[int], None], *, noun: str = "sayfa",
+          compact: bool = False) -> QWidget:
     """Previous / position / next row. Hidden entirely when there is a single page."""
     row_w = QWidget()
     row = QHBoxLayout(row_w)
@@ -58,8 +59,12 @@ def pager(th, total: int, index: int, go: Callable[[int], None], *, noun: str = 
     if total <= 1:
         row_w.setFixedHeight(0)
         return row_w
-    prev = button(th, f"‹ Önceki {noun}", lambda: go(index - 1), kind="secondary")
-    nxt = button(th, f"Sonraki {noun} ›", lambda: go(index + 1), kind="primary")
+    if compact:  # narrow cards: arrow-only buttons, still full touch height
+        prev = button(th, "‹", lambda: go(index - 1), kind="secondary", height=th.px(44))
+        nxt = button(th, "›", lambda: go(index + 1), kind="primary", height=th.px(44))
+    else:
+        prev = button(th, f"‹ Önceki {noun}".strip(), lambda: go(index - 1), kind="secondary")
+        nxt = button(th, f"Sonraki {noun} ›".replace("  ", " "), lambda: go(index + 1), kind="primary")
     prev.setEnabled(index > 0)
     nxt.setEnabled(index < total - 1)
     pos = label(th, f"{index + 1} / {total}", th.body, color=t.MUTED, bold=True, align=Qt.AlignmentFlag.AlignCenter)
@@ -68,16 +73,6 @@ def pager(th, total: int, index: int, go: Callable[[int], None], *, noun: str = 
     row.addWidget(pos)
     row.addWidget(nxt)
     return row_w
-
-
-class Tappable(QWidget):
-    def __init__(self, on_tap: Callable[[], None]):
-        super().__init__()
-        self.on_tap = on_tap
-        self.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
-
-    def mouseReleaseEvent(self, _event) -> None:  # noqa: N802
-        self.on_tap()
 
 
 # 1. Attract / idle -----------------------------------------------------------------------------
@@ -217,104 +212,6 @@ class ScanScreen(QWidget):
 
 
 # 3. Product ------------------------------------------------------------------------------------
-def allergen_chips(th, warnings: list[str], may_contain: list[str] | None = None) -> QWidget:
-    holder = QWidget()
-    holder.setStyleSheet("background:transparent;")
-    grid = QGridLayout(holder)
-    grid.setContentsMargins(0, 0, 0, 0)
-    grid.setHorizontalSpacing(th.px(6))
-    grid.setVerticalSpacing(th.px(6))
-    items = [w for w in warnings if w != INCOMPLETE]
-    for i, item in enumerate(items):
-        grid.addWidget(chip(th, ALLERGEN_TEXT.get(item, item.capitalize()) + " içerir", t.ALERT, t.ALERT_SOFT),
-                       i // 2, i % 2, Qt.AlignmentFlag.AlignLeft)
-    row = (len(items) + 1) // 2
-    traces = [m for m in (may_contain or []) if m not in items]
-    if traces:
-        names = ", ".join(ALLERGEN_TEXT.get(m, m).lower() for m in traces)
-        grid.addWidget(chip(th, f"Eser miktarda {names} içerebilir", t.WARN, t.WARN_SOFT),
-                       row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
-        row += 1
-    if INCOMPLETE in warnings:
-        grid.addWidget(chip(th, "Alerjen beyanı eksik", t.WARN, t.WARN_SOFT), row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
-    elif not items and not traces:
-        grid.addWidget(chip(th, "Etikette alerjen uyarısı yok", t.MUTED, "#ECE8DF"), row, 0, 1, 2, Qt.AlignmentFlag.AlignLeft)
-    return holder
-
-
-def product_screen(w: "KioskWindow") -> QWidget:
-    th, p = w.th, w.passport
-    product, lot = p["product"], next(n for n in p["history"] if n["id"] == p["lot_id"])
-    root, body = page(th, top_bar(th, back_button(th, "← Yeni ürün", w.show_scan),
-                                  product.get("name", "Ürün")))
-    info_w, info_box = card(th, padding=10, spacing=0)
-    info = QHBoxLayout()
-    info.setSpacing(th.px(16))
-    info_box.addLayout(info)
-    who = QVBoxLayout()
-    who.setSpacing(th.px(2))
-    brand = " · ".join(x for x in [product.get("brand_name"), f"{product.get('net_weight_g')} g"
-                                   if product.get("net_weight_g") else None] if x)
-    who.addWidget(label(th, brand.upper(), th.caption, color=t.MUTED, bold=True, wrap=False))
-    who.addWidget(label(th, product.get("product_description") or product.get("name", ""), th.title, bold=True))
-    info.addLayout(who, 1)
-    info.addWidget(allergen_chips(th, product.get("warnings", []), product.get("may_contain")), 0,
-                   Qt.AlignmentFlag.AlignVCenter)
-    dates = QVBoxLayout()
-    dates.setSpacing(th.px(2))
-    for title, value in (("Üretim", tr_date(lot.get("production_date"))),
-                         ("Son tüketim", tr_date(lot.get("best_before_date")))):
-        line = QHBoxLayout()
-        line.setSpacing(th.px(8))
-        line.addWidget(label(th, title, th.small, color=t.MUTED, wrap=False))
-        line.addStretch()
-        line.addWidget(label(th, value, th.small, bold=True, wrap=False))
-        dates.addLayout(line)
-    missing = p.get("missing_evidence", [])
-    status = (chip(th, f"{len(missing)} belge eksik", t.WARN, t.WARN_SOFT, size=th.caption) if missing
-              else chip(th, f"{len(p['evidence'])} belgeyle kayıtlı", t.OK, t.OK_SOFT, size=th.caption))
-    status_row = QHBoxLayout()
-    status_row.setSpacing(th.px(6))
-    status_row.addStretch()
-    status_row.addWidget(status)
-    if product.get("shelf_demo") or product.get("halal_certificate_id"):
-        halal = w.data.halal(product)
-        fg, bg = TONE.get(halal["tone"], (t.MUTED, "#ECE8DF"))
-        short = {"valid": "Helal ✓", "expiring": "Helal · bitiyor", "expired": "Helal · süresi dolmuş",
-                 "out_of_scope": "Helal · kapsam dışı", "none": "Helal belgesi yok"}[halal["status"]]
-        hb = button(th, short + "  ›", w.show_certificate, height=th.px(30))
-        hb.setFont(font(th, th.caption, QFont.Weight.Bold))
-        hb.setMinimumWidth(1)
-        hb.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
-        hb.setStyleSheet(f"QPushButton{{background:{bg}; color:{fg}; border:none; border-radius:{th.px(10)}px;"
-                         f" padding:0 {th.px(10)}px;}} QPushButton:pressed{{background:{t.LINE};}}")
-        status_row.addWidget(hb)
-    dates.addLayout(status_row)
-    info.addLayout(dates)
-    body.addWidget(info_w)
-
-    graph_w, graph = card(th, padding=10, spacing=4)
-    head = QHBoxLayout()
-    head.addWidget(label(th, "Bu paketin yolculuğu", th.title, bold=True, wrap=False))
-    head.addStretch()
-    head.addWidget(label(th, "Ayrıntı için bir kutuya dokunun", th.caption, color=t.MUTED, wrap=False))
-    graph.addLayout(head)
-    graph.addWidget(LineageView(th, p["history"], p["edges"], w.show_node, w.show_node_list), 1)
-    body.addWidget(graph_w, 1)
-
-    actions = QHBoxLayout()
-    actions.setSpacing(th.px(10))
-    for qtype, text in QUESTIONS.items():
-        actions.addWidget(button(th, text, lambda q=qtype: w.show_question(q), kind="secondary"))
-    actions.addWidget(button(th, "Etiket ve lab", w.show_label, kind="primary"))
-    for i in range(actions.count()):
-        b = actions.itemAt(i).widget()
-        b.setFont(font(th, th.px(15), QFont.Weight.DemiBold))
-        b.setMinimumWidth(1)  # share the row equally instead of growing past the screen
-    body.addLayout(actions)
-    return root
-
-
 # 4. Node detail --------------------------------------------------------------------------------
 def node_screen(w: "KioskWindow", node_id: str) -> QWidget:
     th, p = w.th, w.passport
@@ -322,7 +219,7 @@ def node_screen(w: "KioskWindow", node_id: str) -> QWidget:
     node = next(n for n in p["history"] if n["id"] == node_id)
     kind = node.get("type", "")
     index = order.index(node_id)
-    root, body = page(th, top_bar(th, back_button(th, "← Yolculuğa dön", w.show_product),
+    root, body = page(th, top_bar(th, back_button(th, "← Yolculuğa dön", w.show_journey),
                                   f"Adım {index + 1} / {len(order)} · {TYPE_TITLES.get(kind, 'Adım')}"))
     row = QHBoxLayout()
     row.setSpacing(th.px(12))
@@ -422,7 +319,7 @@ def document_screen(w: "KioskWindow", evidence_id: str, page_index: int = 0) -> 
 def question_screen(w: "KioskWindow", qtype: str, page_index: int = 0) -> QWidget:
     th, p = w.th, w.passport
     answer = w.answer(qtype)
-    root, body = page(th, top_bar(th, back_button(th, "← Ürüne dön", w.show_product), answer.title))
+    root, body = page(th, top_bar(th, back_button(th, "← Yolculuğa dön", w.show_journey), answer.title))
     row = QHBoxLayout()
     row.setSpacing(th.px(12))
 

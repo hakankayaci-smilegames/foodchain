@@ -1,5 +1,13 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — Analiz motoru, profil cevapları ve Kanıt Yeterlilik Endeksi
+
+- `foodchain.analysis`: alerjen (beyan, izlenen hammadde, önlem beyanı, ortak hat + temizlik doğrulaması, tedarikçi tesis, doğrulanmamış "glutensiz" beyanı, analiz), helal, karbonhidrat ve genel bakış kararları; her karar kanıt listesiyle. "Güvenli" seviyesi yok; "bulgu yok" her zaman "içermediğinin kanıtı değildir" notuyla.
+- Dijital Kanıt Yeterlilik Endeksi: hammadde 25, laboratuvar 30, sertifika 20, belge bütünlüğü 15, lojistik 10.
+- Raf verisi: hat geçiş temizliği kayıtları, Velnora hatları, senaryo tarihleri (çikolata gofretten sonra, acı biberli cips buğday unlu çeşniyle mısır cipsinden önce).
+- Kiosk: yeni ürün ekranı (alerjen bandı, 8 profil kutusu, helal, kanıt halkası), profil kartı (karar + açıklama + kanıt satırları, belgeye ve yola bağlantı), endeks ekranı, ayrı yolculuk ekranı.
+- Tarayıcı bileşik düğmeleri (kutu, kanıt satırı) adıyla ayırt ediyor; 16 raf ürününde 0 hata. `tests/test_analysis.py` senaryo beklentilerini üreticinin tasarımından sınıyor.
+
 ## 2026-12-03 — Raf veri seti, helal sertifikası ve A4 QR sayfası
 
 - `foodchain.shelf`: fiziksel raf için 16 ürün (13 yeni + 3 başlangıç bisküvisi), her biri tarladan markete izlenen hammadde partileri, tesis ve hat, üretim, sevkiyat ve belgelerle; bazı ürünlerde laboratuvar sonucu. Çıktı deterministik ve `data/shelf.json` olarak depoda.

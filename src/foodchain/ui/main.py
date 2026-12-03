@@ -13,7 +13,8 @@ from PyQt6.QtGui import QFontDatabase
 from PyQt6.QtWidgets import QApplication, QLabel, QMainWindow, QStackedWidget, QWidget
 
 from foodchain.qr import QRWorker
-from foodchain.ui import screens
+from foodchain import analysis
+from foodchain.ui import screens, verdicts
 from foodchain.ui.camera import CameraSource
 from foodchain.ui.data import Answer, KioskData
 from foodchain.ui.layout import TYPE_TITLES, split_label
@@ -37,6 +38,7 @@ class KioskWindow(QMainWindow):
         self.qr = QRWorker()
         self.passport: dict | None = None
         self._answers: dict[str, Answer] = {}
+        self._cache: dict[str, object] = {}  # per-lot analysis results (verdicts, overview, index, halal)
         self._history: list[Callable[[], None]] = []
         self._current: Callable[[], None] | None = None
         self._depth = 0
@@ -111,6 +113,7 @@ class KioskWindow(QMainWindow):
         self._reset_history()
         self.passport = None
         self._answers.clear()
+        self._cache.clear()
         self._show(screens.idle_screen(self), self.show_idle, push=False, idle_ms=None, depth=DEPTH["IdleScreen"])
 
     def show_scan(self) -> None:
@@ -128,6 +131,7 @@ class KioskWindow(QMainWindow):
                 current.status.setText(str(exc))
             return
         self._answers.clear()
+        self._cache.clear()
         self._reset_history()
         self.show_product()
 
@@ -136,7 +140,7 @@ class KioskWindow(QMainWindow):
             return self.show_idle()
         self._history.clear()
         self._current = None
-        self._show(screens.product_screen(self), self.show_product, push=False, depth=DEPTH["product"])
+        self._show(verdicts.product_screen(self), self.show_product, push=False, depth=DEPTH["product"])
 
     def show_node(self, node_id: str) -> None:
         # Steps replace each other (prev/next); "back" from a step always returns to the journey.
@@ -184,6 +188,42 @@ class KioskWindow(QMainWindow):
         self._show(screens.label_screen(self, page_index),
                    lambda: self.show_label(page_index, push=False), push=False)
 
+    # analysis (cached per scanned lot) ------------------------------------------------------
+    def _cached(self, key: str, build):
+        if key not in self._cache:
+            self._cache[key] = build()
+        return self._cache[key]
+
+    def verdicts(self) -> dict:
+        lot = self.passport["lot_id"]
+        return self._cached("verdicts", lambda: {p: analysis.verdict(lot, p) for p in analysis.PROFILES})
+
+    def overview(self) -> dict:
+        return self._cached("overview", lambda: analysis.allergen_overview(self.passport["lot_id"]))
+
+    def index(self) -> dict:
+        return self._cached("index", lambda: analysis.evidence_index(self.passport["lot_id"]))
+
+    def halal(self) -> dict:
+        return self._cached("halal", lambda: analysis.product_halal(self.passport["product"]))
+
+    def show_verdict(self, profile: str, text_page: int = 0, ev_page: int = 0, push: bool = True) -> None:
+        if push:
+            self._history = [self.show_product]
+            self._current = None
+        self._show(verdicts.verdict_screen(self, profile, text_page, ev_page),
+                   lambda: self.show_verdict(profile, text_page, ev_page, push=False), push=False)
+
+    def show_index(self) -> None:
+        self._history = [self.show_product]
+        self._current = None
+        self._show(verdicts.index_screen(self), self.show_index, push=False)
+
+    def show_journey(self, highlight: set[str] | None = None) -> None:
+        self._history = [self.show_product]
+        self._current = None
+        self._show(verdicts.journey_screen(self, highlight), lambda: self.show_journey(highlight), push=False)
+
     def show_certificate(self) -> None:
         self._history = [self.show_product]
         self._current = None
@@ -223,6 +263,10 @@ def render_shots(window: KioskWindow, out: Path, code: str) -> None:
     window.show_idle(); shot("01-idle")
     window.show_scan(); shot("01b-scan")
     window.open_code(code); shot("02-product")
+    for profile in ("gluten", "nuts", "halal", "diabetes", "overview"):
+        window.show_verdict(profile); shot(f"02v-{profile}")
+    window.show_index(); shot("02i-index")
+    window.show_journey(); shot("02j-journey")
     lot = window.passport["lot_id"]
     first = window.passport["history"][0]["id"]
     window.show_node(first); shot("03-node-first")
