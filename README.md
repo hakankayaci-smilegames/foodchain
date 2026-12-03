@@ -1,14 +1,18 @@
 # FoodChain
 
-Market kioskunda okutulan ürün kodundan parti bazlı gıda geçmişine, içerik uyarılarına ve kayıt bütünlüğü kanıtlarına ulaşmayı hedefleyen TÜBİTAK 2204 prototipi.
+Market rafındaki ürünün QR'ı okutulunca tarladan rafa özgeçmişini bilgi grafında izleyen, **GraphRAG + kural motoru** ile kullanıcının profiline (Çölyak, alerji, helal, diyabet) göre kanıtlı yorum üreten ve belgelerin değişmediğini blockchain özetleriyle doğrulayabilen **TÜBİTAK 2204-A** prototipi.
 
-Durum: **yerel Python kiosk + veri/retrieval prototipi**. Yerel EVM geliştirme zinciri uygulanmıştır. OpenAI cevap üretimi, çok kurumlu blockchain ağı, gerçek üretici entegrasyonu veya klinik doğrulama henüz yoktur. İlk analiz tarihi: **27 Kasım 2026**. Son kapsam güncellemesi: **30 Kasım 2026**.
+Durum (**3 Aralık 2026**): Raspberry Pi 3B üzerinde çalışan PyQt6 dokunmatik kiosk; 16 ürünlük raf veri seti ve A4 QR sayfası; analiz motoru ve Kanıt Yeterlilik Endeksi; GraphRAG paketi ve değerlendirme düzeneği. **LLM henüz bağlı değil** (sağlayıcı ve anahtar bekleniyor). Bütün ürün geçmişi, belge ve sertifikalar sentetiktir; marka adları hayalîdir.
 
-Ürünler ve üretim geçmişleri kullanıcı talebiyle hayalî/sentetik hazırlanmıştır. Örnek gıda bisküvidir. Kiosk arayüzü yerel Python/Tkinter uygulamasıdır; tarayıcı ekranı kaldırılmıştır. Kod taşıyıcısı QR, içindeki veri parti kimliğidir. Python seçimi uygulamaya geçmiştir.
+**Yarın buradan devam:** [Güncel durum ve devir notu](docs/09-guncel-durum-ve-sonraki-asama.md) · [GraphRAG mimarisi](docs/11-graphrag-mimarisi.md)
 
-FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik metin kanıtları sürümlenip SHA-256 manifestleriyle tutuluyor; `/api/retrieve` graf yollarını ilgili belge parçalarına bağlıyor. Bu uç henüz LLM çağırmıyor. Belge manifestleri yerel EVM ağına yönetim komutuyla kaydedilebilir.
+Hızlı başlangıç:
 
-**Güncel öncelik:** Üç ürün başlangıç örneğidir. Geniş sentetik veri üreticisi (8 yeni marka, 60 ürün, 300+ parti, analiz ve referans senaryolar) 30 Kasım'da eklendi; sırada kiosk arama/analiz ekranı ve eksik senaryolar var. [Mevcut durum ve sonraki iş paketi](docs/09-guncel-durum-ve-sonraki-asama.md).
+```bash
+uv sync
+FOODCHAIN_DATASET=data/shelf.json uv run python -m foodchain.ui --size 800x480   # kiosk (7" boyutunda pencere)
+uv run pytest -q
+```
 
 ## Belgeler
 
@@ -22,9 +26,10 @@ FoodGraph lot grafı ve kaynaklı retrieval temeli uygulanıyor. Şu an sentetik
 - [Başlangıç ürün kataloğu](docs/08-sentetik-urun-katalogu.md)
 - [Güncel durum ve sonraki aşama](docs/09-guncel-durum-ve-sonraki-asama.md)
 - [Teknik iyileştirme önerileri](docs/10-teknik-oneriler.md)
+- [GraphRAG mimarisi ve değerlendirme](docs/11-graphrag-mimarisi.md)
 - [Değişiklik günlüğü](CHANGELOG.md)
 
-Çalışma kuralı: kullanıcının talebiyle yalnızca `main`; yeni dal/worktree oluşturulmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.
+Çalışma kuralı: kullanıcının talebiyle doğrudan `main`; yeni dal/worktree ve PR açılmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.
 
 ## Yerel kiosk çalıştırma
 

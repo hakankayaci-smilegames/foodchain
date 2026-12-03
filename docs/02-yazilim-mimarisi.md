@@ -1,6 +1,6 @@
 # Yazılım mimarisi ve dil seçimi
 
-Tarih: 30 Kasım 2026 — sürüm 0.4. Üst bölümlerdeki ağ ve GraphRAG tasarımı ileriye dönük öneridir; yerel kiosk ve QR akışı uygulanmıştır.
+Tarih: 30 Kasım 2026 — sürüm 0.4. **3 Aralık güncellemesi:** kiosk artık PyQt6 (`foodchain.ui`, D22), QR çözücü zbar (D21), analiz motoru (`foodchain.analysis`, D25) ve GraphRAG paketi (`foodchain.rag`, D26) eklendi. Güncel mimari şeması ve modül tablosu [devir notunda](09-guncel-durum-ve-sonraki-asama.md); aşağıdaki Tkinter anlatımı tarihsel kayıttır.
 
 ## Dil kararı
 

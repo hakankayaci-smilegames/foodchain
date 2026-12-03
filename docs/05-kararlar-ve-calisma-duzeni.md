@@ -38,7 +38,7 @@ Tarih: 30 Kasım 2026. Bu kayıt bundan sonraki geliştirmelerde güncellenecekt
 | D10 | FoodGraph: kaynaklı gıda bilgi grafı | ürün/parti/olay/hat/alerjen/belge ilişkileri | asistan bileşen adı önerisi; dış FoodGraph aracı henüz tanımlanmadı |
 | D11 | Graf + belge erişimi + LLM açıklaması | çok adımlı ve kanıtlı soru-cevap | GraphRAG gereksinimi kabul; yöntem/model henüz seçilmedi |
 | D12 | Uyarı ve bütünlük sonuçları LLM dışında hesaplanır | kaynak, kural ve blockchain sorumluluklarını korumak | mimari öneri |
-| D13 | Yerel Tkinter kiosk | Raspberry Pi ve dokunmatik ekranla Python uygulaması | uygulandı; eski HTML/CSS/JS kiosk kaldırıldı |
+| D13 | Yerel Tkinter kiosk | Raspberry Pi ve dokunmatik ekranla Python uygulaması | uygulandı; eski HTML/CSS/JS kiosk kaldırıldı. 3 Aralık: arayüz D22 ile PyQt6'ya geçti, yerel uygulama kararı sürüyor |
 | D14 | Webcam + QR, içerikte sentetik parti kimliği | kamera ile okunabilir ve parti çözümlemesine doğrudan bağlanır | uygulandı; gerçek Pi/webcam denemesi bekliyor |
 | D15 | Risk vakası ayrı kayıttır; etki alanı lot grafından deterministik hesaplanır | kaynağı ve etkilenen partileri denetlenebilir tutar | `DEMO-RISK-UN-01` ve salt okunur API uygulandı; gerçek vaka yönetimi değil |
 | D16 | Geniş katalog elle yazılmış JSON değil, sabit seed'li Python üreticisidir; referans cevaplar üretim günlüğünden gelir | tekrar üretilebilirlik ve döngüsel doğrulamadan kaçınma | 30 Kasım uygulandı (`catalog_gen.py`) |

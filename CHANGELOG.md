@@ -1,5 +1,10 @@
 # Değişiklik günlüğü
 
+## 2026-12-03 — Gün sonu devir notu
+
+- docs/09 devir notu olarak yeniden yazıldı: proje tanımı, mimari şema ve modül tablosu, karar özeti (D13–D26), tamamlananlar, Pi çalıştırma, bilinen sınırlar, öncelikli sıradaki adımlar.
+- README başlığı güncel duruma çekildi; docs/02, D13 ve docs/10 durum notları güncellendi.
+
 ## 2026-12-03 — GraphRAG paketi ve değerlendirme düzeneği
 
 - `foodchain.rag.context`: parti + profil için yukarı/aşağı/yanal graf yürüyüşü; numaralı olgular, graf kapsamlı belge parçaları, SHA-256 bağlam özeti.

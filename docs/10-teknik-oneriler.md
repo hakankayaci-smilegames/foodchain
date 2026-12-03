@@ -1,6 +1,6 @@
 # Teknik iyileştirme önerileri
 
-30 Kasım 2026. Bu belge kod incelemesinden çıkan **öneri** listesidir; buradaki maddeler uygulanmış özellik sayılmaz. Öncelik: P1 yakında doğruluk/güveni etkiler, P2 ölçek ve bakım, P3 iyileştirme. Her maddede doğrulanmış gözlem ile öneri ayrı yazılmıştır.
+30 Kasım 2026. Bu belge kod incelemesinden çıkan **öneri** listesidir; buradaki maddeler uygulanmış özellik sayılmaz. **3 Aralık durumu:** madde 3 (iddia–kaynak doğrulayıcı) `foodchain.rag.validate` ile uygulandı; madde 4'ten ortak hat ve temizlik senaryoları raf verisine eklendi; madde 9 (kamera ve QR ayrı iş parçacığında, zbar) uygulandı; madde 10 PyQt6 kioskla farklı biçimde karşılandı (profil kutuları, analiz ve endeks ekranları). Madde 1, 2, 5–8 ve 11 açık. Öncelik: P1 yakında doğruluk/güveni etkiler, P2 ölçek ve bakım, P3 iyileştirme. Her maddede doğrulanmış gözlem ile öneri ayrı yazılmıştır.
 
 ## P1 — Doğruluk ve güven
 

@@ -1,116 +1,115 @@
-# Güncel durum ve sonraki geliştirme aşaması
+# Güncel durum ve devir notu
 
-Güncelleme: 30 Kasım 2026. Bu belge güncel uygulama durumunun ve bir sonraki iş paketinin başlangıç noktasıdır. Önceki belgelerdeki tarihli öneriler uygulanmış özellik sayılmaz.
+Güncelleme: **3 Aralık 2026** (gün sonu). Bu belge yarın çalışmaya buradan devam edilsin diye yazıldı: proje ne, ne yapıldı, hangi kararlar alındı, mimari nasıl, sırada ne var. Ayrıntılı kararlar [05](05-kararlar-ve-calisma-duzeni.md), GraphRAG [11](11-graphrag-mimarisi.md), değişiklikler [CHANGELOG](../CHANGELOG.md) içindedir. Eski (30 Kasım) durum notunun tamamı git geçmişindedir (`5f34fa1`).
 
-## Sohbetten gelen son yönlendirme
+## 1. Proje bir cümlede
 
-Kullanıcı üç ürünün yeterli olmadığını ve çok sayıda sentetik ürün/veri gerektiğini açıkça belirtti. Marka ve ürün adları yaratıcı, ticari katalog hissi veren kurgusal adlar olacak; ürünler yalnız “sütlü bisküvi” gibi genel adlarla sunulmayacak. Mevcut üç ürün başlangıç örnekleridir. Şimdiki talep durum/sonraki aşama ve sohbet bağlamının devredilmesi, belgelerin güncellenmesi ve main'e commit/push yapılmasıdır; bu belge büyük katalog üretiminin tamamlandığı anlamına gelmez.
+**TÜBİTAK 2204-A (lise)** projesi: market rafındaki bir ürünün QR'ı Raspberry Pi kioskunda okutulunca, ürünün tarladan rafa bütün özgeçmişi bir bilgi grafında izlenir; **GraphRAG + kural motoru** bu veriyi analiz edip kullanıcının profiline (Çölyak, süt/fındık alerjisi, helal, diyabet…) göre kanıtlı bir yorum üretir; belgelerin değişmediği blockchain özetleriyle doğrulanabilir.
 
-## Uygulanan durum
+Sunum düzeni (D20): fiziksel market rafına **markaları kapatılmış gerçek gıdalar** konur, üzerlerine sentetik kayda bağlı QR etiketleri yapıştırılır. Bütün üretim geçmişi, belge, sertifika ve analizler **sentetiktir**; marka/kuruluş adları tamamen hayalîdir, gerçek markayı çağrıştıran parodi ad kullanılmaz (D24).
 
-| Bileşen | Mevcut durum | Başvuru |
-|---|---|---|
-| Ürün kataloğu | Küçük fixture: 2 marka, 3 ürün, 6 parti (`data/demo.json`, varsayılan). Geniş katalog: deterministik üreticiyle 10 marka, 63 ürün, 7 aile, 306 bitmiş parti, 331 analiz sonucu, 9 referans senaryo | `src/foodchain/catalog_gen.py`, [katalog](08-sentetik-urun-katalogu.md) |
-| Yerel kiosk | Python/Tkinter, webcam QR, elle giriş; en fazla 3 kısayol düğmesi (`featured` öncelikli), eksik kaynak belgesi uyarısı | `src/foodchain/kiosk.py`, `kiosk_core.py` |
-| Veri/API | SQLite records seed (tek işlem, `executemany`), FastAPI okuma uçları, seed başına bir kez kurulan dondurulmuş NetworkX grafı; `FOODCHAIN_DATASET` ile veri seti seçimi, veri setine özgü SQLite dosyası; `/api/lots/{id}/analyses` | `src/foodchain/app.py` |
-| Risk | Sentetik risk vakası, kaynak hammaddeden deterministik etki hesabı | `src/foodchain/risk.py` |
-| Belgeler | SHA-256 manifest, append-only metin sürümleri ve deterministik parçalar | `src/foodchain/documents.py` |
-| Retrieval | Kapalı soru türü → hedef lotun ata altgrafında sınırlı graf yolları → kaynak kapsamlı leksik parça erişimi; yol kesilmesi ve kökeni belgelenmemiş girdi `missing` içinde açıkça bildirilir; hat düğümü varsa aynı hat sorgusu | `src/foodchain/graphrag.py` |
-| Ölçüm | Senaryo doğrulaması + süre/bellek raporu | `src/foodchain/benchmark.py` |
-| Blockchain | Yerel EVM, değiştirilemez belge/sürüm özeti, yayıncı kontrolü, Python adaptörü, yönetim CLI ve API doğrulaması | [yerel zincir](07-yerel-blockchain.md) |
-| Dış AI | AnswerProvider sözleşmesi var; OpenAI/embedding/LLM çağrısı yok | `src/foodchain/ports.py` |
+## 2. Mimari (şu anki hâl)
 
-Önceki kod teslimi `29239c2`; öncesi blockchain `f508bad`, belge/retrieval `086d0e0`, risk hesabı `b63715a`. 30 Kasım geniş veri diliminden sonra `uv run pytest -q`: 26 test geçti, 1 canlı zincir testi (bilinçli olarak) atlandı. Canlı zincir testi ve gerçek kiosk penceresi bu turda çalıştırılmadı; kiosk modülünün geniş veriyle içe aktarılması ve kısayol seçimi denetlendi.
+```
+QR etiketi ──► Pi 3B + USB webcam ──► PyQt6 kiosk (foodchain.ui)
+                  zbar QR (ayrı iş parçacığı)        │
+                                                     ▼
+          data/shelf.json ─► SQLite records ─► NetworkX FoodGraph (parti/hat/tesis/tedarikçi/tarla/sevkiyat)
+                                                     │
+            ┌────────────────────────────────────────┼─────────────────────────────┐
+            ▼                                        ▼                             ▼
+  Kural motoru (analysis)               GraphRAG (rag)                     Belge katmanı (documents)
+  profil kararı: İçerir / Bulaşma       yanal graf araması → numaralı      SHA-256 sürümlü belgeler;
+  ihtimali / Doğrulanamadı / Bulgu      olgular F*, topluluk raporları R*, yerel EVM'e ankraj (blockchain,
+  yok; Kanıt Yeterlilik Endeksi         belge parçaları C* → LLM → doğru-  kioskta gösterilmiyor)
+                                        layıcı → önbellek (ağsız kiosk)
+```
 
-## Tamamlanmamış ve dikkat gerektiren yerler
+| Modül | Görev |
+|---|---|
+| `foodchain/app.py` | veri seti yükleme (`FOODCHAIN_DATASET`), SQLite, graf, FastAPI uçları |
+| `foodchain/shelf.py` | 16 ürünlük raf veri seti üreticisi (deterministik) → `data/shelf.json` |
+| `foodchain/catalog_gen.py` | 63 ürün / 306 partilik geniş sentetik katalog (ölçek testi) |
+| `foodchain/analysis.py` | kural motoru: alerjen, helal, karbonhidrat, genel bakış kararları + kanıtlar; Kanıt Yeterlilik Endeksi |
+| `foodchain/rag/` | GraphRAG: `context`, `communities`, `providers`, `validate`, `cache`, `evaluate` |
+| `foodchain/ui/` | PyQt6 kiosk: `main` (gezinme), `verdicts` (ürün/profil/endeks/yolculuk), `screens`, `lineage` (graf çizimi), `crawl` (tüm düğmelere dokunan test aracı) |
+| `foodchain/qr.py` | QR üretimi/çözümü (zbar → OpenCV yedek), `QRWorker`, A4 QR sayfası |
+| `foodchain/documents.py`, `blockchain.py` | belge sürümleri ve yerel EVM ankrajı |
+| `foodchain/kiosk.py` | eski Tkinter kiosk (yerine `foodchain.ui`; kaldırılacak) |
 
-- Laboratuvar ölçümleri, numune zinciri, yöntem, ölçüm sınırı ve sonuç şeması yok. Mevcut besin değerleri sentetik etiket beyanıdır.
-- Küçük fixture'da graf yalnız ana girdileri kapsar. Geniş katalogda şeker, yağ, kakao dahil reçetedeki izlenen girdiler grafa bağlıdır; tuz, aroma, kabartıcı gibi yardımcı girdiler bilinçli olarak izlenmez (`partial_demo`).
-- Geniş katalogda `production_line` düğümleri vardır ve aynı hat sorgusu çalışır. Aynı hat kaydı çapraz temas kanıtı değildir; temizlik/geçiş kaydı modellenmedi. Küçük fixture'da hat hâlâ yalnız lot metadata'sıdır.
-- Kiosk yeni marka adlarını okur; analiz sonuçlarını, canlı zincir doğrulamasını ve retrieval paketini henüz göstermiyor. Ürün API'sindeki genel durum metinleri artık "belge bazlı" ve "yalnız kanıt erişimi" der; belgeye özgü doğrulama ucu gerçek durum kaynağıdır.
-- Yerel EVM tek düğümlü geliştirme ağıdır. Ganache arşivlenmiş araçtır; çok kurumlu ağ veya üretim dağıtımı sayılmaz. Daha sonraki ağ tercihi yerel adaptörden ayrı karardır.
-- PDF/görsel deposu, OCR, embedding ve kaynaklı LLM cevap doğrulaması yok.
-- Katalog değişince belge gövdeleri yeni sürüme çıkar. Önceki sürümün ankrajı yeni sürüme aktarılmaz; toplu ankraj henüz yok.
-- Ürün kimliği artık lot adından türetilmiyor; `finished_lot.product_id` kullanılıyor. QR biçimi `FC-AAA-NNN-X..` olarak genişletildi; eski `FC-BIS-00x-A/B` kartları her iki veri setinde çalışır. Testlerin küçük fixture'a bağlı sayımları bilinçli olarak korunmuştur.
-- Değişmiş belge ve eski/yeni belge sürümü senaryoları henüz referans setinde değildir; belge deposu bu durumu çalışma anında üretir fakat beklenen sonuç dosyası yoktur.
-- Seed başlangıçta `records` tablosunu yeniler; gerçek yazılabilir kayıt yönetimi yoktur. Belge geçmişi ayrı tablolarda korunur.
-- Gerçek Raspberry Pi/webcam/dokunmatik performansı sınanmadı. PySide6 konuşulmuştur, fakat uygulama hâlâ Tkinter'dır; geçiş yapılmış gibi sunulamaz.
+## 3. Alınan kararlar (özet)
 
-## Sonraki aşama: geniş sentetik veri üretim hattı
+| No | Karar |
+|---|---|
+| D13 → D22 | Tarayıcı yok, yerel uygulama. Tkinter yerine **PyQt6**; ekranlar 800×480 tabanlı ve ölçeklenir, **hiçbir ekran kaymaz**, uzun metin sayfalanır |
+| D19 | Proje **2204-A** |
+| D20 | Gerçek ürünler (markası kapalı) + sentetik kayıt + QR |
+| D21 | QR çözücü **zbar**, ayrı iş parçacığında (Pi'de OpenCV ≈480 ms ve ekran QR'ında başarısız; zbar ≈100 ms) |
+| D23 | LLM cevapları **önceden üretilip önbelleğe** alınır; kiosk ağsız çalışır; kioskta serbest metin yok, profil düğmeleri var |
+| D24 | 16 ürünlük raf veri seti; her ürünün kendi **helal sertifikası** kaydı; parodi marka yok |
+| D25 | Kioskun merkezi **kanıta dayalı yorum**; seviyelerde "güvenli" yoktur; "bulgu yok" her zaman "içermediğinin kanıtı değildir" notuyla; **Kanıt Yeterlilik Endeksi** 25/30/20/15/10 (güvenlik puanı değildir) |
+| D26 | **GraphRAG**: yanal graf araması + Louvain topluluk raporları + atıflı LLM cevabı + doğrulayıcı + A/B/C karşılaştırması; seviyeyi kural motoru verir, LLM yalnız açıklar |
+| — | Blockchain altyapısı yerinde ama **kioskta gösterilmiyor** (kullanıcı: sunum prototipinde gerek yok) |
+| — | Depo kuralı: doğrudan `main`; kullanıcı PR istemedi |
 
-Öncelik katalog ve analiz verisidir. Kiosk tasarımına veya ücretli AI entegrasyonuna geçmeden, sorguları gerçekten sınayabilecek ilişkili veri üretilecek.
+## 4. Tamamlananlar (3 Aralık)
 
-**Asistanın önerdiği başlangıç ölçeği:** 8 kurgusal marka, 60 ürün, ürün başına en az 5 bitmiş parti (toplam en az 300). Bu sayılar kullanıcı tarafından verilmiş kesin sayılar değildir; uygulayıcının çalışma hedefidir. Bisküvi/kraker, gofret, bar, cips/ekstrüde atıştırmalık, kuruyemiş karışımı ve kek gibi en az 6 ürün ailesi düşünülür. Her ailenin uygun alanları ve senaryoları ayrıca tanımlanır.
+**Donanım (Pi 3B, 1 GB, Raspberry Pi OS 13 32 bit, labwc/Wayland, HDMI 1280×720, USB UVC webcam)**
+- Bağımlılıklar `apt` ile (OpenCV, PyQt6, pyzbar, fonts-inter…); depo SSH/rsync ile kopyalanır (okul ağı HTTPS'i `MEB-CERT-TTVPN` ile araya girerek açıyor, Pi GitHub'a TLS ile bağlanamıyor).
+- Kiosk Pi'de tam ekran çalışıyor, QR okuma "iyi hızda". Zincir dışı testler Pi'de geçiyor.
 
-### Uygulama sırası
+**Kiosk arayüzü (PyQt6)**
+- Bekleme ekranı (nabız atan QR simgesi + "Okutmak için basın") → dokun → kamera → QR / örnek ürün.
+- Ürün ekranı: ad, tarihler, helal düğmesi, **Kanıt halkası**; alerjen bandı (**İçerir / Bulaşma ihtimali / Doğrulanamadı**); 8 profil kutusu (her biri sonucunu renkle gösterir) + Yolculuk + Etiket/lab.
+- Profil kartı: büyük karar başlığı + açıklama + **"Cevabın dayandığı kanıtlar"** satırları (belgeye/yola bağlantı).
+- Endeks, helal sertifikası, yolculuk grafı (5 aşama), adım ayrıntısı, belge, etiket/laboratuvar ekranları; kayan geçişler; 60 sn hareketsizlikte başa dönüş.
+- Çökme düzeltmeleri: `clicked(bool)` argümanının lambda varsayılanlarını ezmesi; tarama ekranı kısayol hatası. `ui.crawl` her düğmeye/kutuya dokunur: demo, geniş katalog uç senaryoları ve 16 raf ürününde **0 hata**.
 
-1. **Kimlik ve şemayı genişlet.** Marka/ürün/reçete sürümü/parti/kuruluş/tesis/hat/olay/belge/numune/analiz ayrı kayıtlardır. BIS-* varsayımlarını kaldırıp açık `product_id` ilişkisi kullan; mevcut demo QR'larına geriye uyumluluğu koru. Yeni ailelerde QR taşıyıcısını değiştirme, kimlik biçimini genişlet.
-2. **Tekrar üretilebilir üretici yaz.** Sabit seed ve yapılandırılabilir boyutlarla katalog/graf/belge üret; aynı ayar aynı içerik kimliklerini ve içerikleri üretmeli. Rastgele elle yazılmış büyük JSON yerine küçük okunabilir kurgu tanımları ve üretim komutu kullan. Katalog manifestinde generator/schema sürümü, seed ve sayımlar bulunsun. Çalışma anındaki timestamp deterministik içerik hash'ine karışmasın.
-3. **İlişkileri tamamla.** Reçete girdisi → hammadde partisi → dönüşüm → ürün partisi → sevkiyat → teslimat bağlantıları; çoklu tedarikçi, ortak hammadde ve bölünmüş sevkiyat senaryoları üret. Her iddiayı ilgili belgeye bağla. Bilerek eksik kayıtlar hata senaryosu olarak etiketlensin.
-4. **Sentetik analiz modelini ekle.** Numune/parti, laboratuvar, rapor, parametre, yöntem, değer, birim, ölçüm sınırı, tarih ve sentetik/provenans alanlarını ayır. Tespit edilmedi, ölçülmedi, rapor yok, uyuşmazlık ve sayısal sonuç farklı durumlar olsun. Eşik/sınır varsa demo senaryo eşiği veya doğrulanmış kaynak sürümü olarak açıkça tanımla; uydurma yasal sınır veya klinik uygunluk üretme.
-5. **Referans senaryo seti üret.** Kaynaktan etkilenen partiler, ortak tesis/hat, eksik alerjen beyanı, eksik analiz, çelişen belge, değişmiş belge ve eski/yeni sürüm için beklenen lot/kanıt sonuçları tanımla. Yanlış ilişkili ürünleri negatif örnek olarak ekle. Risk yayılımının referansı LLM'den bağımsız olsun.
-6. **Entegrasyonu ölçekle.** Seed/repository işlemlerini birim işlem içinde tut, belge parçalarını güncelle, lot kapsamlı retrieval'ı geniş veri üzerinde ölç. MAX_PATHS=24 / MAX_PATH_DEPTH=8 sınırlarında kesilmeyi görünür yap; sessiz eksiksizlik iddiasından kaçın. Küçük test fixture'ı ve büyük gösterim verisi ayrı seçilebilmeli; mevcut 3 ürün bekleyen testleri büyük katalog sayısına körlemesine değiştirme.
-7. **Kioska bağla.** Yüzlerce ürün için tarama/arama akışını koru; katalogdaki her ürüne büyük düğme ekleme. Ürün özeti → parti geçmişi → analiz/kanıt ayrıntısı katmanlarını kullan. Veri eksikliği ve belge bazlı zincir durumu açık gösterilsin; işlemler UI'ı bekletmesin.
+**Veri**
+- `data/shelf.json`: Mivora, Tanelio, Lorvena, Nobira, Kumbel, Yelmira markalarıyla 16 ürün (bisküvi, kraker, gofret, çikolata, 3 cips, süt, ayran, yoğurt, peynir); tarla → tedarikçi tesis → hammadde → hat → üretim → sevkiyat → market; belgeler, bazı analizler, **hat geçiş temizliği kayıtları** (doğrulanmış / yalnız gözle / kayıt yok), **helal sertifikaları**.
+- Senaryolar: "glutensiz" mısır cipsi buğdaylı çeşninin üretildiği hatta temizlik kaydı olmadan; çikolata fındıklı gofretten sonra yalnız gözle temizlenmiş hatta; peynirin helal belgesi süresi dolmuş; çikolata belgesi yalnız tesisi kapsıyor; acı biberli cipste belge yok; Pofira'da alerjen beyanı eksik.
+- **A4 QR sayfası** (`demo_qr/raf-qr-a4.pdf`, 4×4, kesim çizgili; 16 kodun hepsi sayfadan geri okundu).
 
-### Uygulama durumu — 30 Kasım 2026 (geniş veri dilimi)
+**Analiz ve GraphRAG**
+- Kural motoru ve Kanıt Yeterlilik Endeksi; Pi'de QR sonrası analiz ≈0,5 s.
+- GraphRAG paketi; **LLM'siz ölçülen kanıta erişim**: yalnız LLM 8/16, klasik RAG 9/16, **GraphRAG 16/16**; aynı hattan bulaşma sorularında **0/4, 0/4, 4/4** (raporun ana bulgusu adayı; sınırlılıklar docs/11'de).
 
-| Adım | Durum | Not |
-|---|---|---|
-| 1. Kimlik/şema | büyük ölçüde uygulandı | `product_id`, `recipe_version`, `production_line`, analiz kaydı (numune/lab/rapor/parametre/yöntem/birim/LOQ/durum) ayrı. Reçete sürümü ayrı kayıt değil, ürün alanıdır. |
-| 2. Tekrar üretilebilir üretici | uygulandı | `python -m foodchain.catalog_gen`; sabit seed, aynı parametre → byte düzeyinde aynı dosya. Manifestte generator/schema sürümü, parametreler, başlangıç fixture SHA-256'sı, sayımlar ve içerik SHA-256'sı var; zaman damgası yok. |
-| 3. İlişkiler | uygulandı | Kaynak → hammadde partisi → üretim (hat) → bitmiş parti → sevkiyat → market. Çoklu tedarikçi, ortak hammadde, bölünmüş sevkiyat. Girdi miktarları kg, sevkiyat paket biriminde. Bilerek bırakılan boşluklar `intentional_gaps` altında. |
-| 4. Analiz modeli | temel düzey | `quantified`, `not_detected`, `not_measured` sonuç durumları; parti düzeyinde `no_report`; iki rapor çelişirse API `conflicting` özetler. Eşik/yasal sınır üretilmez (`threshold_basis=none_defined`). |
-| 5. Referans senaryolar | kısmi | Ortak hammadde (6 aile, 75 parti), tek lot, eksik köken, eksik kanıt belgesi, eksik alerjen beyanı (3 ürün), çelişen analiz, rapor yok. Beklenen etki kümeleri üreticinin üretim günlüğünden gelir, `risk.py`'den değil. Değişmiş belge/eski sürüm senaryosu eksik. |
-| 6. Entegrasyon/ölçek | uygulandı (masaüstü) | Seed tek işlemde; graf önbelleği; retrieval hedef lotun ata altgrafıyla sınırlı; kesilme görünür. Ölçüm aşağıda. |
-| 7. Kiosk | kısmi | Kısayollar en fazla 3; eksik kaynak belgesi partiyi düşürmeden gösterilir; yeni alerjen/hat metinleri. Arama ekranı, analiz katmanı ve zincir durumu henüz yok. |
+**Testler**: `uv run pytest -q` → 49 geçti, 1 canlı zincir testi atlandı.
 
-**Ölçüm (masaüstü x86_64, Python 3.12, Raspberry Pi değil):** 1.186 düğüm / 2.815 kenar / 1.022 belge. Seed + belge sürüm senkronu ≈1,0 s (boş veritabanı), graf kurulumu ≈28 ms, kiosk pasaportu p50 ≈8 ms (en çok 12 ms), retrieval p50 4–7 ms, ortak hammadde etki hesabı ≈150 ms, en yüksek bellek ≈68 MB. 20 örnek partide yol kesilmesi görülmedi. Komut: `FOODCHAIN_DATASET=data/catalog-large.json FOODCHAIN_DB=/tmp/fc.sqlite3 uv run python -m foodchain.benchmark`.
+## 5. Kioskun Pi'de çalıştırılması
 
-### Raspberry Pi denemesi — 3 Aralık 2026
+```bash
+# bu bilgisayardan Pi'ye kod + veri (Pi: kullanıcı li, aynı yerel ağ, SSH anahtarı kurulu)
+rsync -az src tests li@<pi-ip>:foodchain/ && rsync -az data/shelf.json li@<pi-ip>:foodchain/data/
+# Pi'de (SSH üzerinden masaüstüne açmak için DISPLAY=:0)
+cd foodchain && DISPLAY=:0 PYTHONPATH=src FOODCHAIN_DATASET=data/shelf.json python3 -m foodchain.ui
+```
 
-Donanım: Raspberry Pi 3 Model B (1 GB, armv7l), Raspberry Pi OS 13 trixie, labwc/Wayland, LG HDMI ekran, USB UVC webcam (0c45:6367, MJPG 640×480). Okul ağı HTTPS'i `MEB-CERT-TTVPN` ile araya girerek açtığından Pi GitHub'a TLS ile bağlanamadı; depo SSH/rsync ile kopyalandı, paketler apt (HTTP) ile kuruldu. Ölçümler:
+Pi'de Qt'nin Wayland eklentisi yok; XWayland (xcb) kullanılır. `FOODCHAIN_UI_ANIM=0` geçişleri kapatır. Ekran görüntüsü: `grim` (Wayland).
 
-- Zincir dışı testler Pi'de: 24 geçti (≈24 s). Zincir testleri `web3` olmadığı için Pi'de çalıştırılmadı.
-- Kamera kare okuma p50 ≈32 ms; pasaport yükleme 22–36 ms.
-- OpenCV `QRCodeDetector`: 640×480 sahnede ≈480 ms/kare, QR'sız kare ≈260 ms; laptop ekranından gösterilen QR'ı çözemedi. zbar aynı kareyi ≈99 ms'de çözdü (D21).
-- Kiosk tam ekran çalıştı, QR okuma kullanıcı tarafından "iyi hızda" bulundu. labwc altında tam ekranın pencere açıldıktan sonra tekrar istenmesi gerekti.
-- Pi düşük voltaj bildirdi (`get_throttled=0x50000`); güç kaynağı değişmeli.
+## 6. Bilinen sınırlar ve dikkat
 
-Kalan: dokunmatik ekran denemesi, basılı QR etiketiyle ışık/mesafe denemesi, otomatik başlatma, raf ürünü–sentetik kayıt eşlemesi (D20).
+- **LLM bağlanmadı**: sağlayıcı (Claude / OpenAI) ve anahtar kullanıcıdan bekleniyor. Profil kartındaki açıklamalar şimdilik kalıp cümle ("Kayıtlardan otomatik değerlendirme" etiketiyle).
+- **Pi düşük voltaj** bildiriyor (`get_throttled=0x50000`); resmî 5,1 V / 2,5 A adaptör gerekli.
+- **7" dokunmatik ekran** henüz takılıp denenmedi (şu an HDMI 1280×720 + fare). Tasarım 800×480 tabanlı.
+- Otomatik başlatma (açılışta kiosk) yok.
+- Eski Tkinter kiosk (`foodchain/kiosk.py`) depoda duruyor.
+- Klasik RAG ve GraphRAG belge araması sözcük eşleşmesine dayanıyor; Türkçe büyük "İ" sorunu açık (docs/10 madde 2).
+- Belge sürüm numarası veritabanı geçmişine bağlı (docs/10 madde 1) — blockchain doğrulamasını etkileyebilir; kioskta zincir gösterilmediği için şimdilik acil değil.
+- Veri sentetik; sonuçlar gerçek tedarik zincirine genellenemez.
 
-### Arayüz yenileme ve LLM planı — 3 Aralık 2026
+## 7. Sıradaki adımlar (öncelik sırasıyla)
 
-Kullanıcı mevcut kiosku okunaksız ve market senaryosuna uygunsuz buldu; 7" dokunmatik ekran kullanılacak, okutma dokunarak başlayabilir, LLM önbelleği kabul edildi (D22, D23). Plan ve durum:
+1. **LLM'i bağla** (kullanıcı sağlayıcı seçip anahtarı kendi terminalinde ortam değişkenine yazar):
+   `FOODCHAIN_DATASET=data/shelf.json FOODCHAIN_LLM=<anthropic|openai> uv run python -m foodchain.rag.cache build` → `data/answers/foodatlas-shelf-v1.json` → Pi'ye kopyala; kartlar "Yapay zekâ graf kayıtlarından açıkladı" etiketiyle görünür.
+2. **A/B/C değerlendirmesini çalıştır**: `uv run python -m foodchain.rag.evaluate` → `data/eval/results-*.json`; sonuç tablosunu docs/11'e ve rapora işle (seviye doğruluğu, kanıt geri çağırma, doğrulayıcıdan geçme, yasak ifade).
+3. **Küresel GraphRAG**: topluluk raporları üzerinden raf geneli sorular ("Bu rafta hangi ürünlerde fındık bulaşma ihtimali var?"); kioskta "Raf geneli" ekranı.
+4. **7" dokunmatik ekran** denemesi; dokunma hedefleri ve yazı boyutları gerçek ekranda; Pi güç kaynağı.
+5. **Otomatik başlatma** (`systemd --user` veya labwc autostart) ve çökme sonrası yeniden başlatma.
+6. Rafa konacak gerçek ürünlerle QR eşlemesi (gerekirse `shelf.py` ürünlerini rafa göre değiştir, A4'ü yeniden üret).
+7. Temizlik: Tkinter kioskunu kaldır; README ve docs/02'yi tek kiosk üzerinden sadeleştir.
+8. Rapor taslağı: yöntem (graf, kural motoru, GraphRAG, doğrulayıcı), bulgular (A/B/C), sınırlılıklar, etik (sentetik veri, "güvenli" demeyen tasarım).
 
-1. Tasarım tabanı 800×480, ölçekleme, kaymayan sayfalı ekranlar — **uygulandı** (`foodchain.ui`).
-2. Ürün ekranı ve 5 aşamalı özgeçmiş grafı — **uygulandı**; ham kayıtlar yolculuk sırasıyla (kaynak → market) adım ekranlarında.
-3. Adım ayrıntısı, kaynak belge (SHA-256 manifest kontrolü), etiket ve laboratuvar ekranları — **uygulandı**.
-4. LLM sağlayıcısı (OpenAI), iddia–kaynak doğrulayıcısı, sahte sağlayıcıyla testler — yapılmadı.
-5. Önbellek üretimi (`foodchain.answers build`) ve soru ekranının önbellekten okuması — yapılmadı; şimdilik kalıp cevap.
-6. Pi'de performans ölçümü, otomatik başlatma, Tkinter kioskunun kaldırılması — yapılmadı. Arayüz Pi 3B'de HDMI 1280×720'de açıldı; 7" ekranda denenmedi.
+## 8. Commit zinciri (bugün)
 
-Demo verisinde un değirmeni rol bilgisi olmadığı için "aynı tesis" sorusuna ekleniyordu; `facility_role` alanları eklendi.
-
-### Analiz motoru ve profil cevapları — 3 Aralık 2026 (D25)
-
-- `foodchain.analysis`: profil başına karar + kanıt; Kanıt Yeterlilik Endeksi. Raf verisine hat geçiş temizliği kayıtları (`cleanings`: doğrulanmış / yalnız gözle / kayıt yok) eklendi; senaryolar: "glutensiz" mısır cipsi buğdaylı çeşninin üretildiği hatta temizlik kaydı olmadan, çikolata fındıklı gofretten sonra yalnız gözle temizlenmiş hatta.
-- Ürün ekranı: alerjen bandı (İçerir / Bulaşma ihtimali / Doğrulanamadı), 8 profil kutusu (her biri kendi sonucunu renkle gösterir), helal ve kanıt halkası; yolculuk grafı ayrı ekranda.
-- Pi 3B ölçümü: QR sonrası analiz ≈0,5 s (8 profil ≈0,28 s, alerjen özeti ≈0,13 s, endeks ≈0,04 s, pasaport ≈0,05–0,1 s). Alerjen özeti profil kararlarını tekrar hesaplıyor; gerekirse paylaşılabilir.
-- Tarayıcı (crawl) 16 raf ürününde tüm düğme, kutu ve kanıt satırlarına dokundu: 0 hata.
-- Yapılmadı: LLM açıklama önbelleği ve iddia–kanıt doğrulayıcı; 7" ekranda dokunmatik deneme; otomatik başlatma.
-
-### Kabul ölçütleri
-
-Durum (30 Kasım): 1–6 numaralı ölçütler `tests/test_large_catalog.py` ile otomatik sınanıyor; "eski belge sürümü retrieval'a karışmıyor" kısmı için ayrı senaryo testi henüz yok; Raspberry Pi ölçümü yapılmadı.
-
-- Üretilen kimlikler benzersiz; bütün zorunlu referanslar çözülüyor; graf yönü ve miktar/tarih/birim tutarlılığı doğrulanıyor.
-- En az 60 ürün/300 bitmiş parti çalışma hedefi sayım raporuyla gösteriliyor; her ürünün marka, üretici, açık tanım ve sentetik etiketi var.
-- En az iki ürün ailesini etkileyen ortak hammadde vakası ve yalnız bir lotu etkileyen vaka var; beklenen etki kümesi hesapla eşleşiyor.
-- Analiz sonuçları lota ve rapor sürümüne bağlanıyor; bilgi yokluğu “uygun/güvenli” olarak yorumlanmıyor.
-- Sabit seed ile tekrar üretim deterministik; küçük fixture ile mevcut akış ve geriye uyumlu QR çalışıyor.
-- Yanlış lot veya eski belge sürümü retrieval paketine karışmıyor. Kaynak yetersizliğinde açık sonuç dönüyor.
-- Büyük veri için süre/bellek ölçümleri kaydediliyor; Raspberry Pi ölçümü yapılmadıysa masaüstü sonucu Pi sonucu gibi sunulmuyor.
-
-## Sonraki entegrasyon sınırları
-
-Veri ve kiosk entegrasyonundan sonra OpenAI adaptörü: API anahtarı depo dışı ortam değişkeni, model seçimi ve maliyet sınırı kullanıcıyla netleştirilecek. Kullanıcı blockchain bilmiyor; dışarıdan servis satın alması veya RPC/ABI hazırlaması beklenmeyecek. Yerel geliştirme ağı ücretsiz ve kendi bilgisayarında kuruluyor. Çok kurumlu ağ istenirse ayrı tasarlanacak. Kişisel sağlık filtreleri dış AI'ye gönderilmeyecek; uygunluk kuralları ve zincir doğrulaması deterministik katmanda kalacak.
+`0750068` geniş katalog → `d3d6c48` Pi + zbar → `72989c3` PyQt6 kiosk → `332882c`/`7763656` çökme düzeltmeleri ve geçişler → `e0bae22` raf verisi, helal, A4 QR → `4391e20` analiz motoru ve endeks → `21a3385` GraphRAG paketi ve değerlendirme.
