@@ -6,8 +6,8 @@ from __future__ import annotations
 from typing import TYPE_CHECKING, Callable
 
 import cv2
-from PyQt6.QtCore import Qt, QTimer
-from PyQt6.QtGui import QFont, QImage, QPixmap
+from PyQt6.QtCore import QPointF, QRectF, Qt, QTimer
+from PyQt6.QtGui import QColor, QFont, QImage, QPainter, QPen, QPixmap
 from PyQt6.QtWidgets import QGridLayout, QHBoxLayout, QLabel, QSizePolicy, QVBoxLayout, QWidget
 
 from foodchain.ui import theme as t
@@ -80,34 +80,62 @@ class Tappable(QWidget):
 
 
 # 1. Attract / idle -----------------------------------------------------------------------------
+class IdleScreen(QWidget):
+    """Text-free attract screen: one pulsing QR glyph, the whole screen is the start button."""
+
+    def __init__(self, w: "KioskWindow"):
+        super().__init__()
+        self.w = w
+        self.phase = 0.0
+        self.timer = QTimer(self)
+        self.timer.timeout.connect(self._step)
+        self.timer.start(50)
+
+    def _step(self) -> None:
+        self.phase = (self.phase + 0.05) % 1.0
+        self.update()
+
+    def mouseReleaseEvent(self, _event) -> None:  # noqa: N802
+        self.timer.stop()
+        self.w.show_scan()
+
+    def paintEvent(self, _event) -> None:  # noqa: N802
+        p = QPainter(self)
+        p.setRenderHint(QPainter.RenderHint.Antialiasing)
+        p.fillRect(self.rect(), QColor(t.BRAND_DARK))
+        c = QPointF(self.width() / 2, self.height() / 2)
+        base = min(self.width(), self.height()) * 0.22
+        # expanding ring = "touch here"
+        ring = QColor("#6FB898")
+        ring.setAlphaF(max(0.0, 0.55 * (1 - self.phase)))
+        p.setPen(QPen(ring, self.w.th.px(4)))
+        p.setBrush(Qt.BrushStyle.NoBrush)
+        r = base * (1.05 + 0.45 * self.phase)
+        p.drawEllipse(c, r, r)
+        p.setPen(Qt.PenStyle.NoPen)
+        p.setBrush(QColor("#2E8B66"))
+        p.drawEllipse(c, base, base)
+        # QR viewfinder glyph: four corner brackets and three finder squares
+        g = base * 0.95
+        x0, y0 = c.x() - g / 2, c.y() - g / 2
+        pen = QPen(QColor("#FFFFFF"), self.w.th.px(7))
+        pen.setCapStyle(Qt.PenCapStyle.RoundCap)
+        p.setPen(pen)
+        k = g * 0.28
+        for cx, cy, dx, dy in ((x0, y0, 1, 1), (x0 + g, y0, -1, 1), (x0, y0 + g, 1, -1), (x0 + g, y0 + g, -1, -1)):
+            p.drawLine(QPointF(cx, cy), QPointF(cx + dx * k, cy))
+            p.drawLine(QPointF(cx, cy), QPointF(cx, cy + dy * k))
+        p.setPen(Qt.PenStyle.NoPen)
+        p.setBrush(QColor("#FFFFFF"))
+        s = g * 0.2
+        for fx, fy in ((0.2, 0.2), (0.6, 0.2), (0.2, 0.6)):
+            p.drawRoundedRect(QRectF(x0 + g * fx, y0 + g * fy, s, s), s * 0.2, s * 0.2)
+        p.drawRoundedRect(QRectF(x0 + g * 0.62, y0 + g * 0.62, s * 0.55, s * 0.55), 2, 2)
+        p.end()
+
+
 def idle_screen(w: "KioskWindow") -> QWidget:
-    th = w.th
-    root = Tappable(w.show_scan)
-    root.setStyleSheet(f"background:{t.BRAND_DARK};")
-    lay = QVBoxLayout(root)
-    m = th.px(40)
-    lay.setContentsMargins(m, m, m, th.px(24))
-    lay.setSpacing(th.px(14))
-    lay.addStretch(2)
-    lay.addWidget(label(th, "GIDA ATLASI", th.small, color="#9CCBB5", bold=True, align=Qt.AlignmentFlag.AlignCenter))
-    lay.addWidget(label(th, "Bu gıdanın hikâyesini görün", th.px(40), color="#FFFFFF", bold=True,
-                        align=Qt.AlignmentFlag.AlignCenter))
-    lay.addWidget(label(th, "Tarladan rafa yolculuğu, içeriği ve kaynak belgeleri — tek dokunuşla.",
-                        th.title, color="#D7EBE1", align=Qt.AlignmentFlag.AlignCenter))
-    lay.addStretch(1)
-    start = button(th, "Başlamak için dokunun", w.show_scan, kind="primary", height=th.px(76))
-    start.setFont(font(th, th.px(24), QFont.Weight.Bold))
-    start.setStyleSheet(start.styleSheet().replace(t.BRAND, "#2E8B66", 2))
-    start.setMaximumWidth(th.px(460))
-    row = QHBoxLayout()
-    row.addStretch()
-    row.addWidget(start)
-    row.addStretch()
-    lay.addLayout(row)
-    lay.addStretch(2)
-    lay.addWidget(label(th, "Sentetik prototip · Ürün geçmişi ve belgeler hayalîdir · TÜBİTAK 2204-A",
-                        th.caption, color="#7FAF98", align=Qt.AlignmentFlag.AlignCenter))
-    return root
+    return IdleScreen(w)
 
 
 # 2. Scan ---------------------------------------------------------------------------------------

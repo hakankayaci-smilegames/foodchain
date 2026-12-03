@@ -182,6 +182,7 @@ def render_shots(window: KioskWindow, out: Path, code: str) -> None:
         window.stack.currentWidget().grab().save(str(out / f"{name}.png"))
 
     window.show_idle(); shot("01-idle")
+    window.show_scan(); shot("01b-scan")
     window.open_code(code); shot("02-product")
     lot = window.passport["lot_id"]
     first = window.passport["history"][0]["id"]

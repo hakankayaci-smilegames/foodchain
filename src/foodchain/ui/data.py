@@ -59,7 +59,10 @@ class Answer:
 
 class KioskData:
     def featured_codes(self, limit: int = 3) -> list[tuple[str, str]]:
-        return store.first_lot_codes(limit)
+        """(scannable code, product name) shortcuts; products the dataset marks featured come first."""
+        codes = store.first_lot_codes()
+        products = sorted(store.all_records("products"), key=lambda p: (not p.get("featured"), p["id"]))
+        return [(codes[p["id"]], p["name"]) for p in products if p["id"] in codes][:limit]
 
     def passport(self, code: str) -> dict:
         return load_passport(code)
