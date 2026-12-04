@@ -1,6 +1,6 @@
 """Pre-generated GraphRAG answers (D23): built on a networked computer, read offline by the kiosk.
 
-    uv run python -m foodchain.rag.cache build [--provider anthropic|openai|offline] [--lots X Y]
+    uv run python -m foodchain.rag.cache build [--provider anthropic|openai|gemini|offline] [--lots X Y]
     uv run python -m foodchain.rag.cache stats
 
 Each entry is keyed by (lot, profile) and stores the packet digest. The kiosk shows an entry only

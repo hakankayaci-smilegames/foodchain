@@ -60,6 +60,7 @@ Sınırlılık: "bulgu yok" sorularında bu kontrol sözcük eşleşmesine dayan
 export FOODCHAIN_DATASET=data/shelf.json
 uv run python -m foodchain.rag.cache build --provider offline     # LLM'siz deneme
 export FOODCHAIN_LLM=anthropic ANTHROPIC_API_KEY=...              # ya da openai + OPENAI_API_KEY + OPENAI_MODEL
+# ya da: export FOODCHAIN_LLM=gemini GEMINI_API_KEY=... [GEMINI_MODEL=gemini-4-hydrogen]  (ücretsiz katman var)
 uv run python -m foodchain.rag.cache build                         # kiosk için cevap önbelleği
 uv run python -m foodchain.rag.evaluate                            # A/B/C karşılaştırması → data/eval/results-*.json
 ```

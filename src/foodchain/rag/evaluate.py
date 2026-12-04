@@ -67,25 +67,8 @@ def _render_eval(packet: Packet) -> str:
 
 def _ask(provider, packet: Packet) -> dict:
     if provider.name == "offline":
-        raise ProviderError("değerlendirme gerçek bir LLM gerektirir (FOODCHAIN_LLM=anthropic|openai)")
-    import httpx
-
-    from foodchain.rag import providers as p
-
-    if provider.name == "anthropic":
-        r = httpx.post("https://api.anthropic.com/v1/messages", timeout=90, verify=p._ssl_context(),
-                       headers={"x-api-key": provider.key, "anthropic-version": "2023-06-01"},
-                       json={"model": provider.model, "max_tokens": 700, "system": EVAL_PROMPT,
-                             "messages": [{"role": "user", "content": _render_eval(packet)}]})
-        r.raise_for_status()
-        return _extract_json("".join(b.get("text", "") for b in r.json().get("content", [])))
-    r = httpx.post("https://api.openai.com/v1/chat/completions", timeout=90, verify=p._ssl_context(),
-                   headers={"Authorization": f"Bearer {provider.key}"},
-                   json={"model": provider.model, "response_format": {"type": "json_object"},
-                         "messages": [{"role": "system", "content": EVAL_PROMPT},
-                                      {"role": "user", "content": _render_eval(packet)}]})
-    r.raise_for_status()
-    return _extract_json(r.json()["choices"][0]["message"]["content"])
+        raise ProviderError("değerlendirme gerçek bir LLM gerektirir (FOODCHAIN_LLM=anthropic|openai|gemini)")
+    return _extract_json(provider.complete(EVAL_PROMPT, _render_eval(packet), timeout=90))
 
 
 def _mentions(text: str, groups: list[list[str]]) -> bool:

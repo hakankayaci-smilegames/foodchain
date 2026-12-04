@@ -4,6 +4,10 @@
                and the fallback when an LLM answer fails validation)
     openai     OpenAI Chat Completions  (OPENAI_API_KEY, OPENAI_MODEL)
     anthropic  Anthropic Messages API   (ANTHROPIC_API_KEY, ANTHROPIC_MODEL, default claude-sonnet-5-5)
+    gemini     Google Gemini API        (GEMINI_API_KEY, GEMINI_MODEL, default gemini-4-hydrogen)
+
+Every network provider exposes complete(system, user) -> text; answer() and the evaluation both go
+through it, so a new provider is one class.
 
 Selected with FOODCHAIN_LLM (default offline). Keys are read from the environment only; they are
 never written to the cache, the repository or the Pi.
@@ -76,17 +80,20 @@ class OpenAIProvider:
         if not self.key or not self.model:
             raise ProviderError("OPENAI_API_KEY ve OPENAI_MODEL ortam değişkenleri gerekli")
 
-    def answer(self, packet: Packet) -> dict:
+    def complete(self, system: str, user: str, timeout: float = 60) -> str:
         import httpx
 
-        response = httpx.post("https://api.openai.com/v1/chat/completions", timeout=60, verify=_ssl_context(),
+        response = httpx.post("https://api.openai.com/v1/chat/completions", timeout=timeout, verify=_ssl_context(),
                               headers={"Authorization": f"Bearer {self.key}"},
                               json={"model": self.model, "response_format": {"type": "json_object"},
-                                    "messages": [{"role": "system", "content": SYSTEM_PROMPT},
-                                                 {"role": "user", "content": render(packet)}]})
+                                    "messages": [{"role": "system", "content": system},
+                                                 {"role": "user", "content": user}]})
         if response.status_code != 200:
             raise ProviderError(f"OpenAI {response.status_code}: {response.text[:200]}")
-        return _extract_json(response.json()["choices"][0]["message"]["content"])
+        return response.json()["choices"][0]["message"]["content"]
+
+    def answer(self, packet: Packet) -> dict:
+        return _extract_json(self.complete(SYSTEM_PROMPT, render(packet)))
 
 
 class AnthropicProvider:
@@ -98,19 +105,58 @@ class AnthropicProvider:
         if not self.key:
             raise ProviderError("ANTHROPIC_API_KEY ortam değişkeni gerekli")
 
-    def answer(self, packet: Packet) -> dict:
+    def complete(self, system: str, user: str, timeout: float = 60) -> str:
         import httpx
 
-        response = httpx.post("https://api.anthropic.com/v1/messages", timeout=60, verify=_ssl_context(),
+        response = httpx.post("https://api.anthropic.com/v1/messages", timeout=timeout, verify=_ssl_context(),
                               headers={"x-api-key": self.key, "anthropic-version": "2023-06-01"},
-                              json={"model": self.model, "max_tokens": 700, "system": SYSTEM_PROMPT,
-                                    "messages": [{"role": "user", "content": render(packet)}]})
+                              json={"model": self.model, "max_tokens": 700, "system": system,
+                                    "messages": [{"role": "user", "content": user}]})
         if response.status_code != 200:
             raise ProviderError(f"Anthropic {response.status_code}: {response.text[:200]}")
-        text = "".join(block.get("text", "") for block in response.json().get("content", []))
-        return _extract_json(text)
+        return "".join(block.get("text", "") for block in response.json().get("content", []))
+
+    def answer(self, packet: Packet) -> dict:
+        return _extract_json(self.complete(SYSTEM_PROMPT, render(packet)))
+
+
+class GeminiProvider:
+    """Google Gemini generateContent (REST). Thinking tokens count against maxOutputTokens, so the
+    limit is generous; thought parts are skipped and only the answer text is returned."""
+    name = "gemini"
+    URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+    def __init__(self, model: str | None = None):
+        self.key = os.environ.get("GEMINI_API_KEY")
+        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
+        if not self.key:
+            raise ProviderError("GEMINI_API_KEY ortam değişkeni gerekli")
+
+    def complete(self, system: str, user: str, timeout: float = 90) -> str:
+        import httpx
+
+        response = httpx.post(self.URL.format(model=self.model), timeout=timeout, verify=_ssl_context(),
+                              headers={"x-goog-api-key": self.key},
+                              json={"systemInstruction": {"parts": [{"text": system}]},
+                                    "contents": [{"role": "user", "parts": [{"text": user}]}],
+                                    "generationConfig": {"responseMimeType": "application/json",
+                                                         "maxOutputTokens": 8192}})
+        if response.status_code != 200:
+            raise ProviderError(f"Gemini {response.status_code}: {response.text[:200]}")
+        candidates = response.json().get("candidates") or []
+        if not candidates:
+            raise ProviderError(f"Gemini boş cevap: {response.text[:200]}")
+        parts = candidates[0].get("content", {}).get("parts", [])
+        return "".join(part.get("text", "") for part in parts if not part.get("thought"))
+
+    def answer(self, packet: Packet) -> dict:
+        return _extract_json(self.complete(SYSTEM_PROMPT, render(packet)))
 
 
 def get_provider(name: str | None = None):
     name = (name or os.environ.get("FOODCHAIN_LLM", "offline")).lower()
-    return {"offline": OfflineProvider, "openai": OpenAIProvider, "anthropic": AnthropicProvider}[name]()
+    return PROVIDERS[name]()
+
+
+PROVIDERS = {"offline": OfflineProvider, "openai": OpenAIProvider, "anthropic": AnthropicProvider,
+             "gemini": GeminiProvider}

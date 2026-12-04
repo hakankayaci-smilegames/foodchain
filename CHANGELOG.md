@@ -1,5 +1,11 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — Gemini sağlayıcısı
+
+- `foodchain.rag.providers.GeminiProvider` (`FOODCHAIN_LLM=gemini`, `GEMINI_API_KEY`, varsayılan `gemini-4-hydrogen`; REST generateContent, JSON modu, düşünce parçaları atlanır, anahtar URL'de değil başlıkta).
+- Ağ sağlayıcıları ortak `complete(system, user)` yöntemine geçti; değerlendirme (`rag.evaluate`) sağlayıcıya özel HTTP kodu yerine bunu kullanıyor, böylece üç sağlayıcının hepsiyle çalışır.
+- `tests/test_providers.py` sahte HTTP ile istek biçimini ve hata yollarını sınar. **Gerçek Gemini API'siyle denenmedi** (anahtar yok). `uv run pytest -q`: 52 geçti, 1 atlandı.
+
 ## 2026-12-04 — Pi masaüstü kısayolu
 
 - Pi'de `~/foodchain/kiosk.sh` ve `~/Desktop/FoodChain.desktop`; güncel kod rsync ile gönderildi, kısayol betiği Pi ekranında açıldı (ekran görüntüsüyle doğrulandı) ve SSH'tan `pkill` ile kapatıldı. Simgeye çift tıklama Pi'de elle denenmedi.
