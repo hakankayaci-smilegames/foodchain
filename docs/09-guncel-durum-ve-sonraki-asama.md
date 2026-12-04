@@ -85,6 +85,8 @@ rsync -az src tests li@<pi-ip>:foodchain/ && rsync -az data/shelf.json li@<pi-ip
 cd foodchain && DISPLAY=:0 PYTHONPATH=src FOODCHAIN_DATASET=data/shelf.json python3 -m foodchain.ui
 ```
 
+**Masaüstü kısayolu (4 Aralık):** Pi masaüstündeki *FoodChain Kiosk* simgesi `~/foodchain/kiosk.sh` betiğini çalıştırır (önceki örneği kapatır, raf verisiyle tam ekran açar, çıktı `~/foodchain/kiosk.log`; açılış ≈20 sn). Güncel kodu göndermek: `rsync -az --delete src tests li@192.168.0.195:foodchain/ && rsync -az data/shelf.json li@192.168.0.195:foodchain/data/`. Uzaktan kapatmak: `ssh li@192.168.0.195 'pkill -f "[p]ython3 -m foodchain.ui"'`.
+
 Pi'de Qt'nin Wayland eklentisi yok; XWayland (xcb) kullanılır. `FOODCHAIN_UI_ANIM=0` geçişleri kapatır. Ekran görüntüsü: `grim` (Wayland).
 
 ## 6. Bilinen sınırlar ve dikkat

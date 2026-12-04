@@ -1,5 +1,9 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — Pi masaüstü kısayolu
+
+- Pi'de `~/foodchain/kiosk.sh` ve `~/Desktop/FoodChain.desktop`; güncel kod rsync ile gönderildi, kısayol betiği Pi ekranında açıldı (ekran görüntüsüyle doğrulandı) ve SSH'tan `pkill` ile kapatıldı. Simgeye çift tıklama Pi'de elle denenmedi.
+
 ## 2026-12-04 — Pi güç durumu
 
 - Kullanıcı düşük voltajın çözüldüğünü bildirdi; SSH ölçümü (`li@192.168.0.195`) bunu doğrulamadı: `get_throttled=0x50005` (anlık düşük voltaj + kısma). docs/09 düzeltildi.
