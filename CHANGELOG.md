@@ -2,7 +2,7 @@
 
 ## 2026-12-04 — Pi güç durumu
 
-- Kullanıcı Pi'nin aktif olduğunu ve düşük voltaj sorununun çözüldüğünü bildirdi; docs/09 bilinen sınırlar ve sıradaki adımlar güncellendi. `get_throttled` bu oturumda ölçülmedi.
+- Kullanıcı düşük voltajın çözüldüğünü bildirdi; SSH ölçümü (`li@192.168.0.195`) bunu doğrulamadı: `get_throttled=0x50005` (anlık düşük voltaj + kısma). docs/09 düzeltildi.
 
 ## 2026-12-03 — Gün sonu devir notu
 

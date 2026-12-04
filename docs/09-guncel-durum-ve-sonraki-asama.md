@@ -90,7 +90,7 @@ Pi'de Qt'nin Wayland eklentisi yok; XWayland (xcb) kullanılır. `FOODCHAIN_UI_A
 ## 6. Bilinen sınırlar ve dikkat
 
 - **LLM bağlanmadı**: sağlayıcı (Claude / OpenAI) ve anahtar kullanıcıdan bekleniyor. Profil kartındaki açıklamalar şimdilik kalıp cümle ("Kayıtlardan otomatik değerlendirme" etiketiyle).
-- ~~Pi düşük voltaj~~ — 4 Aralık: kullanıcı voltaj sorununun çözüldüğünü bildirdi; Pi aktif. `vcgencmd get_throttled` buradan ölçülmedi (Pi adresi bilinmiyor); bir sonraki SSH oturumunda `0x0` beklenir.
+- **Pi düşük voltaj sürüyor**: 4 Aralık'ta kullanıcı çözüldüğünü bildirdi, ancak SSH ile ölçümde (çalışma süresi 54 dk) `get_throttled=0x50005` üç kez okundu: şu an düşük voltaj ve kısma var. Resmî 5,1 V / 2,5 A adaptör ve kısa, kalın USB kablosu gerekli; çözüldü sayılması için `0x0` görülmeli.
 - **7" dokunmatik ekran** henüz takılıp denenmedi (şu an HDMI 1280×720 + fare). Tasarım 800×480 tabanlı.
 - Otomatik başlatma (açılışta kiosk) yok.
 - Eski Tkinter kiosk (`foodchain/kiosk.py`) depoda duruyor.
@@ -104,7 +104,7 @@ Pi'de Qt'nin Wayland eklentisi yok; XWayland (xcb) kullanılır. `FOODCHAIN_UI_A
    `FOODCHAIN_DATASET=data/shelf.json FOODCHAIN_LLM=<anthropic|openai> uv run python -m foodchain.rag.cache build` → `data/answers/foodatlas-shelf-v1.json` → Pi'ye kopyala; kartlar "Yapay zekâ graf kayıtlarından açıkladı" etiketiyle görünür.
 2. **A/B/C değerlendirmesini çalıştır**: `uv run python -m foodchain.rag.evaluate` → `data/eval/results-*.json`; sonuç tablosunu docs/11'e ve rapora işle (seviye doğruluğu, kanıt geri çağırma, doğrulayıcıdan geçme, yasak ifade).
 3. **Küresel GraphRAG**: topluluk raporları üzerinden raf geneli sorular ("Bu rafta hangi ürünlerde fındık bulaşma ihtimali var?"); kioskta "Raf geneli" ekranı.
-4. **7" dokunmatik ekran** denemesi; dokunma hedefleri ve yazı boyutları gerçek ekranda (güç kaynağı 4 Aralık'ta çözüldü).
+4. **7" dokunmatik ekran** denemesi; dokunma hedefleri ve yazı boyutları gerçek ekranda ; Pi güç kaynağı (4 Aralık ölçümü: düşük voltaj sürüyor).
 5. **Otomatik başlatma** (`systemd --user` veya labwc autostart) ve çökme sonrası yeniden başlatma.
 6. Rafa konacak gerçek ürünlerle QR eşlemesi (gerekirse `shelf.py` ürünlerini rafa göre değiştir, A4'ü yeniden üret).
 7. Temizlik: Tkinter kioskunu kaldır; README ve docs/02'yi tek kiosk üzerinden sadeleştir.
