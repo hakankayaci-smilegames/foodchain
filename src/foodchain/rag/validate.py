@@ -59,7 +59,9 @@ def parse(raw: dict) -> list[Sentence]:
     out = []
     for item in items:
         if isinstance(item, dict) and isinstance(item.get("text"), str):
-            cites = [str(c).strip("[] ") for c in item.get("cites", []) if str(c).strip()]
+            raw_cites = item.get("cites", [])
+            raw_cites = raw_cites if isinstance(raw_cites, list) else []   # malformed cites -> uncited
+            cites = [str(c).strip("[] ") for c in raw_cites if str(c).strip()]
             out.append(Sentence(item["text"].strip(), cites))
     return out
 

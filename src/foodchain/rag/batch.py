@@ -29,7 +29,7 @@ from foodchain import app as store
 from foodchain.rag import cache as answer_cache
 from foodchain.rag.context import Packet, build_packet, render
 from foodchain.rag.providers import DECISION_PROMPT, ProviderError, _extract_json, get_provider
-from foodchain.rag.validate import check
+from foodchain.rag.validate import FORBIDDEN, check
 
 ROOT = Path(__file__).resolve().parents[3]
 LEVELS = {"halal": {"certified", "unverified"}, "diabetes": {"info"}, "overview": {"info"}}
@@ -233,22 +233,35 @@ def import_decisions(run: str) -> dict:
             summary["stale"] += 1
             continue
         rules: list[str] = []
+        result = None
+        evidence: list[str] = []
+        headline = ""
         try:
             raw = _as_object(answer)
         except (ValueError, ProviderError):
             raw, rules = {}, ["bad_json"]
-        level = raw.get("level")
-        allowed = LEVELS.get(profile, ALLERGEN_LEVELS)
-        if not rules and level not in allowed:
-            rules.append("bad_level")
-        result = check(packet, raw) if not rules else None
-        if result and not result.ok:
-            rules += sorted(result.rules)
-        evidence = [str(e).strip("[] ") for e in raw.get("evidence") or []] if isinstance(raw, dict) else []
-        if not evidence and result:
-            evidence = list(dict.fromkeys(c for s in result.sentences for c in s.cites))
-        if evidence and not set(evidence) <= packet.ids():
-            rules.append("unknown_evidence")
+        level = raw.get("level") if isinstance(raw, dict) else None
+        try:
+            if not rules and not (isinstance(level, str) and level in LEVELS.get(profile, ALLERGEN_LEVELS)):
+                rules.append("bad_level")
+            if not rules:
+                headline = raw.get("headline") or ""
+                if not isinstance(headline, str) or not isinstance(raw.get("evidence", []), list):
+                    raise TypeError("headline/evidence")
+                headline = headline.strip()
+                result = check(packet, raw)
+                if not result.ok:
+                    rules += sorted(result.rules)
+                if any(word in headline.lower() for word in FORBIDDEN):
+                    rules.append("forbidden_claim")
+                evidence = [str(e).strip("[] ") for e in raw.get("evidence") or []]
+                if not evidence:
+                    evidence = list(dict.fromkeys(c for s in result.sentences for c in s.cites))
+                if evidence and not set(evidence) <= packet.ids():
+                    rules.append("unknown_evidence")
+        except (TypeError, AttributeError, KeyError):   # wrong shapes are a rejection, never a crash
+            rules, result, evidence, headline = ["bad_shape"], None, [], ""
+        rules = list(dict.fromkeys(rules))
         agree = level == job.meta["rule_level"]
         if not rules and not agree:
             rules.append("audit_disagreement")
@@ -263,7 +276,7 @@ def import_decisions(run: str) -> dict:
             "digest": job.digest, "provider": name, "model": model, "run": run,
             "created": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "valid": valid, "attempts": attempts,
-            "level": level, "headline": (raw.get("headline") or "").strip() if isinstance(raw, dict) else "",
+            "level": level if isinstance(level, str) else None, "headline": headline,
             "sentences": [{"text": s.text, "cites": s.cites} for s in (result.sentences if result else [])],
             "evidence": evidence,
             "facts": {f.id: f.text for f in packet.facts} | {u.id: u.text for u in packet.units}

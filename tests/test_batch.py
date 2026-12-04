@@ -29,6 +29,9 @@ wrong_level = dict(good, level="no_finding")
 batch.put("t1", {"CIK-001-A|nuts": good, "CIK-001-A|milk": wrong_level,
                  "CIK-001-A|gluten": "bu json değil", "CIK-001-A|egg": {"level": "maybe", "headline": "x", "sentences": []},
                  "CIK-001-A|peanut": dict(good, level="no_finding", evidence=["F999"])}, producer="test")
+batch.put("t1", {"CIK-001-A|halal": {"level": "unverified", "headline": 5, "sentences": [{"text": "x", "cites": 5}]},
+                 "CIK-001-A|diabetes": dict(good, level="info", headline="Kesinlikle güvenli, yiyebilirsiniz")},
+          producer="test")
 before = len(batch.pending("t1"))
 summary = batch.import_run("t1")
 entries = cache.load()["entries"]
@@ -65,7 +68,7 @@ def test_export_hides_rule_verdict(result):
 
 
 def test_only_missing_jobs_stay_pending(result):
-    assert result["pending_after_put"] == 3   # 8 jobs, 5 answered
+    assert result["pending_after_put"] == 1   # 8 jobs, 7 answered
 
 
 def test_import_accepts_agreeing_decision(result):
@@ -92,3 +95,8 @@ def test_import_survives_garbage(result):
     assert rules.get("bad_level") == 1
     assert rules.get("unknown_evidence") == 1
     assert result["summary"]["valid"] == 1
+    assert rules.get("bad_shape") == 1                     # malformed types: rejected, the run goes on
+
+
+def test_headline_is_checked_for_forbidden_claims(result):
+    assert result["summary"]["rejected_by_rule"].get("forbidden_claim", 0) >= 1

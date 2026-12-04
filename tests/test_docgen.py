@@ -22,10 +22,13 @@ ok_content = {"title": a["title"], "sections": [{"heading": "Sevkiyat", "paragra
     "table": {"columns": ["Parti", "Miktar"], "rows": [["CIK-001-A", "600 paket"]]}, "notes": [], "signatory_role": "Sevkiyat sorumlusu"}
 bad_number = json.loads(json.dumps(ok_content)); bad_number["sections"][0]["paragraphs"].append("Araç sıcaklığı 17,4 °C ölçülmüştür.")
 bad_code = json.loads(json.dumps(ok_content)); bad_code["table"]["rows"].append(["BIS-999-Z", "600 paket"])
+bad_shape = json.loads(json.dumps(ok_content)); bad_shape["sections"][0]["heading"] = None; bad_shape["notes"] = [7]
+claim = json.loads(json.dumps(ok_content)); claim["title"] = "Ürün güvenlidir, kesinlikle risk yok"
 merged = store.one_record("evidence", "EV-HM-KAKAO-LRV")
 print(json.dumps({"n": len(ids), "kinds": kinds, "same": a == b, "decor": a["decor"],
                   "ok": sk.check_content(a, ok_content), "bad_number": sk.check_content(a, bad_number),
                   "bad_code": sk.check_content(a, bad_code),
+                  "bad_shape": sk.check_content(a, bad_shape), "claim": sk.check_content(a, claim),
                   "merged_body": merged["body"], "merged_source": merged.get("source_body", ""),
                   "expected_body": content_text(json.load(open(sys.argv[1]))["documents"]["EV-HM-KAKAO-LRV"]["content"]),
                   "skeleton_uses_source": "HM-KAKAO-LRV" in json.dumps(sk.skeleton("EV-HM-KAKAO-LRV"), ensure_ascii=False)}))
@@ -74,6 +77,11 @@ def test_check_content_rejects_invented_values(result):
     assert result["ok"] == []
     assert any("17,4" in e or "17.4" in e for e in result["bad_number"])
     assert any("BIS-999-Z" in e for e in result["bad_code"])
+
+
+def test_check_content_rejects_wrong_types_and_forbidden_claims(result):
+    assert any(e.startswith("biçim") for e in result["bad_shape"])
+    assert any("yasak" in e for e in result["claim"])
 
 
 def test_generated_content_becomes_evidence_body(result):

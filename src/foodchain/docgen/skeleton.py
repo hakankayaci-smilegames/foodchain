@@ -16,6 +16,7 @@ from datetime import date, timedelta
 from decimal import Decimal, InvalidOperation
 
 from foodchain import app as store
+from foodchain.rag.validate import FORBIDDEN
 
 KIND_TITLES = {
     "raw_material_receipt": "Hammadde kabul kaydı",
@@ -306,8 +307,24 @@ def check_content(skel: dict, content: dict) -> list[str]:
     if table and not (isinstance(table.get("columns"), list) and isinstance(table.get("rows"), list)
                       and all(isinstance(r, list) for r in table["rows"])):
         errors.append("biçim: table")
+    strings_ok = all(isinstance(s.get("heading", ""), str) and all(isinstance(x, str) for x in s["paragraphs"])
+                     for s in sections) if not errors else False
+    if not errors and not strings_ok:
+        errors.append("biçim: bölüm başlığı/paragrafı metin değil")
+    if table and not errors and not all(isinstance(c, (str, int, float)) for row in [table["columns"], *table["rows"]] for c in row):
+        errors.append("biçim: tablo hücresi metin değil")
+    notes = content.get("notes", [])
+    if not isinstance(notes, list) or not all(isinstance(n, str) for n in notes):
+        errors.append("biçim: notes")
+    if not isinstance(content.get("signatory_role", ""), str):
+        errors.append("biçim: signatory_role")
     if errors:
         return errors
+    for text in _strings(content):
+        low = text.lower()
+        for word in FORBIDDEN:
+            if word in low:
+                errors.append(f"yasak ifade: {word} :: {text[:80]}")
     source = " ".join(_strings(skel))
     allowed = {_norm_number(n) for n in _NUMBER.findall(source)} | {str(i) for i in range(11)}
     for text in _strings(content):
