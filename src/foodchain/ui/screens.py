@@ -327,6 +327,8 @@ def document_screen(w: "KioskWindow", evidence_id: str, page_index: int = 0) -> 
     head.addWidget(label(th, doc.get("title", evidence_id), th.body if bands else th.title, bold=True), 1)
     status = w.data.integrity(evidence_id)
     tone = ("SHA-256 özeti eşleşiyor", "ok") if status == "matches_manifest" else ("Özet eşleşmiyor", "alert")
+    if bands:
+        tone = ("Belge metni SHA-256 ile doğrulandı", "ok") if status == "matches_manifest" else ("Metin özeti eşleşmiyor", "alert")
     head.addWidget(chip(th, tone[0], *TONE[tone[1]], size=th.caption), 0, Qt.AlignmentFlag.AlignTop)
     box.addLayout(head)
     if bands:

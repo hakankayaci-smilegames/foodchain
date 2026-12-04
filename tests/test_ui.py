@@ -220,3 +220,21 @@ def test_show_in_graph_returns_to_product_with_profile_lit(qapp):
         assert any(n.title == "Alerji profili" for n in views[0].nodes)
     finally:
         window.close()
+
+
+def test_more_node_lists_hidden_documents_too(qapp):
+    from foodchain.ui.main import KioskWindow
+    from foodchain.ui.star import StarNode
+
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    try:
+        window.open_code("FC-BIS-001-A")
+        before = window.stack.currentWidget()
+        evidence = window.passport["evidence"][0]["id"]
+        window.open_star_more([StarNode(f"doc:{evidence}", "Belge", "", "document", (), evidence)])
+        qapp.processEvents()
+        assert window.stack.currentWidget() is not before
+    finally:
+        window.close()

@@ -15,7 +15,9 @@ rsync -az --delete --exclude '*.pdf' data/docs li@192.168.0.195:foodchain/data/
 ```
 Sonra Pi masaüstündeki kısayolla aç; QR → yıldız graf, profil kartı, belge sayfaları denenmeli.
 
-**Bilinen sınırlar (yeni).** Q03'te GraphRAG aşırı temkinli (doğrulanmış temizliğe rağmen "bulaşma ihtimali"). Doğrulayıcı Türkçe çekimli kaynak sözcüklerini ("kaydı") tanımıyor. Kanıt satırlarında belge parçası başlıkları ham kod içerebiliyor ("LRV-HAT-2 … · 2026-11-06"). Belge içeriği değişirse kararların özeti değişir → `batch export/shard/import` yeniden çalıştırılmalı (yalnız eksik/eskimiş işler).
+**Dikkat:** `data/shelf-documents.json` Pi'ye kopyalanmazsa kararların özeti tutmaz ve kiosk sessizce yalnız kural motoru kartlarını gösterir.
+
+**Bilinen sınırlar (yeni).** Q03'te GraphRAG aşırı temkinli (doğrulanmış temizliğe rağmen "bulaşma ihtimali"). Doğrulayıcı Türkçe çekimli kaynak sözcüklerini ("kaydı") tanımıyor. Kanıt satırlarında belge parçası başlıkları ham kod içerebiliyor ("LRV-HAT-2 … · 2026-11-06"). Son incelemenin küçük bulguları kapatıldı (karar gösterilirken seviye yeniden denetleniyor, yıldız graf dokunuşları, her sayfa bandında sentetik ibare, eski sayfaların temizlenmesi, hatalı FOODCHAIN_TODAY). Belge içeriği değişirse kararların özeti değişir → `batch export/shard/import` yeniden çalıştırılmalı (yalnız eksik/eskimiş işler).
 
 **Sıradaki adımlar.** 1) Pi'ye kopyala ve dene (7" ekran dahil). 2) Gerçek raf ürünleriyle QR eşlemesi — değişen ürünler için belge + karar yeniden üretimi. 3) Küresel GraphRAG ("Raf geneli" ekranı). 4) Rapor: docs/11'deki tablo ve sınırlılıklar. 5) Otomatik başlatma; Tkinter kioskunu kaldırma.
 

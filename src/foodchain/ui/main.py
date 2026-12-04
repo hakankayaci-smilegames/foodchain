@@ -159,11 +159,15 @@ class KioskWindow(QMainWindow):
         elif node.id in ("risk", "profile") and self.selected_profile:
             self.show_verdict(self.selected_profile)
 
-    def open_star_more(self, nodes) -> None:
-        history = {n["id"] for n in self.passport["history"]}
-        ids = [n.node_ids[0] for n in nodes if n.node_ids and n.node_ids[0] in history]
-        if ids:
-            self.show_node_list(ids)
+    def open_star_more(self, nodes, page_index: int = 0, push: bool = True) -> None:
+        """Hidden star nodes as a list: steps of this lot's history and documents alike."""
+        items = [(n.title, n.subtitle or n.title, lambda n=n: self.open_star_node(n)) for n in nodes
+                 if n.evidence_id or (n.node_ids and n.node_ids[0] in {h["id"] for h in self.passport["history"]})]
+        if not items:
+            return
+        self._show(screens.list_screen(self, "Diğer kayıtlar", items, page_index,
+                                       lambda i: self.open_star_more(nodes, i, push=False)),
+                   lambda: self.open_star_more(nodes, page_index, push=False), push=push, depth=DEPTH["leaf"])
 
     def show_node(self, node_id: str) -> None:
         # Steps replace each other (prev/next); "back" from a step always returns to the journey.

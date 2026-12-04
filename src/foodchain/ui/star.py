@@ -114,8 +114,9 @@ def star_nodes(lot_id: str, profile: str | None = None, entry: dict | None = Non
     for other in sorted(lit_nodes - ancestors - {lot_id}):
         data = graph.nodes.get(other, {}) if other in graph else {}
         if data.get("type") == "finished_lot":
+            record = next((d.get("source_id") for _a, _b, d in graph.in_edges(other, data=True)), None)
             candidates.append(StarNode(other, "Aynı hatta", data.get("label", other).split("·")[0].strip(),
-                                       "production", (other,)))
+                                       "production", (other,), record))
     for doc in sorted({a["evidence_id"] for a in store.all_records("analyses")
                        if a.get("lot_id") == lot_id and a.get("evidence_id")}):
         lab = (store.one_record("evidence", doc) or {}).get("title", "")

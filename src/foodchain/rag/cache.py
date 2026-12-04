@@ -53,7 +53,11 @@ def lookup(lot_id: str, profile: str, cache: dict | None = None) -> dict | None:
     entry = (cache or load())["entries"].get(f"{lot_id}|{profile}")
     if not entry or not entry.get("valid"):
         return None
-    if build_packet(lot_id, profile).digest() != entry["digest"]:
+    packet = build_packet(lot_id, profile)
+    if packet.digest() != entry["digest"]:
+        return None
+    # decision entries (D27): shown only while they still agree with the rule engine
+    if "level" in entry and (entry["level"] != packet.verdict["level"] or not (entry.get("audit") or {}).get("agree")):
         return None
     return entry
 
