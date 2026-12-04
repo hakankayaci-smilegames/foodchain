@@ -133,3 +133,18 @@ Güncel uygulama/eksikler ve katalog üretici mimarisinin iş sırası [güncel 
 ### Geniş veri dilimi — 30 Kasım 2026
 
 `catalog_gen.py` deterministik katalog üreticisi ve `validate()` bütünlük denetimidir (benzersiz kimlik, referans çözümü, DAG, girdi tarihi ≤ ürün tarihi, sevk ≤ parti miktarı, tüketim ≤ hammadde miktarı, analiz değer/durum tutarlılığı, içerik SHA-256). `app.py` veri setini `FOODCHAIN_DATASET` ile seçer, seed'i tek işlemde yazar ve grafı seed başına bir kez kurup dondurur (`nx.freeze`); çağıranlar grafı değiştirmemelidir. Yeni uç: `GET /api/lots/{id}/analyses` (sonuçlar + parametre özeti; rapor yoksa `no_report`). `benchmark.py` seçili veri setinde senaryo doğrulaması ve süre/bellek raporu üretir. Kiosk kısayolları en fazla üç üründür; tarama ana yol olarak kalır.
+
+## Güncel modüller — 4 Aralık 2026
+
+| Modül | Görev |
+|---|---|
+| `foodchain.rag.batch` | Sağlayıcıdan bağımsız toplu üretim: `export` (iş dosyası) → alt ajan parçaları (`shard`) ya da `run --provider` → `import` (doğrulayıcı + kural motoru denetimi) |
+| `foodchain.rag.providers` | offline / OpenAI / Anthropic / Gemini; ortak `complete(system, user)`; `DECISION_PROMPT` |
+| `foodchain.docgen.skeleton` | Belge iskeleti: kayıt gerçekleri + deterministik ayrıntılar, kuruluş başına antet; içerik denetimi |
+| `foodchain.docgen.pdf` | PDF çizimi (reportlab, DejaVu) ve 150 dpi sayfa PNG'leri; Pi'de çalışmaz, çıktılar depoda |
+| `foodchain.clock` | Gösterim tarihi (`dataset.reference_date`, `FOODCHAIN_TODAY`) |
+| `foodchain.ui.star` | Yıldız ağ grafı: düğüm seçimi, `star_links` (akış / risk yolu), çizim |
+| `foodchain.ui.screens.PageReader` | Belge okuyucu (kaydırma, yakınlaştırma) — D28 |
+| `pi/` | Pi kurulum, başlatma (çökünce yeniden), durdurma betikleri |
+
+Kiosk ağsızdır: kararlar `data/answers/`, belge metinleri `data/shelf-documents.json`, sayfalar `data/docs/` içinden okunur.

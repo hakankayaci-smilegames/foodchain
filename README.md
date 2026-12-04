@@ -2,9 +2,9 @@
 
 Market rafındaki ürünün QR'ı okutulunca tarladan rafa özgeçmişini bilgi grafında izleyen, **GraphRAG + kural motoru** ile kullanıcının profiline (Çölyak, alerji, helal, diyabet) göre kanıtlı yorum üreten ve belgelerin değişmediğini blockchain özetleriyle doğrulayabilen **TÜBİTAK 2204-A** prototipi.
 
-Durum (**3 Aralık 2026**): Raspberry Pi 3B üzerinde çalışan PyQt6 dokunmatik kiosk; 16 ürünlük raf veri seti ve A4 QR sayfası; analiz motoru ve Kanıt Yeterlilik Endeksi; GraphRAG paketi ve değerlendirme düzeneği. **LLM henüz bağlı değil** (sağlayıcı ve anahtar bekleniyor). Bütün ürün geçmişi, belge ve sertifikalar sentetiktir; marka adları hayalîdir.
+Durum (**4 Aralık 2026**): PyQt6 dokunmatik kiosk (Raspberry Pi 3B); 16 ürünlük raf veri seti; **GraphRAG kararları** (128 karar, API'siz bir kez üretildi, kural motoruyla denetlendi); 83 gerçekçi sentetik belge ve belge okuyucu; QR sonrası **risk yollarını gösteren ağ grafı**; A/B/C değerlendirmesinde GraphRAG 15/16 (aynı hat sorularında 4/4). Bütün ürün geçmişi, belge ve sertifikalar sentetiktir; marka adları hayalîdir.
 
-**Yarın buradan devam:** [Güncel durum ve devir notu](docs/09-guncel-durum-ve-sonraki-asama.md) · [GraphRAG mimarisi](docs/11-graphrag-mimarisi.md)
+**Yarın buradan devam:** [Güncel durum ve devir notu](docs/09-guncel-durum-ve-sonraki-asama.md) (§0) · [GraphRAG mimarisi](docs/11-graphrag-mimarisi.md) · [Sunum tablosu](docs/12-sunum-urun-senaryolari.md)
 
 Hızlı başlangıç:
 

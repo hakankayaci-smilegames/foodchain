@@ -2,17 +2,50 @@
 
 Güncelleme: **4 Aralık 2026** (önce §0'ı okuyun; §1–8 3 Aralık devridir ve hâlâ geçerlidir). Bu belge yarın çalışmaya buradan devam edilsin diye yazıldı: proje ne, ne yapıldı, hangi kararlar alındı, mimari nasıl, sırada ne var. Ayrıntılı kararlar [05](05-kararlar-ve-calisma-duzeni.md), GraphRAG [11](11-graphrag-mimarisi.md), değişiklikler [CHANGELOG](../CHANGELOG.md) içindedir. Eski (30 Kasım) durum notunun tamamı git geçmişindedir (`5f34fa1`).
 
-## 0. 4 Aralık devri (en güncel)
+## 0. 4 Aralık gün sonu devri (en güncel — önce bunu okuyun)
 
-**Yapılanlar (D27).** Kioskta profil kararını artık GraphRAG veriyor: 128 karar (16 parti × 8 profil) Claude Opus 5.5 alt ajanlarıyla API'siz, bir kez üretildi ve kural motoruyla denetlendi (128/128 aynı seviye). 83 sentetik belge gerçekçi metin + PDF + kiosk PNG'si oldu. Ürün ekranında referans görseldeki yıldız graf var; profil kartındaki "Grafta göster" kanıtları grafta yakıyor. A/B/C: seviye doğruluğu 13/16, 13/16, **15/16**; aynı hat soruları 1/4, 1/4, **4/4** (docs/11). Tasarım ve plan: `docs/superpowers/specs/2026-12-04-…`, `docs/superpowers/plans/2026-12-04-…`.
+§1–8 3 Aralık devridir; mimari ve eski kararlar için hâlâ geçerlidir. Bugünkü değişiklikler aşağıda.
 
-**Pi kurulumu (önerilen, 4 Aralık).** Depoyu Pi masaüstüne klonlayıp `bash foodchain/pi/install.sh` çalıştırın; ayrıntı README "Raspberry Pi'ye sıfırdan kurulum". Eski `~/foodchain` kopyası ve elle yapılan kısayol artık gerekmez. **Pi'de henüz denenmedi.**
+### Bugün yapılanlar
+| Konu | Durum | Nerede |
+|---|---|---|
+| **GraphRAG karar verir, kural motoru denetler (D27)** | 128 karar (16 parti × 8 profil), API'siz Claude Opus 5.5 alt ajanlarıyla bir kez üretildi; 128/128 kural motoruyla aynı seviye | `foodchain.rag.batch`, `data/answers/`, `data/batch/decisions-v1*/` |
+| **Gerçekçi belgeler** | 83 belge: sabit iskelet (kayıt gerçekleri + kodla üretilen ayrıntılar) → LLM metni → PDF + 150 dpi sayfa PNG; her sayfada "SENTETİK ÖRNEK BELGE" | `foodchain.docgen`, `data/shelf-documents.json`, `data/docs/` (depoda) |
+| **Belge okuyucu (D28)** | Tam A4 sayfa, sürükleyerek kaydırma, çift dokunuş / −/+ ile 1–3× yakınlaştırma; tek kayan ekran | `ui.screens.PageReader` |
+| **Yıldız graf → ağ** | Referans görseldeki 3×3 düzen; QR'dan hemen sonra en önemli 1–2 sağlık riski kırmızı düğüm; düğümler birbirine bağlı: mavi = üretim akışı, kırmızı kesik = risk yolu (risk → aynı hattaki ürün → hat / temizlik kaydı); profil kartındaki "Grafta göster" kanıtları yakar | `ui.star` |
+| **A/B/C değerlendirmesi** | Seviye doğruluğu: yalnız LLM 13/16, klasik RAG 13/16, **GraphRAG 15/16**; aynı hat soruları 1/4, 1/4, **4/4** | docs/11, `data/eval/results-eval-v1.json` |
+| **Sabit gösterim tarihi** | `dataset.reference_date` = 2026-12-03 (`FOODCHAIN_TODAY` ile değişir) | `foodchain.clock` |
+| **Pi kurulum betikleri** | `pi/install.sh` (paketler, masaüstü kısayolu, açılışta otomatik başlatma), `pi/kiosk.sh` (çökünce yeniden açar), `pi/stop.sh` | README "Raspberry Pi'ye sıfırdan kurulum" |
+| **Sunum tablosu** | Hangi ürün hangi durumu gösterir (tam/eksik kanıt, süresi dolmuş/kapsam dışı/yok belge, glutensiz beyanı) + 3–4 dk akış; yazdırıldı | docs/12 |
+| Gemini sağlayıcısı | Yazıldı; ücretsiz katman yetersiz (günde 20 istek, sık 503) | `rag.providers.GeminiProvider` |
+| Son inceleme | Bağımsız inceleme; önemli bulgular (başlıkta yasak ifade, bozuk çıktıda çökme, belge biçim/ifade denetimi) ve küçük bulgular kapatıldı | git geçmişi |
 
-**Dikkat:** `data/shelf-documents.json` Pi'ye kopyalanmazsa kararların özeti tutmaz ve kiosk sessizce yalnız kural motoru kartlarını gösterir.
+Testler: `uv run pytest -q` → 90 geçti, 1 atlandı (`FOODCHAIN_DATASET` ortam değişkeni **ayarlı değilken** çalıştırın). `ui.crawl` 16 raf partisinde 0 hata.
 
-**Bilinen sınırlar (yeni).** Q03'te GraphRAG aşırı temkinli (doğrulanmış temizliğe rağmen "bulaşma ihtimali"). Doğrulayıcı Türkçe çekimli kaynak sözcüklerini ("kaydı") tanımıyor. Kanıt satırlarında belge parçası başlıkları ham kod içerebiliyor ("LRV-HAT-2 … · 2026-11-06"). Son incelemenin küçük bulguları kapatıldı (karar gösterilirken seviye yeniden denetleniyor, yıldız graf dokunuşları, her sayfa bandında sentetik ibare, eski sayfaların temizlenmesi, hatalı FOODCHAIN_TODAY). Belge içeriği değişirse kararların özeti değişir → `batch export/shard/import` yeniden çalıştırılmalı (yalnız eksik/eskimiş işler).
+### Pi'de yapılacak (Pi'de henüz denenmedi)
+```bash
+git config --global credential.helper store          # bir kez; token ~/.git-credentials'a düz metin kaydedilir
+cd ~/Desktop && git clone https://github.com/hakankayaci-smilegames/foodchain.git   # depo özel: kullanıcı adı + token
+bash foodchain/pi/install.sh                          # sonunda "128 / 128 GraphRAG kararı güncel" görülmeli
+```
+Güncelleme: `cd ~/Desktop/foodchain && git pull`, sonra masaüstündeki **FoodChain Kiosk**. Kapatma: `~/Desktop/foodchain/pi/stop.sh`. Kayıt: `~/.cache/foodchain-kiosk.log`. Okul ağı GitHub'ı engelleyebilir → hotspot. Pi düşük voltajda (`0x50005`); kullanıcı mevcut adaptörle devam kararı verdi.
 
-**Sıradaki adımlar.** 1) Pi'ye kopyala ve dene (7" ekran dahil). 2) Gerçek raf ürünleriyle QR eşlemesi — değişen ürünler için belge + karar yeniden üretimi. 3) Küresel GraphRAG ("Raf geneli" ekranı). 4) Rapor: docs/11'deki tablo ve sınırlılıklar. 5) Otomatik başlatma; Tkinter kioskunu kaldırma.
+Denenecekler: QR → yıldız ağ, kırmızı risk yolları, profil kartı → "Grafta göster", belge okuyucuda sürükleme ve çift dokunuş (7" dokunmatik), otomatik başlatma ve `stop.sh`. "128/128" çıkmazsa `data/shelf-documents.json` eksik ya da veritabanı eski demektir.
+
+### Bilinen sınırlar
+- GraphRAG Q03'te aşırı temkinli (doğrulanmış temizliğe rağmen "bulaşma ihtimali"); doğrulayıcı çekimli Türkçe kaynak sözcüklerini ("kaydı") tanımıyor (docs/11).
+- Kanıt satırlarında belge parçası başlıkları ham kod içerebiliyor ("LRV-HAT-2 … · 2026-11-06").
+- "Doğrulanmış temizlik" senaryosu hiçbir üründe kioskta görünmüyor (docs/12'de not).
+- Varsayılan yıldız görünümde risk kaynakları öne alındığı için market ve bazı hammaddeler "+N" içinde.
+- Veri, belge veya ürün değişirse kararların özeti eskir → `python -m foodchain.rag.batch export/shard/import` ile yalnız eksik işler yeniden üretilir; belgeler değişirse önce belgeler, sonra kararlar, sonra `python -m foodchain.docgen.pdf`.
+- İki parmakla yakınlaştırma yok (Pi dokunmatikte doğrulanmadığı için).
+
+### Sıradaki adımlar (öncelik)
+1. Pi'ye kurulum ve 7" ekranda deneme (yukarıdaki liste).
+2. Rafa konacak gerçek ürünlerle QR eşlemesi; değişen ürünler için belge + karar yeniden üretimi.
+3. Rapor taslağı: yöntem (graf, GraphRAG, toplu üretim, kural motoru denetimi), bulgular (docs/11 tablosu), sınırlılıklar, etik (sentetik veri, "güvenli" demeyen tasarım).
+4. Küresel GraphRAG ("Raf geneli" ekranı).
+5. Temizlik: eski Tkinter kioskunu (`foodchain/kiosk.py`) kaldırma; docs/02'yi sadeleştirme.
 
 ## 1. Proje bir cümlede
 
