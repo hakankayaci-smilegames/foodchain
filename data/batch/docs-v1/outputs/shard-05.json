@@ -1,0 +1,366 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-HLL-YOG-001": {
+      "title": "Helal Uygunluk Belgesi · MZN-H-26-1333",
+      "sections": [
+        {
+          "heading": "Belgeyi Düzenleyen Kuruluş ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu helal uygunluk belgesi, İstasyon Caddesi No:44, Merkez/Bolu adresinde bulunan Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1333 numarası ile 1 Mart 2026 tarihinde düzenlenmiştir. Kuruluş iletişim telefonu: 0 (273) 634 63 96. Sicil No: HS-8214.",
+            "Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)."
+          ]
+        },
+        {
+          "heading": "Belge Kapsamı",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiş olup Yelmira Süzme Yoğurt ürününü kapsar.",
+            "Kapsam dahilindeki tesis: Yelmira · Bolu Süt İşleme Tesisi."
+          ]
+        },
+        {
+          "heading": "Denetim Bilgileri ve Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Son denetim 15 Eylül 2026 tarihinde yapılmış olup denetim sonucu “uygun” olarak kaydedilmiştir. Denetim ekibi 4 kişiden oluşmakta, denetim süresi 2 gün olarak kayıtlıdır.",
+            "Kayıtlı kritik kontrol noktası: Jelatin ve nişasta kullanılmıyor."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Belge No", "MZN-H-26-1333"],
+          ["Düzenleyen kuruluş", "Mizan Helal Belgelendirme A.Ş."],
+          ["Kapsanan ürün", "Yelmira Süzme Yoğurt"],
+          ["Tesis", "Yelmira · Bolu Süt İşleme Tesisi"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Kritik kontrol noktası", "Jelatin ve nişasta kullanılmıyor"],
+          ["Dayanak", "OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf)"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Dayanak olarak gösterilen standart atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HM-AYCICE--01": {
+      "title": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE--01",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Organize Sanayi Bölgesi 3. Cadde No:60, Mengen/Bolu adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-2722 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (379) 794 65 87."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE--01. Kayıtlı miktar: 1200 kg.",
+            "Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 14 URD 8871 plakalı araçla 25 Ekim 2026 tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-AYCICE--01"],
+          ["Hammadde", "Ayçiçek yağı"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "25 Ekim 2026"],
+          ["Geliş saati", "10:30"],
+          ["Araç plakası", "14 URD 8871"],
+          ["Ürün sıcaklığı", "16 °C"],
+          ["Nem", "%12,2"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo A-4"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-AYCICE-KMB": {
+      "title": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE-KMB",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, İstasyon Caddesi No:26, Gebze/Kocaeli adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-3713 belge numarası ile 29 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (398) 792 16 96."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE-KMB. Kayıtlı miktar: 1200 kg.",
+            "Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 41 HAZ 7239 plakalı araçla 29 Ekim 2026 tarihinde saat 08:10'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 13 °C, nem %9,5 olarak kaydedilmiştir. Ambalaj: 1000 kg big-bag. Parti Depo A-3 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-AYCICE-KMB"],
+          ["Hammadde", "Ayçiçek yağı"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "29 Ekim 2026"],
+          ["Geliş saati", "08:10"],
+          ["Araç plakası", "41 HAZ 7239"],
+          ["Ürün sıcaklığı", "13 °C"],
+          ["Nem", "%9,5"],
+          ["Ambalaj", "1000 kg big-bag"],
+          ["Depo yeri", "Depo A-3"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-CIGSUT-YLM": {
+      "title": "Hammadde Kabul Kaydı · Çiğ inek sütü · HM-CIGSUT-YLM",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Lojistik Merkezi 2. Blok No:91, Merkez/Bolu adresindeki Dereköy Süt Çiftliği tarafından DER-HK-2026-7255 belge numarası ile 5 Kasım 2026 tarihinde düzenlenmiştir. İletişim: 0 (485) 260 59 92."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Çiğ inek sütü. Parti numarası: HM-CIGSUT-YLM. Kayıtlı miktar: 1200 kg.",
+            "Parti, Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmıştır. İşleyen tesis bilgisi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 14 GS 4358 plakalı araçla 5 Kasım 2026 tarihinde saat 12:45'te tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 13 °C, nem %10,2 olarak kaydedilmiştir. Ambalaj: 50 kg jüt çuval. Parti Depo B-2 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-CIGSUT-YLM"],
+          ["Hammadde", "Çiğ inek sütü"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "5 Kasım 2026"],
+          ["Geliş saati", "12:45"],
+          ["Araç plakası", "14 GS 4358"],
+          ["Ürün sıcaklığı", "13 °C"],
+          ["Nem", "%10,2"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo B-2"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak bilgisi parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-FINDIK-LRV": {
+      "title": "Hammadde Kabul Kaydı · Fındık · HM-FINDIK-LRV",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Lojistik Merkezi 2. Blok No:72, Merkez/Giresun adresindeki Pelinova Fındık Kırma ve Kavurma tarafından PEL-HK-2026-6558 belge numarası ile 16 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (303) 848 83 40."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Fındık. Parti numarası: HM-FINDIK-LRV. Kayıtlı miktar: 1200 kg.",
+            "Parti, Karadere Birliği · Giresun Bulancak fındık bahçesi kaynağından alınmış ve Pelinova · Giresun Kırma ve Kavurma Tesisi tarafından işlenmiştir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 28 KTN 6828 plakalı araçla 16 Ekim 2026 tarihinde saat 09:00'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 22 °C, nem %10,6 olarak kaydedilmiştir. Ambalaj: 50 kg jüt çuval. Parti Depo D-6 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-FINDIK-LRV"],
+          ["Hammadde", "Fındık"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "16 Ekim 2026"],
+          ["Geliş saati", "09:00"],
+          ["Araç plakası", "28 KTN 6828"],
+          ["Ürün sıcaklığı", "22 °C"],
+          ["Nem", "%10,6"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo D-6"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-KAKAO-LRV": {
+      "title": "Hammadde Kabul Kaydı · Kakao · HM-KAKAO-LRV",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, İstasyon Caddesi No:41, Akdeniz/Mersin adresindeki Tavrisa Kakao İşleme tarafından TAV-HK-2026-5848 belge numarası ile 21 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (254) 524 92 13."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Kakao. Parti numarası: HM-KAKAO-LRV. Kayıtlı miktar: 1200 kg.",
+            "Parti, Abrem Kooperatifi · Gana Ashanti kakao bahçesi kaynağından alınmış ve Tavrisa · Mersin Kakao İşleme Tesisi tarafından işlenmiştir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 33 VJJ 3084 plakalı araçla 21 Ekim 2026 tarihinde saat 12:40'ta tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 22 °C, nem %12,8 olarak kaydedilmiştir. Ambalaj: 1000 kg big-bag. Parti Depo D-6 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-KAKAO-LRV"],
+          ["Hammadde", "Kakao"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "21 Ekim 2026"],
+          ["Geliş saati", "12:40"],
+          ["Araç plakası", "33 VJJ 3084"],
+          ["Ürün sıcaklığı", "22 °C"],
+          ["Nem", "%12,8"],
+          ["Ambalaj", "1000 kg big-bag"],
+          ["Depo yeri", "Depo D-6"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-MISIR-KMB": {
+      "title": "Hammadde Kabul Kaydı · Mısır unu · HM-MISIR-KMB",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Sanayi Mahallesi Değirmen Sokak No:35, Ceyhan/Adana adresindeki Çukurtan Mısır İşleme tarafından ÇUK-HK-2026-2776 belge numarası ile 31 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (344) 439 99 13."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Mısır unu. Parti numarası: HM-MISIR-KMB. Kayıtlı miktar: 1200 kg.",
+            "Parti, Ovacık İşletmesi · Adana mısır tarlası A-3 kaynağından alınmış ve Çukurtan · Ceyhan Mısır İşleme Tesisi tarafından işlenmiştir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 01 DJ 494 plakalı araçla 31 Ekim 2026 tarihinde saat 14:45'te tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 12 °C, nem %9,5 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo C-6 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-MISIR-KMB"],
+          ["Hammadde", "Mısır unu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "31 Ekim 2026"],
+          ["Geliş saati", "14:45"],
+          ["Araç plakası", "01 DJ 494"],
+          ["Ürün sıcaklığı", "12 °C"],
+          ["Nem", "%9,5"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo C-6"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-PATATE-KMB": {
+      "title": "Hammadde Kabul Kaydı · Patates · HM-PATATE-KMB",
+      "sections": [
+        {
+          "heading": "Kayıt ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Lojistik Merkezi 2. Blok No:63, Mengen/Bolu adresindeki Kızılca Tarım Kooperatifi tarafından KIZ-HK-2026-9002 belge numarası ile 29 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (254) 218 70 40."
+          ]
+        },
+        {
+          "heading": "Hammadde ve Parti Bilgileri",
+          "paragraphs": [
+            "Kabul edilen hammadde: Patates. Parti numarası: HM-PATATE-KMB. Kayıtlı miktar: 1200 kg.",
+            "Parti, Kızılca Kooperatifi · Niğde patates tarlası N-7 kaynağından alınmıştır. İşleyen tesis bilgisi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Teslim Alma ve Kabul Kontrolleri",
+          "paragraphs": [
+            "Parti, 14 JFH 5178 plakalı araçla 29 Ekim 2026 tarihinde saat 14:40'ta tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+            "Kabulde ürün sıcaklığı 21 °C, nem %11,8 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo B-1 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kontrol kalemi", "Kayıt"],
+        "rows": [
+          ["Parti No", "HM-PATATE-KMB"],
+          ["Hammadde", "Patates"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "29 Ekim 2026"],
+          ["Geliş saati", "14:40"],
+          ["Araç plakası", "14 JFH 5178"],
+          ["Ürün sıcaklığı", "21 °C"],
+          ["Nem", "%11,8"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo B-1"]
+        ]
+      },
+      "notes": [
+        "Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır.",
+        "Kaynak bilgisi parti kaydından olduğu gibi aktarılmıştır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    }
+  }
+}

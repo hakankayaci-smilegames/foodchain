@@ -1,0 +1,152 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-TMZ-YLM-HAT-2-01": {
+      "title": "YLM-HAT-2 Hat Geçiş Temizliği Kaydı · 27 Kasım 2026",
+      "sections": [
+        {
+          "heading": "Belge ve Hat Bilgileri",
+          "paragraphs": [
+            "Bu kayıt, Yelmira Süt ve Süt Ürünleri A.Ş. (Organize Sanayi Bölgesi 3. Cadde No:54, Selçuklu/Konya; Tel: 0 (308) 853 80 62) tarafından YEL-TM-2026-1236 belge numarasıyla düzenlenmiştir.",
+            "Temizlik, 27 Kasım 2026 tarihinde YLM-HAT-2 hattında (Yelmira · Yoğurt ve peynir hattı) uygulanmıştır."
+          ]
+        },
+        {
+          "heading": "Parti Geçişi",
+          "paragraphs": [
+            "Hat geçiş temizliği, PNR-001-A partisinin (Yelmira Klasik Beyaz · parti A) üretiminden sonra ve YOG-001-A partisinin (Yelmira Süzme Yoğurt · parti A) üretiminden önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Hatta alerjen temizliği yapılmıştır. Temizlik işlemi saat 15:10'da başlamış ve 45 dakika sürmüştür.",
+            "Temizlikte Kleros AF-2 alkali köpük deterjanı kullanılmış, su sıcaklığı 59 °C olarak kaydedilmiş ve 2 durulama uygulanmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Alerjen temizliği protein yüzey testi (swab) ile doğrulanmıştır.",
+            "Kontrol, Vardiya kalite sorumlusu tarafından gerçekleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıtlı Değer"],
+        "rows": [
+          ["Hat", "YLM-HAT-2 · Yelmira · Yoğurt ve peynir hattı"],
+          ["Tarih", "27 Kasım 2026"],
+          ["Önceki parti / ürün", "PNR-001-A · Yelmira Klasik Beyaz · parti A"],
+          ["Sonraki parti / ürün", "YOG-001-A · Yelmira Süzme Yoğurt · parti A"],
+          ["Başlangıç saati", "15:10"],
+          ["Süre", "45 dk"],
+          ["Deterjan", "Kleros AF-2 alkali köpük deterjanı"],
+          ["Su sıcaklığı", "59 °C"],
+          ["Durulama sayısı", "2"],
+          ["Alerjen doğrulaması", "Protein yüzey testiyle doğrulandı"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıt olarak işaretlenmiştir.",
+        "Kayıt, hat geçiş temizliği uygulamasının belgelenmesi amacıyla düzenlenmiştir."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    },
+    "EV-UN-01": {
+      "title": "UN-01 Hammadde Kabul ve Öğütme Kaydı",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Bu kayıt, Tanevra Değirmencilik A.Ş. (İstasyon Caddesi No:21, Karatay/Konya; Tel: 0 (448) 973 57 32) tarafından TAN-HK-2026-1449 belge numarasıyla düzenlenmiştir.",
+            "Belge tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Hammadde Kaynağı ve Kabul",
+          "paragraphs": [
+            "Hasvera Tarım Kooperatifi Konya HV-42 parselinden gelen buğday, Tanevra · Karatay Öğütme Tesisi tarafından kabul edilmiştir. Kaynak bilgisi: Hasvera Kooperatifi · Konya buğday parseli HV-42.",
+            "Sevkiyat 42 BHN 5451 plakalı araçla saat 13:30'da tesise ulaşmıştır. Kabulde ürün sıcaklığı 19 °C, nem %9,6 olarak kaydedilmiştir. Ambalaj bilgisi 25 kg kraft torba, depo yeri Depo C-9 olarak belirtilmiştir.",
+            "Teslim alma işlemi Hammadde kabul sorumlusu tarafından yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Öğütme ve Parti İlişkilendirmesi",
+          "paragraphs": [
+            "Kabul edilen buğday, Tanevra · Karatay Öğütme Tesisi'nde UN-01 buğday unu partisiyle (Buğday unu partisi UN-01) ilişkilendirilmiştir.",
+            "Bu belge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıtlı Değer"],
+        "rows": [
+          ["Parti", "UN-01"],
+          ["Hammadde", "Buğday unu partisi UN-01"],
+          ["Kaynak", "Hasvera Kooperatifi · Konya buğday parseli HV-42"],
+          ["İşleyen tesis", "Tanevra · Karatay Öğütme Tesisi"],
+          ["Araç plakası", "42 BHN 5451"],
+          ["Geliş saati", "13:30"],
+          ["Ürün sıcaklığı", "19 °C"],
+          ["Nem", "%9,6"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo C-9"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıt olarak işaretlenmiştir.",
+        "Bu belge laboratuvar analiz raporu veya uygunluk onayı yerine geçmez."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-YOG-001-A": {
+      "title": "Yelmira Süzme Yoğurt · YOG-001-A Üretim Kaydı",
+      "sections": [
+        {
+          "heading": "Belge ve Ürün Bilgileri",
+          "paragraphs": [
+            "Bu kayıt, Yelmira Süt ve Süt Ürünleri A.Ş. (Lojistik Merkezi 2. Blok No:51, Merkez/Bolu; Tel: 0 (430) 273 78 35) tarafından 27 Kasım 2026 tarihinde YEL-UK-2026-6495 belge numarasıyla düzenlenmiştir.",
+            "Üretilen ürün Yelmira Süzme Yoğurt (Süzme inek yoğurdu) olup bitmiş parti numarası YOG-001-A, tesis parti kodu YLM-001-261127-A'dır. Üretim tarihi 27 Kasım 2026, son tüketim tarihi 18 Aralık 2026'dır.",
+            "Üretim miktarı 3000 kap olup birim başına gramaj 750 g'dır."
+          ]
+        },
+        {
+          "heading": "Üretim Yeri ve Akışı",
+          "paragraphs": [
+            "Üretim, Yelmira · Bolu Süt İşleme Tesisi'nde Yelmira · Yoğurt ve peynir hattı üzerinde 1. vardiyada gerçekleştirilmiştir. Üretim saat 06:45'te başlamış, 15:30'da tamamlanmıştır.",
+            "Hat hızı dakikada 97 paket, operatör sayısı 3 olarak kaydedilmiştir. Üretim süresince metal dedektör kontrol sayısı 8, gramaj kontrolü için alınan numune sayısı 31'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler, İçindekiler ve Alerjen Beyanı",
+          "paragraphs": [
+            "İzlenen girdiler: Çiğ inek sütü partisi HM-CIGSUT-YLM ve Süt tozu partisi HM-SUTTOZ-YLM.",
+            "Etiket içerik beyanı: pastörize inek sütü, süt tozu, yoğurt kültürü.",
+            "Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdiler: Süt tozu, Çiğ inek sütü."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıtlı Değer"],
+        "rows": [
+          ["Ürün", "Yelmira Süzme Yoğurt (Süzme inek yoğurdu)"],
+          ["Bitmiş parti", "YOG-001-A"],
+          ["Tesis parti kodu", "YLM-001-261127-A"],
+          ["Üretim tarihi", "27 Kasım 2026"],
+          ["Son tüketim tarihi", "18 Aralık 2026"],
+          ["Miktar", "3000 kap · birim başına 750 g"],
+          ["Tesis / hat", "Yelmira · Bolu Süt İşleme Tesisi / Yelmira · Yoğurt ve peynir hattı"],
+          ["Vardiya ve saat", "1. vardiya · 06:45–15:30"],
+          ["İzlenen girdiler", "HM-CIGSUT-YLM (Çiğ inek sütü), HM-SUTTOZ-YLM (Süt tozu)"],
+          ["Alerjen beyanı", "Süt"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıt olarak işaretlenmiştir.",
+        "Girdi izlenebilirliği HM-CIGSUT-YLM ve HM-SUTTOZ-YLM parti kayıtları üzerinden sağlanmaktadır."
+      ],
+      "signatory_role": "Üretim sorumlusu"
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-BIS-005-A": {
+      "title": "Üretim Kaydı – Mivora Yulaflı / Parti BIS-005-A",
+      "sections": [
+        {
+          "heading": "Kayıt ve üretim bilgileri",
+          "paragraphs": [
+            "Belge No: VEL-UK-2026-6615. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:69, Selçuklu/Konya, Tel: 0 (451) 859 34 79. Kayıt tarihi: 17 Kasım 2026.",
+            "Velnora · Selçuklu Atıştırmalık Tesisi'nde 17 Kasım 2026 tarihinde Velnora · Bisküvi hattı 1 üzerinde Mivora Yulaflı (Yulaflı tam buğday bisküvisi) üretilmiştir. Üretim 3. vardiyada, 08:15 ile 17:15 saatleri arasında gerçekleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti, miktar ve hat kontrolleri",
+          "paragraphs": [
+            "Bitmiş ürün partisi BIS-005-A, tesis parti kodu -01-005-261117-A olarak kayıt altına alınmıştır. Üretilen miktar 3000 paket olup birim başına ambalaj ağırlığı 150 g'dır. Son tüketim tarihi 14 Ağustos 2027 olarak belirlenmiştir.",
+            "Hat hızı 100 paket/dk olarak kaydedilmiştir. Üretimde görev alan operatör sayısı 4'tür. Metal dedektör kontrol sayısı 6, gramaj kontrol numune sayısı 26 olarak kaydedilmiştir; kontrol sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Girdiler, içerik ve alerjen beyanları",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Yulaf ezmesi partisi HM-YULAF--01, Buğday unu partisi HM-UN--01, Süt tozu partisi HM-SUTTOZ--01. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu, Yulaf ezmesi.",
+            "Etiket içerik beyanı: yulaf ezmesi (%22), tam buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz.",
+            "Alerjen beyanı: gluten, süt içerir. Önlem beyanı: eser miktarda fındık içerebilir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt değeri"],
+        "rows": [
+          ["Ürün", "Mivora Yulaflı (Yulaflı tam buğday bisküvisi)"],
+          ["Parti", "BIS-005-A"],
+          ["Tesis parti kodu", "-01-005-261117-A"],
+          ["Üretim tarihi", "17 Kasım 2026"],
+          ["Son tüketim tarihi", "14 Ağustos 2027"],
+          ["Miktar", "3000 paket, birim başına 150 g"],
+          ["Hat / vardiya", "Velnora · Bisküvi hattı 1 / 3. vardiya (08:15–17:15)"],
+          ["İzlenen girdiler", "HM-YULAF--01, HM-UN--01, HM-SUTTOZ--01"],
+          ["Alerjen beyanı", "gluten, süt"],
+          ["Önlem beyanı", "eser miktarda fındık içerebilir"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir üretim kaydıdır.",
+        "Tablodaki değerler üretim kaydındaki gerçeklerden aynen aktarılmıştır."
+      ],
+      "signatory_role": "Üretim Şefi"
+    },
+    "EV-CIK-001-A": {
+      "title": "Üretim Kaydı – Nobira Sütlü Tablet / Parti CIK-001-A",
+      "sections": [
+        {
+          "heading": "Kayıt ve üretim bilgileri",
+          "paragraphs": [
+            "Belge No: LOR-UK-2026-5646. Düzenleyen: Lorvena Gıda Sanayi A.Ş. (üretici), Lojistik Merkezi 2. Blok No:51, Gebze/Kocaeli, Tel: 0 (364) 513 46 43. Kayıt tarihi: 6 Kasım 2026.",
+            "Lorvena · Gebze Bisküvi ve Çikolata Tesisi'nde 6 Kasım 2026 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde Nobira Sütlü Tablet (Sütlü çikolata) üretilmiştir. Üretim 3. vardiyada, 08:10 ile 15:50 saatleri arasında gerçekleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti, miktar ve hat kontrolleri",
+          "paragraphs": [
+            "Bitmiş ürün partisi CIK-001-A, tesis parti kodu LRV-001-261106-A olarak kayıt altına alınmıştır. Üretilen miktar 3000 paket olup birim başına ambalaj ağırlığı 80 g'dır. Son tüketim tarihi 1 Kasım 2027 olarak belirlenmiştir.",
+            "Hat hızı 55 paket/dk olarak kaydedilmiştir. Üretimde görev alan operatör sayısı 3'tür. Metal dedektör kontrol sayısı 10, gramaj kontrol numune sayısı 24 olarak kaydedilmiştir; kontrol sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Girdiler, içerik ve alerjen beyanları",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Şeker partisi HM-SEKER-LRV, Kakao partisi HM-KAKAO-LRV, Süt tozu partisi HM-SUTTOZ-LRV. Alerjen içeren izlenen girdiler: Süt tozu.",
+            "Etiket içerik beyanı: şeker, kakao yağı, süt tozu (%18), kakao kitlesi, peynir altı suyu tozu, emülgatör (soya lesitini), aroma verici (vanilin).",
+            "Alerjen beyanı: süt, soya içerir. Önlem beyanı: eser miktarda fındık, gluten içerebilir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt değeri"],
+        "rows": [
+          ["Ürün", "Nobira Sütlü Tablet (Sütlü çikolata)"],
+          ["Parti", "CIK-001-A"],
+          ["Tesis parti kodu", "LRV-001-261106-A"],
+          ["Üretim tarihi", "6 Kasım 2026"],
+          ["Son tüketim tarihi", "1 Kasım 2027"],
+          ["Miktar", "3000 paket, birim başına 80 g"],
+          ["Hat / vardiya", "Lorvena · Gofret ve çikolata hattı 2 / 3. vardiya (08:10–15:50)"],
+          ["İzlenen girdiler", "HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV"],
+          ["Alerjen beyanı", "süt, soya"],
+          ["Önlem beyanı", "eser miktarda fındık, gluten içerebilir"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir üretim kaydıdır.",
+        "Tablodaki değerler üretim kaydındaki gerçeklerden aynen aktarılmıştır."
+      ],
+      "signatory_role": "Üretim Şefi"
+    },
+    "EV-CPS-001-A": {
+      "title": "Üretim Kaydı – Kumbel Klasik Tuzlu / Parti CPS-001-A",
+      "sections": [
+        {
+          "heading": "Kayıt ve üretim bilgileri",
+          "paragraphs": [
+            "Belge No: KUM-UK-2026-8743. Düzenleyen: Kumbel Atıştırmalık Ürünleri A.Ş. (üretici), Organize Sanayi Bölgesi 3. Cadde No:70, Gebze/Kocaeli, Tel: 0 (403) 891 78 69. Kayıt tarihi: 18 Kasım 2026.",
+            "Kumbel · Niğde Cips Tesisi'nde 18 Kasım 2026 tarihinde Kumbel · Patates cipsi hattı üzerinde Kumbel Klasik Tuzlu (Tuzlu patates cipsi) üretilmiştir. Üretim 2. vardiyada, 09:10 ile 16:20 saatleri arasında gerçekleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti, miktar ve hat kontrolleri",
+          "paragraphs": [
+            "Bitmiş ürün partisi CPS-001-A, tesis parti kodu KMB-001-261118-A olarak kayıt altına alınmıştır. Üretilen miktar 3000 paket olup birim başına ambalaj ağırlığı 110 g'dır. Son tüketim tarihi 17 Mayıs 2027 olarak belirlenmiştir.",
+            "Hat hızı 109 paket/dk olarak kaydedilmiştir. Üretimde görev alan operatör sayısı 4'tür. Metal dedektör kontrol sayısı 11, gramaj kontrol numune sayısı 34 olarak kaydedilmiştir; kontrol sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Girdiler, içerik ve alerjen beyanları",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Patates partisi HM-PATATE-KMB, Ayçiçek yağı partisi HM-AYCICE-KMB. Alerjen içeren izlenen girdi kayıtlı değildir.",
+            "Etiket içerik beyanı: patates, ayçiçek yağı, tuz.",
+            "Etikette alerjen beyanı yoktur. Önlem beyanı kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt değeri"],
+        "rows": [
+          ["Ürün", "Kumbel Klasik Tuzlu (Tuzlu patates cipsi)"],
+          ["Parti", "CPS-001-A"],
+          ["Tesis parti kodu", "KMB-001-261118-A"],
+          ["Üretim tarihi", "18 Kasım 2026"],
+          ["Son tüketim tarihi", "17 Mayıs 2027"],
+          ["Miktar", "3000 paket, birim başına 110 g"],
+          ["Hat / vardiya", "Kumbel · Patates cipsi hattı / 2. vardiya (09:10–16:20)"],
+          ["İzlenen girdiler", "HM-PATATE-KMB, HM-AYCICE-KMB"],
+          ["Alerjen beyanı", "Etikette alerjen beyanı yoktur"],
+          ["Önlem beyanı", "Kayıtlı değildir"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir üretim kaydıdır.",
+        "Tablodaki değerler üretim kaydındaki gerçeklerden aynen aktarılmıştır."
+      ],
+      "signatory_role": "Üretim Şefi"
+    },
+    "EV-CPS-002-A": {
+      "title": "Üretim Kaydı – Kumbel Peynirli Mısır / Parti CPS-002-A",
+      "sections": [
+        {
+          "heading": "Kayıt ve üretim bilgileri",
+          "paragraphs": [
+            "Belge No: KUM-UK-2026-2468. Düzenleyen: Kumbel Atıştırmalık Ürünleri A.Ş. (üretici), Sanayi Mahallesi Değirmen Sokak No:89, Gebze/Kocaeli, Tel: 0 (313) 833 74 75. Kayıt tarihi: 20 Kasım 2026.",
+            "Kumbel · Niğde Cips Tesisi'nde 20 Kasım 2026 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Peynirli Mısır (Peynir çeşnili mısır cipsi) üretilmiştir. Üretim 3. vardiyada, 08:45 ile 17:50 saatleri arasında gerçekleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti, miktar ve hat kontrolleri",
+          "paragraphs": [
+            "Bitmiş ürün partisi CPS-002-A, tesis parti kodu KMB-002-261120-A olarak kayıt altına alınmıştır. Üretilen miktar 3000 paket olup birim başına ambalaj ağırlığı 115 g'dır. Son tüketim tarihi 19 Mayıs 2027 olarak belirlenmiştir.",
+            "Hat hızı 116 paket/dk olarak kaydedilmiştir. Üretimde görev alan operatör sayısı 3'tür. Metal dedektör kontrol sayısı 6, gramaj kontrol numune sayısı 38 olarak kaydedilmiştir; kontrol sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Girdiler, içerik ve beyanlar",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Mısır unu partisi HM-MISIR-KMB, Ayçiçek yağı partisi HM-AYCICE-KMB. Alerjen içeren izlenen girdi kayıtlı değildir.",
+            "Etiket içerik beyanı: mısır unu, ayçiçek yağı, peynir çeşnisi (peynir tozu, peynir altı suyu tozu, tuz, aroma vericiler), tuz.",
+            "Alerjen beyanı: süt içerir. Önlem beyanı kayıtlı değildir. Paket beyanı: glutensiz."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt değeri"],
+        "rows": [
+          ["Ürün", "Kumbel Peynirli Mısır (Peynir çeşnili mısır cipsi)"],
+          ["Parti", "CPS-002-A"],
+          ["Tesis parti kodu", "KMB-002-261120-A"],
+          ["Üretim tarihi", "20 Kasım 2026"],
+          ["Son tüketim tarihi", "19 Mayıs 2027"],
+          ["Miktar", "3000 paket, birim başına 115 g"],
+          ["Hat / vardiya", "Kumbel · Mısır cipsi ve çeşnilendirme hattı / 3. vardiya (08:45–17:50)"],
+          ["İzlenen girdiler", "HM-MISIR-KMB, HM-AYCICE-KMB"],
+          ["Alerjen beyanı", "süt"],
+          ["Paket beyanı", "glutensiz"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir üretim kaydıdır.",
+        "Tablodaki değerler üretim kaydındaki gerçeklerden aynen aktarılmıştır."
+      ],
+      "signatory_role": "Üretim Şefi"
+    },
+    "EV-CPS-003-A": {
+      "title": "Üretim Kaydı – Kumbel Acı Biberli / Parti CPS-003-A",
+      "sections": [
+        {
+          "heading": "Kayıt ve üretim bilgileri",
+          "paragraphs": [
+            "Belge No: KUM-UK-2026-6368. Düzenleyen: Kumbel Atıştırmalık Ürünleri A.Ş. (üretici), Lojistik Merkezi 2. Blok No:70, Ortahisar/Trabzon, Tel: 0 (267) 696 82 46. Kayıt tarihi: 19 Kasım 2026.",
+            "Kumbel · Niğde Cips Tesisi'nde 19 Kasım 2026 tarihinde Kumbel · Mısır cipsi ve çeşnilendirme hattı üzerinde Kumbel Acı Biberli (Acı biber çeşnili patates cipsi) üretilmiştir. Üretim 3. vardiyada, 09:20 ile 16:50 saatleri arasında gerçekleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti, miktar ve hat kontrolleri",
+          "paragraphs": [
+            "Bitmiş ürün partisi CPS-003-A, tesis parti kodu KMB-003-261119-A olarak kayıt altına alınmıştır. Üretilen miktar 3000 paket olup birim başına ambalaj ağırlığı 110 g'dır. Son tüketim tarihi 18 Mayıs 2027 olarak belirlenmiştir.",
+            "Hat hızı 103 paket/dk olarak kaydedilmiştir. Üretimde görev alan operatör sayısı 7'dir. Metal dedektör kontrol sayısı 12, gramaj kontrol numune sayısı 36 olarak kaydedilmiştir; kontrol sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Girdiler, içerik ve alerjen beyanları",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Patates partisi HM-PATATE-KMB, Ayçiçek yağı partisi HM-AYCICE-KMB. Alerjen içeren izlenen girdi kayıtlı değildir.",
+            "Etiket içerik beyanı: patates, ayçiçek yağı, acı biber çeşnisi (kırmızı biber, buğday unu, sarımsak tozu, tuz, şeker, aroma verici), tuz.",
+            "Alerjen beyanı: gluten içerir. Önlem beyanı: eser miktarda süt içerebilir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt değeri"],
+        "rows": [
+          ["Ürün", "Kumbel Acı Biberli (Acı biber çeşnili patates cipsi)"],
+          ["Parti", "CPS-003-A"],
+          ["Tesis parti kodu", "KMB-003-261119-A"],
+          ["Üretim tarihi", "19 Kasım 2026"],
+          ["Son tüketim tarihi", "18 Mayıs 2027"],
+          ["Miktar", "3000 paket, birim başına 110 g"],
+          ["Hat / vardiya", "Kumbel · Mısır cipsi ve çeşnilendirme hattı / 3. vardiya (09:20–16:50)"],
+          ["İzlenen girdiler", "HM-PATATE-KMB, HM-AYCICE-KMB"],
+          ["Alerjen beyanı", "gluten"],
+          ["Önlem beyanı", "eser miktarda süt içerebilir"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir üretim kaydıdır.",
+        "Tablodaki değerler üretim kaydındaki gerçeklerden aynen aktarılmıştır."
+      ],
+      "signatory_role": "Üretim Şefi"
+    },
+    "EV-FAB-01": {
+      "title": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi",
+      "sections": [
+        {
+          "heading": "Kayıt ve işletme bilgileri",
+          "paragraphs": [
+            "Belge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), İstasyon Caddesi No:39, Selçuklu/Konya, Tel: 0 (326) 394 33 71.",
+            "Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64."
+          ]
+        },
+        {
+          "heading": "Kayıtlı üretim hatları",
+          "paragraphs": [
+            "Velnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker).",
+            "Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Üretim hattı", "Ürün aileleri"],
+        "rows": [
+          ["Velnora · Bisküvi hattı 1", "bisküvi"],
+          ["Velnora · Çıtır ürünler hattı 2", "çıtır bisküvi, kraker"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır.",
+        "Belge tarihi kayıtlı değildir."
+      ],
+      "signatory_role": "Kalite Güvence Müdürü"
+    },
+    "EV-FAB-KMB": {
+      "title": "Tesis ve Hat Kaydı – Kumbel · Niğde Cips Tesisi",
+      "sections": [
+        {
+          "heading": "Kayıt ve işletme bilgileri",
+          "paragraphs": [
+            "Belge No: KUM-TK-2026-5788. Belge tarihi kayıtlı değildir. Düzenleyen: Kumbel Atıştırmalık Ürünleri A.Ş. (üretici), Organize Sanayi Bölgesi 3. Cadde No:34, Ceyhan/Adana, Tel: 0 (291) 875 40 53.",
+            "Tesis: Kumbel · Niğde Cips Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 01-53653. Kapalı alan: 6000 metrekare. Çalışan sayısı: 238."
+          ]
+        },
+        {
+          "heading": "Kayıtlı üretim hatları",
+          "paragraphs": [
+            "Kumbel · Niğde Cips Tesisi için kayıtlı üretim hatları şunlardır: Kumbel · Patates cipsi hattı (patates cipsi); Kumbel · Mısır cipsi ve çeşnilendirme hattı (mısır cipsi, patates cipsi).",
+            "Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Üretim hattı", "Ürün aileleri"],
+        "rows": [
+          ["Kumbel · Patates cipsi hattı", "patates cipsi"],
+          ["Kumbel · Mısır cipsi ve çeşnilendirme hattı", "mısır cipsi, patates cipsi"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır.",
+        "Belge tarihi kayıtlı değildir."
+      ],
+      "signatory_role": "Kalite Güvence Müdürü"
+    },
+    "EV-FAB-LRV": {
+      "title": "Tesis ve Hat Kaydı – Lorvena · Gebze Bisküvi ve Çikolata Tesisi",
+      "sections": [
+        {
+          "heading": "Kayıt ve işletme bilgileri",
+          "paragraphs": [
+            "Belge No: LOR-TK-2026-3005. Belge tarihi kayıtlı değildir. Düzenleyen: Lorvena Gıda Sanayi A.Ş. (üretici), Fabrikalar Caddesi No:48, Gebze/Kocaeli, Tel: 0 (338) 699 40 54.",
+            "Tesis: Lorvena · Gebze Bisküvi ve Çikolata Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 41-23351. Kapalı alan: 7000 metrekare. Çalışan sayısı: 52."
+          ]
+        },
+        {
+          "heading": "Kayıtlı üretim hatları",
+          "paragraphs": [
+            "Lorvena · Gebze Bisküvi ve Çikolata Tesisi için kayıtlı üretim hatları şunlardır: Lorvena · Bisküvi hattı 1 (krem bisküvi, petibör, kraker); Lorvena · Gofret ve çikolata hattı 2 (gofret, çikolata).",
+            "Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Üretim hattı", "Ürün aileleri"],
+        "rows": [
+          ["Lorvena · Bisküvi hattı 1", "krem bisküvi, petibör, kraker"],
+          ["Lorvena · Gofret ve çikolata hattı 2", "gofret, çikolata"]
+        ]
+      },
+      "notes": [
+        "Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır.",
+        "Belge tarihi kayıtlı değildir."
+      ],
+      "signatory_role": "Kalite Güvence Müdürü"
+    }
+  }
+}

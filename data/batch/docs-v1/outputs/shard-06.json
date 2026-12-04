@@ -1,0 +1,404 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-HM-PEYNIR-YLM": {
+      "title": "Hammadde Kabul Kaydı · Peynir mayası (mikrobiyal) · HM-PEYNIR-YLM",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Fermenta Biyoteknoloji tarafından FER-HK-2026-6247 belge numarası ile 26 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Lojistik Merkezi 2. Blok No:75, Bornova/İzmir. Telefon: 0 (254) 597 61 13."
+          ]
+        },
+        {
+          "heading": "Hammadde ve parti bilgileri",
+          "paragraphs": [
+            "HM-PEYNIR-YLM numaralı peynir mayası (mikrobiyal) partisi 26 Ekim 2026 kabul tarihi ile 1200 kg miktarında kayda alınmış ve Fermenta · İzmir Maya Üretim Tesisi tarafından işlenmiştir.",
+            "Parti 1000 kg big-bag ambalajda teslim alınmış ve Depo C-1 alanına yerleştirilmiştir."
+          ]
+        },
+        {
+          "heading": "Kaynak ve izlenebilirlik",
+          "paragraphs": [
+            "Parti, kaynak kaydı bulunmayan tedarik kaynağından alınmıştır. Tarla veya üretici kaynağı belgelenmemiştir.",
+            "Tedarik kaynağına ilişkin tarla, üretici veya parsel bilgisi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim alma",
+          "paragraphs": [
+            "Hammadde 35 ZY 5445 plakalı araçla tesise ulaşmış, geliş saati 08:10 olarak kaydedilmiştir.",
+            "Teslim alma sırasında ürün sıcaklığı 19 °C, nem %10,6 olarak kaydedilmiştir. Partiyi Hammadde kabul sorumlusu teslim almıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-PEYNIR-YLM"],
+          ["Hammadde", "Peynir mayası (mikrobiyal)"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "26 Ekim 2026 / 08:10"],
+          ["Tedarik kaynağı", "Kayıtlı değildir"],
+          ["İşleyen tesis", "Fermenta · İzmir Maya Üretim Tesisi"],
+          ["Araç plakası", "35 ZY 5445"],
+          ["Ürün sıcaklığı / nem", "19 °C / %10,6"],
+          ["Ambalaj", "1000 kg big-bag"],
+          ["Depo yeri", "Depo C-1"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Tarla veya üretici kaynağı belgelenmemiş olup kaynak bilgisi kayıtlı değildir."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-SEKER-LRV": {
+      "title": "Hammadde Kabul Kaydı · Şeker · HM-SEKER-LRV",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Sarısu Şeker İşleme tarafından SAR-HK-2026-3798 belge numarası ile 21 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Lojistik Merkezi 2. Blok No:30, Tepebaşı/Eskişehir. Telefon: 0 (479) 748 91 98."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-SEKER-LRV numaralı şeker partisi Sarısu · Eskişehir şeker pancarı tarlası kaynağından alınmış ve Sarısu · Eskişehir Şeker İşleme Tesisi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 21 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim alma",
+          "paragraphs": [
+            "Hammadde 26 VE 5176 plakalı araçla tesise ulaşmış, geliş saati 12:40 olarak kaydedilmiştir.",
+            "Teslim alma sırasında ürün sıcaklığı 15 °C, nem %11,4 olarak kaydedilmiştir. Parti Hammadde kabul sorumlusu tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Depolama",
+          "paragraphs": [
+            "Parti 25 kg kraft torba ambalajda teslim alınmış ve Depo A-3 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-SEKER-LRV"],
+          ["Hammadde", "Şeker"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "21 Ekim 2026 / 12:40"],
+          ["Kaynak", "Sarısu · Eskişehir şeker pancarı tarlası"],
+          ["İşleyen tesis", "Sarısu · Eskişehir Şeker İşleme Tesisi"],
+          ["Araç plakası", "26 VE 5176"],
+          ["Ürün sıcaklığı / nem", "15 °C / %11,4"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo A-3"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-SUSAM--01": {
+      "title": "Hammadde Kabul Kaydı · Susam · HM-SUSAM--01",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Kalesu Susam Kavurma tarafından KAL-HK-2026-6128 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:87, Tepebaşı/Eskişehir. Telefon: 0 (263) 251 78 79."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-SUSAM--01 numaralı susam partisi Kalesu · Antalya Serik susam tarlası kaynağından alınmış ve Kalesu · Antalya Susam Kavurma Tesisi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 25 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma, teslim alma ve depolama",
+          "paragraphs": [
+            "Hammadde 26 GR 2598 plakalı araçla tesise ulaşmış, geliş saati 11:50 olarak kaydedilmiştir. Teslim alma sırasında ürün sıcaklığı 12 °C, nem %11,8 olarak kaydedilmiştir.",
+            "Parti 50 kg jüt çuval ambalajda Hammadde kabul sorumlusu tarafından teslim alınmış ve Depo B-5 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-SUSAM--01"],
+          ["Hammadde", "Susam"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "25 Ekim 2026 / 11:50"],
+          ["Kaynak", "Kalesu · Antalya Serik susam tarlası"],
+          ["İşleyen tesis", "Kalesu · Antalya Susam Kavurma Tesisi"],
+          ["Araç plakası", "26 GR 2598"],
+          ["Ürün sıcaklığı / nem", "12 °C / %11,8"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo B-5"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-SUTTOZ--01": {
+      "title": "Hammadde Kabul Kaydı · Süt tozu · HM-SUTTOZ--01",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Yelmira Süt ve Süt Ürünleri A.Ş. tarafından YEL-HK-2026-1055 belge numarası ile 28 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:13, Merkez/Bolu. Telefon: 0 (475) 964 67 93."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-SUTTOZ--01 numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmış ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 28 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim alma",
+          "paragraphs": [
+            "Hammadde 14 CHF 8786 plakalı araçla tesise ulaşmış, geliş saati 12:30 olarak kaydedilmiştir.",
+            "Teslim alma sırasında ürün sıcaklığı 18 °C, nem %8,3 olarak kaydedilmiştir. Parti Hammadde kabul sorumlusu tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Depolama",
+          "paragraphs": [
+            "Parti 1000 kg big-bag ambalajda teslim alınmış ve Depo D-8 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-SUTTOZ--01"],
+          ["Hammadde", "Süt tozu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "28 Ekim 2026 / 12:30"],
+          ["Kaynak", "Dereköy Çiftliği · Bolu Mengen ahırları"],
+          ["İşleyen tesis", "Yelmira · Bolu Süt Tozu Kurutma Ünitesi"],
+          ["Araç plakası", "14 CHF 8786"],
+          ["Ürün sıcaklığı / nem", "18 °C / %8,3"],
+          ["Ambalaj", "1000 kg big-bag"],
+          ["Depo yeri", "Depo D-8"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-SUTTOZ-LRV": {
+      "title": "Hammadde Kabul Kaydı · Süt tozu · HM-SUTTOZ-LRV",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Yelmira Süt ve Süt Ürünleri A.Ş. tarafından YEL-HK-2026-4679 belge numarası ile 21 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Sanayi Mahallesi Değirmen Sokak No:82, Merkez/Bolu. Telefon: 0 (281) 826 87 19."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-SUTTOZ-LRV numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmış ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 21 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma, teslim alma ve depolama",
+          "paragraphs": [
+            "Hammadde 14 CN 7287 plakalı araçla tesise ulaşmış, geliş saati 09:00 olarak kaydedilmiştir. Teslim alma sırasında ürün sıcaklığı 21 °C, nem %10,0 olarak kaydedilmiştir.",
+            "Parti 50 kg jüt çuval ambalajda Hammadde kabul sorumlusu tarafından teslim alınmış ve Depo C-2 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-SUTTOZ-LRV"],
+          ["Hammadde", "Süt tozu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "21 Ekim 2026 / 09:00"],
+          ["Kaynak", "Dereköy Çiftliği · Bolu Mengen ahırları"],
+          ["İşleyen tesis", "Yelmira · Bolu Süt Tozu Kurutma Ünitesi"],
+          ["Araç plakası", "14 CN 7287"],
+          ["Ürün sıcaklığı / nem", "21 °C / %10,0"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo C-2"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-SUTTOZ-YLM": {
+      "title": "Hammadde Kabul Kaydı · Süt tozu · HM-SUTTOZ-YLM",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Yelmira Süt ve Süt Ürünleri A.Ş. tarafından YEL-HK-2026-2867 belge numarası ile 7 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Sanayi Mahallesi Değirmen Sokak No:70, Merkez/Bolu. Telefon: 0 (238) 291 16 84."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-SUTTOZ-YLM numaralı süt tozu partisi Dereköy Çiftliği · Bolu Mengen ahırları kaynağından alınmış ve Yelmira · Bolu Süt Tozu Kurutma Ünitesi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 7 Kasım 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim alma",
+          "paragraphs": [
+            "Hammadde 14 PN 2220 plakalı araçla tesise ulaşmış, geliş saati 12:50 olarak kaydedilmiştir.",
+            "Teslim alma sırasında ürün sıcaklığı 21 °C, nem %11,1 olarak kaydedilmiştir. Parti Hammadde kabul sorumlusu tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Depolama",
+          "paragraphs": [
+            "Parti 50 kg jüt çuval ambalajda teslim alınmış ve Depo B-5 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-SUTTOZ-YLM"],
+          ["Hammadde", "Süt tozu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "7 Kasım 2026 / 12:50"],
+          ["Kaynak", "Dereköy Çiftliği · Bolu Mengen ahırları"],
+          ["İşleyen tesis", "Yelmira · Bolu Süt Tozu Kurutma Ünitesi"],
+          ["Araç plakası", "14 PN 2220"],
+          ["Ürün sıcaklığı / nem", "21 °C / %11,1"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo B-5"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-UN--01": {
+      "title": "Hammadde Kabul Kaydı · Buğday unu · HM-UN--01",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Tanevra Değirmencilik A.Ş. tarafından TAN-HK-2026-9237 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Lojistik Merkezi 2. Blok No:52, Karatay/Konya. Telefon: 0 (461) 233 46 96."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-UN--01 numaralı buğday unu partisi Hasvera Kooperatifi · Karaman buğday parseli HV-57 kaynağından alınmış ve Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 25 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma, teslim alma ve depolama",
+          "paragraphs": [
+            "Hammadde 42 UVY 1218 plakalı araçla tesise ulaşmış, geliş saati 14:30 olarak kaydedilmiştir. Teslim alma sırasında ürün sıcaklığı 15 °C, nem %9,4 olarak kaydedilmiştir.",
+            "Parti 25 kg kraft torba ambalajda Hammadde kabul sorumlusu tarafından teslim alınmış ve Depo B-7 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-UN--01"],
+          ["Hammadde", "Buğday unu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "25 Ekim 2026 / 14:30"],
+          ["Kaynak", "Hasvera Kooperatifi · Karaman buğday parseli HV-57"],
+          ["İşleyen tesis", "Tanevra · Karatay Öğütme Tesisi"],
+          ["Araç plakası", "42 UVY 1218"],
+          ["Ürün sıcaklığı / nem", "15 °C / %9,4"],
+          ["Ambalaj", "25 kg kraft torba"],
+          ["Depo yeri", "Depo B-7"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    },
+    "EV-HM-UN-LRV": {
+      "title": "Hammadde Kabul Kaydı · Buğday unu · HM-UN-LRV",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Bu hammadde kabul kaydı, Tanevra Değirmencilik A.Ş. tarafından TAN-HK-2026-4145 belge numarası ile 21 Ekim 2026 tarihinde düzenlenmiştir.",
+            "Düzenleyen adresi: Sanayi Mahallesi Değirmen Sokak No:36, Karatay/Konya. Telefon: 0 (486) 454 35 85."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgileri",
+          "paragraphs": [
+            "HM-UN-LRV numaralı buğday unu partisi Hasvera Kooperatifi · Karaman buğday parseli HV-57 kaynağından alınmış ve Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir.",
+            "Partinin kabul tarihi 21 Ekim 2026, kayıtlı miktarı 1200 kg'dır."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim alma",
+          "paragraphs": [
+            "Hammadde 42 BEZ 5990 plakalı araçla tesise ulaşmış, geliş saati 15:30 olarak kaydedilmiştir.",
+            "Teslim alma sırasında ürün sıcaklığı 17 °C, nem %9,9 olarak kaydedilmiştir. Parti Hammadde kabul sorumlusu tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Depolama",
+          "paragraphs": [
+            "Parti 50 kg jüt çuval ambalajda teslim alınmış ve Depo A-4 alanına yerleştirilmiştir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Kayıtlı değer"],
+        "rows": [
+          ["Parti numarası", "HM-UN-LRV"],
+          ["Hammadde", "Buğday unu"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi / geliş saati", "21 Ekim 2026 / 15:30"],
+          ["Kaynak", "Hasvera Kooperatifi · Karaman buğday parseli HV-57"],
+          ["İşleyen tesis", "Tanevra · Karatay Öğütme Tesisi"],
+          ["Araç plakası", "42 BEZ 5990"],
+          ["Ürün sıcaklığı / nem", "17 °C / %9,9"],
+          ["Ambalaj", "50 kg jüt çuval"],
+          ["Depo yeri", "Depo A-4"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez.",
+        "Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır."
+      ],
+      "signatory_role": "Hammadde kabul sorumlusu"
+    }
+  }
+}

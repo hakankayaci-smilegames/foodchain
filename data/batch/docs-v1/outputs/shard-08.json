@@ -1,0 +1,379 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-SEVK-BIS-001-A": {
+      "title": "Sevk İrsaliyesi – Mivora Luniva / BIS-001-A (ROT-SI-2026-6948)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-6948 belge numarası ve C940356 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:58, Selçuklu/Konya; telefon: 0 (322) 420 12 46.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Mivora Luniva olup ambalajı 125 g'dır. Parti: BIS-001-A (üretici parti kodu VL-001-261116-A). Sevk edilen paket miktarı kayıtlı değildir; yük 2 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 DMP 9434 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 06:20, varış saati 11:10 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 14–22 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "C940356"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Mivora Luniva / 125 g"],
+          ["Parti (üretici kodu)", "BIS-001-A (VL-001-261116-A)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "2"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 DMP 9434"],
+          ["Çıkış / varış saati", "06:20 / 11:10"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 14–22 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-001-B": {
+      "title": "Sevk İrsaliyesi – Mivora Luniva / BIS-001-B (ROT-SI-2026-2491)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-2491 belge numarası ve D916863 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: İstasyon Caddesi No:65, Selçuklu/Konya; telefon: 0 (224) 914 83 82.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Mivora Luniva olup ambalajı 125 g'dır. Parti: BIS-001-B (üretici parti kodu VL-001-261117-B). Sevk edilen paket miktarı kayıtlı değildir; yük 6 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 BC 6922 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 10:00, varış saati 17:40 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 14–21 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "D916863"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Mivora Luniva / 125 g"],
+          ["Parti (üretici kodu)", "BIS-001-B (VL-001-261117-B)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "6"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 BC 6922"],
+          ["Çıkış / varış saati", "10:00 / 17:40"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 14–21 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-002-A": {
+      "title": "Sevk İrsaliyesi – Mivora Kavrino / BIS-002-A (ROT-SI-2026-3141)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-3141 belge numarası ve D872851 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: Sanayi Mahallesi Değirmen Sokak No:35, Selçuklu/Konya; telefon: 0 (469) 550 77 62.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Mivora Kavrino olup ambalajı 110 g'dır. Parti: BIS-002-A (üretici parti kodu VL-002-261116-A). Sevk edilen paket miktarı kayıtlı değildir; yük 3 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 PNB 4334 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 10:00, varış saati 11:30 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 15–19 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "D872851"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Mivora Kavrino / 110 g"],
+          ["Parti (üretici kodu)", "BIS-002-A (VL-002-261116-A)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "3"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 PNB 4334"],
+          ["Çıkış / varış saati", "10:00 / 11:30"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 15–19 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-002-B": {
+      "title": "Sevk İrsaliyesi – Mivora Kavrino / BIS-002-B (ROT-SI-2026-6428)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-6428 belge numarası ve C923613 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: İstasyon Caddesi No:16, Selçuklu/Konya; telefon: 0 (304) 706 45 87.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Mivora Kavrino olup ambalajı 110 g'dır. Parti: BIS-002-B (üretici parti kodu VL-002-261117-B). Sevk edilen paket miktarı kayıtlı değildir; yük 6 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 USS 8295 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 06:40, varış saati 11:50 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 13–17 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "C923613"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Mivora Kavrino / 110 g"],
+          ["Parti (üretici kodu)", "BIS-002-B (VL-002-261117-B)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "6"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 USS 8295"],
+          ["Çıkış / varış saati", "06:40 / 11:50"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 13–17 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-003-A": {
+      "title": "Sevk İrsaliyesi – Tanelio Pofira / BIS-003-A (ROT-SI-2026-5064)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-5064 belge numarası ve C800215 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: Fabrikalar Caddesi No:93, Selçuklu/Konya; telefon: 0 (476) 881 79 60.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Tanelio Pofira olup ambalajı 90 g'dır. Parti: BIS-003-A (üretici parti kodu VL-003-261116-A). Sevk edilen paket miktarı kayıtlı değildir; yük 2 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 AL 9694 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 05:45, varış saati 13:50 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 13–17 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "C800215"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Tanelio Pofira / 90 g"],
+          ["Parti (üretici kodu)", "BIS-003-A (VL-003-261116-A)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "2"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 AL 9694"],
+          ["Çıkış / varış saati", "05:45 / 13:50"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 13–17 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-003-B": {
+      "title": "Sevk İrsaliyesi – Tanelio Pofira / BIS-003-B (ROT-SI-2026-2251)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından ROT-SI-2026-2251 belge numarası ve F944373 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: İstasyon Caddesi No:66, Selçuklu/Konya; telefon: 0 (243) 302 90 43.",
+            "Belge tarihi ve sevk tarihi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen: Velnora Selçuklu tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Tanelio Pofira olup ambalajı 90 g'dır. Parti: BIS-003-B (üretici parti kodu VL-003-261117-B). Sevk edilen paket miktarı kayıtlı değildir; yük 6 palet olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Taşıma, 42 YSZ 423 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 08:30, varış saati 16:30 olarak kayıtlıdır. Belirtilen taşıma koşulu: ortam sıcaklığı 16–21 °C.",
+            "Bu kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez.",
+            "Sevkiyat, teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "F944373"],
+          ["Sevk tarihi", "Kayıtlı değildir"],
+          ["Ürün / ambalaj", "Tanelio Pofira / 90 g"],
+          ["Parti (üretici kodu)", "BIS-003-B (VL-003-261117-B)"],
+          ["Miktar", "Kayıtlı değildir"],
+          ["Palet sayısı", "6"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 YSZ 423"],
+          ["Çıkış / varış saati", "08:30 / 16:30"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 16–21 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Kayıt teslimat ilişkisini gösterir; sıcaklık sensörü ölçümü veya soğuk zincir kanıtı içermez."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-004-A": {
+      "title": "Sevk İrsaliyesi – Lorvena Petibör / BIS-004-A (ROT-SI-2026-9131)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 15 Kasım 2026 tarihinde ROT-SI-2026-9131 belge numarası ve F262987 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:68, Gebze/Kocaeli; telefon: 0 (486) 399 78 50."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen (çıkış tesisi): Lorvena · Gebze Bisküvi ve Çikolata Tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Lorvena Petibör, parti BIS-004-A'dır. Sevk miktarı 600 paket olup yük 5 palet olarak kaydedilmiştir. Ambalaj bilgisi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Sevk tarihi 15 Kasım 2026'dır. Taşıma, 41 SY 3635 plakalı araçla gerçekleştirilmiştir; araç çıkış saati 06:40, varış saati 16:45 olarak kayıtlıdır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır: ortam sıcaklığı 15–21 °C.",
+            "BIS-004-A partisinden 600 paket Rafelya · Selçuklu mağazasına teslim edilmiş ve Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "F262987"],
+          ["Sevk tarihi", "15 Kasım 2026"],
+          ["Ürün / parti", "Lorvena Petibör / BIS-004-A"],
+          ["Miktar", "600 paket"],
+          ["Palet sayısı", "5"],
+          ["Çıkış tesisi", "Lorvena · Gebze Bisküvi ve Çikolata Tesisi"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "41 SY 3635"],
+          ["Çıkış / varış saati", "06:40 / 16:45"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 15–21 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Teslim alan: Mağaza mal kabul görevlisi."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    },
+    "EV-SEVK-BIS-005-A": {
+      "title": "Sevk İrsaliyesi – Mivora Yulaflı / BIS-005-A (ROT-SI-2026-3153)",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 20 Kasım 2026 tarihinde ROT-SI-2026-3153 belge numarası ve C978121 irsaliye numarasıyla düzenlenmiştir. Düzenleyen adresi: Fabrikalar Caddesi No:44, Selçuklu/Konya; telefon: 0 (344) 906 86 39."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Mal Bilgileri",
+          "paragraphs": [
+            "Gönderen (çıkış tesisi): Velnora · Selçuklu Atıştırmalık Tesisi. Alıcı ve teslim noktası: Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün Mivora Yulaflı, parti BIS-005-A'dır. Sevk miktarı 600 paket olup yük 4 palet olarak kaydedilmiştir. Ambalaj bilgisi kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Taşıma ve Teslim Bilgileri",
+          "paragraphs": [
+            "Sevk tarihi 20 Kasım 2026'dır. Taşıma, 42 MD 236 plakalı araçla gerçekleştirilmiştir; araç çıkış saati 05:00, varış saati 13:20 olarak kayıtlıdır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır: ortam sıcaklığı 16–17 °C.",
+            "BIS-005-A partisinden 600 paket Rafelya · Selçuklu mağazasına teslim edilmiş ve Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["İrsaliye no", "C978121"],
+          ["Sevk tarihi", "20 Kasım 2026"],
+          ["Ürün / parti", "Mivora Yulaflı / BIS-005-A"],
+          ["Miktar", "600 paket"],
+          ["Palet sayısı", "4"],
+          ["Çıkış tesisi", "Velnora · Selçuklu Atıştırmalık Tesisi"],
+          ["Teslim noktası", "Rafelya · Selçuklu mağazası"],
+          ["Araç plakası", "42 MD 236"],
+          ["Çıkış / varış saati", "05:00 / 13:20"],
+          ["Taşıma sıcaklığı", "ortam sıcaklığı 16–17 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanır.",
+        "Teslim alan: Mağaza mal kabul görevlisi."
+      ],
+      "signatory_role": "Sevkiyat sorumlusu – Rotiva Lojistik A.Ş."
+    }
+  }
+}

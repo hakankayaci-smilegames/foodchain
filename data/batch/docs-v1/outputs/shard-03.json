@@ -1,0 +1,402 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-FAB-YLM": {
+      "title": "Yelmira · Bolu Süt İşleme Tesisi tesis ve hat kaydı",
+      "sections": [
+        {
+          "heading": "Belge ve İşletme Bilgileri",
+          "paragraphs": [
+            "Bu tesis ve hat kaydı, Yelmira Süt ve Süt Ürünleri A.Ş. tarafından YEL-TK-2026-7588 belge numarasıyla düzenlenmiştir. Belge tarihi kayıtlı değildir.",
+            "Düzenleyen işletmenin adresi Sanayi Mahallesi Değirmen Sokak No:70, Merkez/Bolu; telefonu 0 (361) 485 56 79'dur. İşletme kayıt numarası 14-83394'tür."
+          ]
+        },
+        {
+          "heading": "Tesis Tanımı",
+          "paragraphs": [
+            "Kayıt konusu tesis Yelmira · Bolu Süt İşleme Tesisi olup tesis rolü üretim (manufacturing) olarak kayıtlıdır.",
+            "Tesisin kapalı alanı 3000 metrekare, çalışan sayısı 259 kişi olarak kayda geçirilmiştir."
+          ]
+        },
+        {
+          "heading": "Kayıtlı Üretim Hatları",
+          "paragraphs": [
+            "Yelmira · UHT süt ve ayran hattı süt ve ayran ürün ailelerini; Yelmira · Yoğurt ve peynir hattı yoğurt ve peynir ürün ailelerini kapsar.",
+            "Hatlara ait kapasite, ekipman ve vardiya bilgileri kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Üretim hattı", "Ürün aileleri"],
+        "rows": [
+          ["Yelmira · UHT süt ve ayran hattı", "süt, ayran"],
+          ["Yelmira · Yoğurt ve peynir hattı", "yoğurt, peynir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Kayıt, tesis için tanımlı üretim hatlarını ve bu hatlara bağlı ürün ailelerini gösterir."
+      ],
+      "signatory_role": "Kalite Güvence Müdürü"
+    },
+    "EV-GOF-001-A": {
+      "title": "Nobira · Nobira Fındıklı Gofret / GOF-001-A üretim kaydı",
+      "sections": [
+        {
+          "heading": "Üretim Bilgileri",
+          "paragraphs": [
+            "Lorvena Gıda Sanayi A.Ş. (Fabrikalar Caddesi No:9, Gebze/Kocaeli; telefon: 0 (218) 614 71 97) tarafından LOR-UK-2026-7446 numarasıyla düzenlenen bu kayıt, Lorvena · Gebze Bisküvi ve Çikolata Tesisi'nde 5 Kasım 2026 tarihinde Lorvena · Gofret ve çikolata hattı 2 üzerinde gerçekleştirilen üretimi belgeler.",
+            "Üretilen ürün Nobira Fındıklı Gofret (fındık kremalı, sütlü çikolata kaplı gofret) olup bitmiş parti numarası GOF-001-A, tesis parti kodu LRV-001-261105-A'dır. Üretim miktarı 3000 paket, paket gramajı 36 g; son tüketim tarihi 2 Ağustos 2027'dir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve Proses Kontrolleri",
+          "paragraphs": [
+            "Üretim 1. vardiyada saat 07:50'de başlamış ve 16:15'te tamamlanmıştır. Hatta 4 operatör görev almış, hat hızı dakikada 96 paket olarak kaydedilmiştir.",
+            "Vardiya boyunca 7 metal dedektör kontrolü yapılmış, gramaj kontrolü için 30 numune alınmıştır. Bu kontrollerin sonuçları kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "İzlenen Girdiler",
+          "paragraphs": [
+            "Partide izlenen girdiler: Buğday unu partisi HM-UN-LRV, Fındık partisi HM-FINDIK-LRV, Şeker partisi HM-SEKER-LRV, Kakao partisi HM-KAKAO-LRV ve Süt tozu partisi HM-SUTTOZ-LRV.",
+            "Alerjen içeren izlenen girdiler: Buğday unu, Fındık, Süt tozu."
+          ]
+        },
+        {
+          "heading": "Etiket İçerik ve Alerjen Beyanı",
+          "paragraphs": [
+            "İçindekiler: şeker, bitkisel yağ (palm), buğday unu, fındık (%12), süt tozu, kakao, peynir altı suyu tozu, emülgatör (soya lesitini), kabartıcı (sodyum bikarbonat), tuz, aroma verici.",
+            "Alerjen beyanı: gluten, süt, fındık, soya içerir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Bitmiş parti", "GOF-001-A"],
+          ["Tesis parti kodu", "LRV-001-261105-A"],
+          ["Üretim tarihi", "5 Kasım 2026"],
+          ["Son tüketim tarihi", "2 Ağustos 2027"],
+          ["Üretim miktarı", "3000 paket"],
+          ["Paket gramajı", "36 g"],
+          ["Vardiya ve çalışma saati", "1. vardiya, 07:50 – 16:15"],
+          ["Hat hızı", "96 paket/dk"],
+          ["Metal dedektör kontrolü", "7 kontrol; sonuç kayıtlı değildir"],
+          ["Gramaj kontrolü", "30 numune; sonuç kayıtlı değildir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Girdi parti kodları, izlenebilirlik kaydında grafla izlenen girdilerdir."
+      ],
+      "signatory_role": "Üretim Vardiya Sorumlusu"
+    },
+    "EV-HLL-AYR-001": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1370 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1370 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-6775.",
+            "Belgelendirme kuruluşunun adresi Tarım Yolu Küme Evleri No:44, Merkez/Bolu; telefonu 0 (377) 742 52 74'tür."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Yelmira Ayran ürününü ve Yelmira · Bolu Süt İşleme Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 4 kişi, denetim süresi 2 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kritik kontrol noktası kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1370"],
+          ["Sicil numarası", "HS-6775"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Yelmira Ayran"],
+          ["Kapsanan tesis", "Yelmira · Bolu Süt İşleme Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Denetim ekibi / süresi", "4 kişi / 2 gün"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HLL-BIS-001": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1518 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1518 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-9159.",
+            "Belgelendirme kuruluşunun adresi İstasyon Caddesi No:22, Selçuklu/Konya; telefonu 0 (344) 301 38 10'dur."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Mivora Luniva ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 2 kişi, denetim süresi 1 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kayıtlı kritik kontrol noktası: Süt tozu helal belgeli tedarikçiden."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1518"],
+          ["Sicil numarası", "HS-9159"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Mivora Luniva"],
+          ["Kapsanan tesis", "Velnora · Selçuklu Atıştırmalık Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Kritik kontrol noktası", "Süt tozu helal belgeli tedarikçiden"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HLL-BIS-002": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1555 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1555 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-8702.",
+            "Belgelendirme kuruluşunun adresi İstasyon Caddesi No:65, Selçuklu/Konya; telefonu 0 (453) 465 63 43'tür."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Mivora Kavrino ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 4 kişi, denetim süresi 2 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kayıtlı kritik kontrol noktası: Kakao ve fındık bitkisel; alkol içeren aroma yok."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1555"],
+          ["Sicil numarası", "HS-8702"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Mivora Kavrino"],
+          ["Kapsanan tesis", "Velnora · Selçuklu Atıştırmalık Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Kritik kontrol noktası", "Kakao ve fındık bitkisel; alkol içeren aroma yok"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HLL-BIS-003": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1592 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1592 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-6858.",
+            "Belgelendirme kuruluşunun adresi Fabrikalar Caddesi No:51, Selçuklu/Konya; telefonu 0 (358) 349 32 83'tür."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Tanelio Pofira ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 4 kişi, denetim süresi 1 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kritik kontrol noktası kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1592"],
+          ["Sicil numarası", "HS-6858"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Tanelio Pofira"],
+          ["Kapsanan tesis", "Velnora · Selçuklu Atıştırmalık Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Denetim ekibi / süresi", "4 kişi / 1 gün"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HLL-BIS-004": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1074 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1074 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-8146.",
+            "Belgelendirme kuruluşunun adresi Lojistik Merkezi 2. Blok No:94, Gebze/Kocaeli; telefonu 0 (341) 866 59 36'dır."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Lorvena Petibör ürününü ve Lorvena · Gebze Bisküvi ve Çikolata Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 3 kişi, denetim süresi 2 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kayıtlı kritik kontrol noktası: Hayvansal kaynaklı yağ kullanılmıyor."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1074"],
+          ["Sicil numarası", "HS-8146"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Lorvena Petibör"],
+          ["Kapsanan tesis", "Lorvena · Gebze Bisküvi ve Çikolata Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Kritik kontrol noktası", "Hayvansal kaynaklı yağ kullanılmıyor"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    },
+    "EV-HLL-BIS-005": {
+      "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1481 helal uygunluk belgesi",
+      "sections": [
+        {
+          "heading": "Belge Bilgileri",
+          "paragraphs": [
+            "Mizan Helal Belgelendirme A.Ş. tarafından MZN-H-26-1481 numarasıyla düzenlenen bu helal uygunluk belgesinin düzenleme tarihi 1 Mart 2026, geçerlilik bitiş tarihi 28 Şubat 2027'dir. Sicil numarası: HS-7653.",
+            "Belgelendirme kuruluşunun adresi Fabrikalar Caddesi No:13, Selçuklu/Konya; telefonu 0 (303) 326 68 72'dir."
+          ]
+        },
+        {
+          "heading": "Kapsam",
+          "paragraphs": [
+            "Belge ürün bazlı kapsamda düzenlenmiştir. Belge Mivora Yulaflı ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi'ni kapsar."
+          ]
+        },
+        {
+          "heading": "Denetim ve Dayanak",
+          "paragraphs": [
+            "Belgelendirme dayanağı: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf).",
+            "Son denetim 15 Eylül 2026 tarihinde yapılmıştır; sonuç: uygun. Denetim ekibi 4 kişi, denetim süresi 1 gün olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Kritik Kontrol Noktaları",
+          "paragraphs": [
+            "Kritik kontrol noktası kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kalem", "Değer"],
+        "rows": [
+          ["Belge numarası", "MZN-H-26-1481"],
+          ["Sicil numarası", "HS-7653"],
+          ["Düzenleme tarihi", "1 Mart 2026"],
+          ["Geçerlilik bitişi", "28 Şubat 2027"],
+          ["Kapsam türü", "Ürün"],
+          ["Kapsanan ürün", "Mivora Yulaflı"],
+          ["Kapsanan tesis", "Velnora · Selçuklu Atıştırmalık Tesisi"],
+          ["Son denetim tarihi", "15 Eylül 2026"],
+          ["Son denetim sonucu", "uygun"],
+          ["Denetim ekibi / süresi", "4 kişi / 1 gün"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayda dayanılarak hazırlanmıştır.",
+        "Dayanak olarak gösterilen OIC/SMIIC 1 atfı temsilîdir."
+      ],
+      "signatory_role": "Belgelendirme Müdürü"
+    }
+  }
+}

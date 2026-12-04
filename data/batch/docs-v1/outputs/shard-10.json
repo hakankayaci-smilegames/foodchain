@@ -1,0 +1,356 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-SEVK-SUT-001-A": {
+      "title": "Sevk İrsaliyesi – Yelmira Tam Yağlı Süt / SUT-001-A",
+      "sections": [
+        {
+          "heading": "Belge ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. (Lojistik Merkezi 2. Blok No:34, Selçuklu/Konya; tel. 0 (215) 736 94 56) tarafından ROT-SI-2026-3400 belge numarası ve A166078 irsaliye numarasıyla 28 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Belge, SUT-001-A partisine ait Yelmira Tam Yağlı Süt sevkiyatını kayıt altına alır."
+          ]
+        },
+        {
+          "heading": "Gönderen ve Alıcı",
+          "paragraphs": [
+            "Sevkiyat Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak yapılmış ve Rafelya · Selçuklu mağazasına teslim edilmiştir.",
+            "SUT-001-A partisinden 600 kutu ürün, mağazada mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 MS 1786 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 05:50, varış saati 13:50 olarak kaydedilmiştir; yük 2 palet hâlinde taşınmıştır.",
+            "Taşıma sıcaklığı +2 / +6 °C soğuk zincir olarak belirtilmiştir. Taşıma ortam sıcaklığı kayıtlıdır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Sevk tarihi"],
+        "rows": [
+          ["SUT-001-A", "Yelmira Tam Yağlı Süt", "600 kutu", "2", "28 Kasım 2026"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Teslim alan: Mağaza mal kabul görevlisi."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat sorumlusu"
+    },
+    "EV-SEVK-YOG-001-A": {
+      "title": "Sevk İrsaliyesi – Yelmira Süzme Yoğurt / YOG-001-A",
+      "sections": [
+        {
+          "heading": "Belge ve Düzenleyen Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. (Lojistik Merkezi 2. Blok No:54, Selçuklu/Konya; tel. 0 (480) 320 34 31) tarafından ROT-SI-2026-8734 belge numarası ve C663644 irsaliye numarasıyla 30 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Belge, YOG-001-A partisine ait Yelmira Süzme Yoğurt sevkiyatını kayıt altına alır."
+          ]
+        },
+        {
+          "heading": "Gönderen ve Alıcı",
+          "paragraphs": [
+            "Sevkiyat Yelmira · Bolu Süt İşleme Tesisi çıkışlı olarak yapılmış ve Rafelya · Selçuklu mağazasına teslim edilmiştir.",
+            "YOG-001-A partisinden 600 kap ürün, mağazada mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 JH 6494 plakalı araçla gerçekleştirilmiştir. Araç çıkış saati 08:40, varış saati 15:20 olarak kaydedilmiştir; yük 6 palet hâlinde taşınmıştır.",
+            "Taşıma sıcaklığı +2 / +6 °C soğuk zincir olarak belirtilmiştir. Taşıma ortam sıcaklığı kayıtlıdır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Sevk tarihi"],
+        "rows": [
+          ["YOG-001-A", "Yelmira Süzme Yoğurt", "600 kap", "6", "30 Kasım 2026"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Teslim alan: Mağaza mal kabul görevlisi."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat sorumlusu"
+    },
+    "EV-SUT-001-A": {
+      "title": "Üretim Kaydı – Yelmira Tam Yağlı Süt / SUT-001-A",
+      "sections": [
+        {
+          "heading": "Üretim Bilgileri",
+          "paragraphs": [
+            "Bu üretim kaydı, Yelmira Süt ve Süt Ürünleri A.Ş. (Lojistik Merkezi 2. Blok No:42, Merkez/Bolu; tel. 0 (319) 526 34 38) tarafından YEL-UK-2026-4784 belge numarasıyla 25 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Yelmira · Bolu Süt İşleme Tesisi'nde 25 Kasım 2026 tarihinde, Yelmira · UHT süt ve ayran hattı üzerinde Yelmira Tam Yağlı Süt (UHT tam yağlı inek sütü) üretilmiştir. Üretim 1. vardiyada 07:20 – 15:50 saatleri arasında 3 operatörle yürütülmüş, hat hızı dakikada 92 paket olarak kaydedilmiştir."
+          ]
+        },
+        {
+          "heading": "Parti ve Miktar",
+          "paragraphs": [
+            "Bitmiş parti numarası SUT-001-A, tesis parti kodu YLM-001-261125-A'dır. Üretim miktarı 3000 kutu olup birim başına gramaj 1000 g'dır.",
+            "Son tüketim tarihi 25 Mart 2027 olarak kayıtlıdır."
+          ]
+        },
+        {
+          "heading": "Girdiler, İçerik ve Alerjen Beyanı",
+          "paragraphs": [
+            "İzlenen girdi: Çiğ inek sütü partisi HM-CIGSUT-YLM.",
+            "Etiket içerik beyanı: inek sütü (%3,3 yağ). Alerjen beyanı: süt içerir. Alerjen içeren izlenen girdi: Çiğ inek sütü."
+          ]
+        },
+        {
+          "heading": "Proses Kontrolleri",
+          "paragraphs": [
+            "Üretim süresince 9 metal dedektör kontrolü yapılmış, gramaj kontrolü için 35 numune alınmıştır. Bu kontrollerin sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Parti", "SUT-001-A"],
+          ["Tesis parti kodu", "YLM-001-261125-A"],
+          ["Ürün", "Yelmira Tam Yağlı Süt (UHT tam yağlı inek sütü)"],
+          ["Üretim tarihi", "25 Kasım 2026"],
+          ["Son tüketim tarihi", "25 Mart 2027"],
+          ["Miktar", "3000 kutu"],
+          ["Birim gramaj", "1000 g"],
+          ["İzlenen girdi", "Çiğ inek sütü partisi HM-CIGSUT-YLM"],
+          ["Alerjen beyanı", "süt"],
+          ["Hat", "Yelmira · UHT süt ve ayran hattı"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, parti bazlı izlenebilirlik kapsamında üretim tesisi tarafından tutulmuştur."
+      ],
+      "signatory_role": "Üretim sorumlusu"
+    },
+    "EV-TMZ-LRV-HAT-1-01": {
+      "title": "Hat Geçiş Temizliği Kaydı – LRV-HAT-1 (Lorvena · Bisküvi hattı 1)",
+      "sections": [
+        {
+          "heading": "Hat ve Geçiş Bilgisi",
+          "paragraphs": [
+            "Bu kayıt, Lorvena Gıda Sanayi A.Ş. (Lojistik Merkezi 2. Blok No:62, Merkez/Bolu; tel. 0 (270) 525 39 77) tarafından LOR-TM-2026-1680 belge numarasıyla 12 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Temizlik, Lorvena · Bisküvi hattı 1 (LRV-HAT-1) üzerinde KRM-001-A partisinden (Lorvena Kakaolu Krem · parti A) sonra, BIS-004-A partisinden (Lorvena Petibör · parti A) önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Temizliğe saat 15:20'de başlanmış, işlem 45 dakika sürmüştür. Temizlikte Kleros AF-2 alkali köpük deterjanı ve 63 °C su kullanılmış, 2 kez durulama yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Kayıtlı yöntem ve kontrol: Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+            "Alerjen doğrulaması: protein yüzey testiyle doğrulandı. Kontrol eden: Vardiya kalite sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Hat", "Lorvena · Bisküvi hattı 1"],
+          ["Tarih", "12 Kasım 2026"],
+          ["Önceki parti / ürün", "KRM-001-A / Lorvena Kakaolu Krem · parti A"],
+          ["Sonraki parti / ürün", "BIS-004-A / Lorvena Petibör · parti A"],
+          ["Başlangıç saati", "15:20"],
+          ["Süre", "45 dakika"],
+          ["Deterjan", "Kleros AF-2 alkali köpük deterjanı"],
+          ["Su sıcaklığı", "63 °C"],
+          ["Durulama sayısı", "2"],
+          ["Alerjen doğrulaması", "protein yüzey testiyle doğrulandı"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, hat geçişlerinde alerjen yönetimi kapsamında tutulan hat geçiş temizliği kayıtlarının parçasıdır."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    },
+    "EV-TMZ-LRV-HAT-2-01": {
+      "title": "Hat Geçiş Temizliği Kaydı – LRV-HAT-2 (Lorvena · Gofret ve çikolata hattı 2)",
+      "sections": [
+        {
+          "heading": "Hat ve Geçiş Bilgisi",
+          "paragraphs": [
+            "Bu kayıt, Lorvena Gıda Sanayi A.Ş. (Tarım Yolu Küme Evleri No:54, Bornova/İzmir; tel. 0 (256) 989 58 56) tarafından LOR-TM-2026-2959 belge numarasıyla 6 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Temizlik, Lorvena · Gofret ve çikolata hattı 2 (LRV-HAT-2) üzerinde GOF-001-A partisinden (Nobira Fındıklı Gofret · parti A) sonra, CIK-001-A partisinden (Nobira Sütlü Tablet · parti A) önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Temizliğe saat 16:40'ta başlanmış, işlem 50 dakika sürmüştür. Temizlikte Varnet CL-4 alkali temizleyici ve 55 °C su kullanılmış, 3 kez durulama yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Kayıtlı yöntem ve kontrol: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+            "Alerjen doğrulaması: alerjen kalıntısı test edilmedi. Kontrol eden: Vardiya kalite sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Hat", "Lorvena · Gofret ve çikolata hattı 2"],
+          ["Tarih", "6 Kasım 2026"],
+          ["Önceki parti / ürün", "GOF-001-A / Nobira Fındıklı Gofret · parti A"],
+          ["Sonraki parti / ürün", "CIK-001-A / Nobira Sütlü Tablet · parti A"],
+          ["Başlangıç saati", "16:40"],
+          ["Süre", "50 dakika"],
+          ["Deterjan", "Varnet CL-4 alkali temizleyici"],
+          ["Su sıcaklığı", "55 °C"],
+          ["Durulama sayısı", "3"],
+          ["Alerjen doğrulaması", "alerjen kalıntısı test edilmedi"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, hat geçişlerinde alerjen yönetimi kapsamında tutulan hat geçiş temizliği kayıtlarının parçasıdır."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    },
+    "EV-TMZ-VL-HAT-02-01": {
+      "title": "Hat Geçiş Temizliği Kaydı – VL-HAT-02 (Velnora · Çıtır ürünler hattı 2)",
+      "sections": [
+        {
+          "heading": "Hat ve Geçiş Bilgisi",
+          "paragraphs": [
+            "Bu kayıt, Velnora Atıştırmalık Gıda A.Ş. (Tarım Yolu Küme Evleri No:13, Yunusemre/Manisa; tel. 0 (225) 871 46 33) tarafından VEL-TM-2026-8445 belge numarasıyla 16 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Temizlik, Velnora · Çıtır ürünler hattı 2 (VL-HAT-02) üzerinde KRK-001-A partisinden (Tanelio Susamlı Çubuk · parti A) sonra, BIS-003-A partisinden (Tanelio Pofira · parti A) önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Temizliğe saat 15:40'ta başlanmış, işlem 50 dakika sürmüştür. Temizlikte Varnet CL-4 alkali temizleyici ve 55 °C su kullanılmış, 3 kez durulama yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Kayıtlı yöntem ve kontrol: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+            "Alerjen doğrulaması: alerjen kalıntısı test edilmedi. Kontrol eden: Vardiya kalite sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Hat", "Velnora · Çıtır ürünler hattı 2"],
+          ["Tarih", "16 Kasım 2026"],
+          ["Önceki parti / ürün", "KRK-001-A / Tanelio Susamlı Çubuk · parti A"],
+          ["Sonraki parti / ürün", "BIS-003-A / Tanelio Pofira · parti A"],
+          ["Başlangıç saati", "15:40"],
+          ["Süre", "50 dakika"],
+          ["Deterjan", "Varnet CL-4 alkali temizleyici"],
+          ["Su sıcaklığı", "55 °C"],
+          ["Durulama sayısı", "3"],
+          ["Alerjen doğrulaması", "alerjen kalıntısı test edilmedi"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, hat geçişlerinde alerjen yönetimi kapsamında tutulan hat geçiş temizliği kayıtlarının parçasıdır."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    },
+    "EV-TMZ-VL-HAT-02-02": {
+      "title": "Hat Geçiş Temizliği Kaydı – VL-HAT-02 (Velnora · Çıtır ürünler hattı 2)",
+      "sections": [
+        {
+          "heading": "Hat ve Geçiş Bilgisi",
+          "paragraphs": [
+            "Bu kayıt, Velnora Atıştırmalık Gıda A.Ş. (Fabrikalar Caddesi No:13, Gebze/Kocaeli; tel. 0 (346) 763 66 15) tarafından VEL-TM-2026-4793 belge numarasıyla 17 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Temizlik, Velnora · Çıtır ürünler hattı 2 (VL-HAT-02) üzerinde BIS-003-A partisinden (Tanelio Pofira · parti A) sonra, BIS-003-B partisinden (Tanelio Pofira · parti B) önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Temizliğe saat 16:20'de başlanmış, işlem 50 dakika sürmüştür. Temizlikte Kleros AF-2 alkali köpük deterjanı ve 64 °C su kullanılmış, 3 kez durulama yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Kayıtlı yöntem ve kontrol: Ürün geçişinde temizlik yapıldı; yalnız gözle kontrol edildi, alerjen kalıntısı test edilmedi.",
+            "Alerjen doğrulaması: alerjen kalıntısı test edilmedi. Kontrol eden: Vardiya kalite sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Hat", "Velnora · Çıtır ürünler hattı 2"],
+          ["Tarih", "17 Kasım 2026"],
+          ["Önceki parti / ürün", "BIS-003-A / Tanelio Pofira · parti A"],
+          ["Sonraki parti / ürün", "BIS-003-B / Tanelio Pofira · parti B"],
+          ["Başlangıç saati", "16:20"],
+          ["Süre", "50 dakika"],
+          ["Deterjan", "Kleros AF-2 alkali köpük deterjanı"],
+          ["Su sıcaklığı", "64 °C"],
+          ["Durulama sayısı", "3"],
+          ["Alerjen doğrulaması", "alerjen kalıntısı test edilmedi"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, hat geçişlerinde alerjen yönetimi kapsamında tutulan hat geçiş temizliği kayıtlarının parçasıdır."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    },
+    "EV-TMZ-YLM-HAT-1-01": {
+      "title": "Hat Geçiş Temizliği Kaydı – YLM-HAT-1 (Yelmira · UHT süt ve ayran hattı)",
+      "sections": [
+        {
+          "heading": "Hat ve Geçiş Bilgisi",
+          "paragraphs": [
+            "Bu kayıt, Yelmira Süt ve Süt Ürünleri A.Ş. (Sanayi Mahallesi Değirmen Sokak No:46, Ceyhan/Adana; tel. 0 (466) 967 44 60) tarafından YEL-TM-2026-3170 belge numarasıyla 28 Kasım 2026 tarihinde düzenlenmiştir.",
+            "Temizlik, Yelmira · UHT süt ve ayran hattı (YLM-HAT-1) üzerinde SUT-001-A partisinden (Yelmira Tam Yağlı Süt · parti A) sonra, AYR-001-A partisinden (Yelmira Ayran · parti A) önce yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Temizlik Yöntemi",
+          "paragraphs": [
+            "Temizliğe saat 15:20'de başlanmış, işlem 60 dakika sürmüştür. Temizlikte Varnet CL-4 alkali temizleyici ve 65 °C su kullanılmış, 3 kez durulama yapılmıştır."
+          ]
+        },
+        {
+          "heading": "Kontrol ve Doğrulama",
+          "paragraphs": [
+            "Kayıtlı yöntem ve kontrol: Alerjen temizliği yapıldı; protein yüzey testi (swab) ile doğrulandı.",
+            "Alerjen doğrulaması: protein yüzey testiyle doğrulandı. Kontrol eden: Vardiya kalite sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Kayıt"],
+        "rows": [
+          ["Hat", "Yelmira · UHT süt ve ayran hattı"],
+          ["Tarih", "28 Kasım 2026"],
+          ["Önceki parti / ürün", "SUT-001-A / Yelmira Tam Yağlı Süt · parti A"],
+          ["Sonraki parti / ürün", "AYR-001-A / Yelmira Ayran · parti A"],
+          ["Başlangıç saati", "15:20"],
+          ["Süre", "60 dakika"],
+          ["Deterjan", "Varnet CL-4 alkali temizleyici"],
+          ["Su sıcaklığı", "65 °C"],
+          ["Durulama sayısı", "3"],
+          ["Alerjen doğrulaması", "protein yüzey testiyle doğrulandı"]
+        ]
+      },
+      "notes": [
+        "Bu belge SENTETİK KAYIT niteliğindedir ve eğitim amaçlı izlenebilirlik senaryosu için hazırlanmıştır.",
+        "Kayıt, hat geçişlerinde alerjen yönetimi kapsamında tutulan hat geçiş temizliği kayıtlarının parçasıdır."
+      ],
+      "signatory_role": "Vardiya kalite sorumlusu"
+    }
+  }
+}

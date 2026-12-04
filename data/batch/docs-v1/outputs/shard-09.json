@@ -1,0 +1,349 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-SEVK-CIK-001-A": {
+      "title": "Sevk İrsaliyesi – Nobira Sütlü Tablet / CIK-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 9 Kasım 2026 tarihinde ROT-SI-2026-5446 belge numarası ve C882939 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Tarım Yolu Küme Evleri No:51, Gebze/Kocaeli. Telefon: 0 (252) 963 89 58."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre CIK-001-A partisine ait 600 paket Nobira Sütlü Tablet, 9 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 41 CU 4752 plakalı araçla yapılmıştır. Çıkış saati 05:40, varış saati 14:15 olarak kaydedilmiştir. Yük 6 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 13–20 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["CIK-001-A", "Nobira Sütlü Tablet", "600 paket", "6", "ortam sıcaklığı 13–20 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-CPS-001-A": {
+      "title": "Sevk İrsaliyesi – Kumbel Klasik Tuzlu / CPS-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 21 Kasım 2026 tarihinde ROT-SI-2026-9673 belge numarası ve E364435 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Tarım Yolu Küme Evleri No:73, Selçuklu/Konya. Telefon: 0 (398) 474 35 53."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Kumbel · Niğde Cips Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre CPS-001-A partisine ait 600 paket Kumbel Klasik Tuzlu, 21 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 GB 8291 plakalı araçla yapılmıştır. Çıkış saati 07:50, varış saati 17:30 olarak kaydedilmiştir. Yük 5 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 13–19 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["CPS-001-A", "Kumbel Klasik Tuzlu", "600 paket", "5", "ortam sıcaklığı 13–19 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-CPS-002-A": {
+      "title": "Sevk İrsaliyesi – Kumbel Peynirli Mısır / CPS-002-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 23 Kasım 2026 tarihinde ROT-SI-2026-8864 belge numarası ve B395134 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Fabrikalar Caddesi No:95, Selçuklu/Konya. Telefon: 0 (403) 354 83 59."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Kumbel · Niğde Cips Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre CPS-002-A partisine ait 600 paket Kumbel Peynirli Mısır, 23 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 LTS 6276 plakalı araçla yapılmıştır. Çıkış saati 10:00, varış saati 15:45 olarak kaydedilmiştir. Yük 5 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 14–22 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["CPS-002-A", "Kumbel Peynirli Mısır", "600 paket", "5", "ortam sıcaklığı 14–22 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-CPS-003-A": {
+      "title": "Sevk İrsaliyesi – Kumbel Acı Biberli / CPS-003-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 22 Kasım 2026 tarihinde ROT-SI-2026-4205 belge numarası ve E897697 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Lojistik Merkezi 2. Blok No:96, Selçuklu/Konya. Telefon: 0 (215) 596 92 12."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Kumbel · Niğde Cips Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre CPS-003-A partisine ait 600 paket Kumbel Acı Biberli, 22 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 AEN 637 plakalı araçla yapılmıştır. Çıkış saati 10:30, varış saati 14:20 olarak kaydedilmiştir. Yük 1 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 16–18 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["CPS-003-A", "Kumbel Acı Biberli", "600 paket", "1", "ortam sıcaklığı 16–18 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-GOF-001-A": {
+      "title": "Sevk İrsaliyesi – Nobira Fındıklı Gofret / GOF-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 8 Kasım 2026 tarihinde ROT-SI-2026-8824 belge numarası ve F674300 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Tarım Yolu Küme Evleri No:65, Gebze/Kocaeli. Telefon: 0 (352) 581 43 18."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre GOF-001-A partisine ait 600 paket Nobira Fındıklı Gofret, 8 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 41 DHC 6205 plakalı araçla yapılmıştır. Çıkış saati 07:45, varış saati 13:20 olarak kaydedilmiştir. Yük 1 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 12–20 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["GOF-001-A", "Nobira Fındıklı Gofret", "600 paket", "1", "ortam sıcaklığı 12–20 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-KRK-001-A": {
+      "title": "Sevk İrsaliyesi – Tanelio Susamlı Çubuk / KRK-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 17 Kasım 2026 tarihinde ROT-SI-2026-1685 belge numarası ve D463528 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:72, Selçuklu/Konya. Telefon: 0 (338) 726 33 54."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Velnora · Selçuklu Atıştırmalık Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre KRK-001-A partisine ait 600 paket Tanelio Susamlı Çubuk, 17 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 BCK 3076 plakalı araçla yapılmıştır. Çıkış saati 05:50, varış saati 17:30 olarak kaydedilmiştir. Yük 4 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 12–17 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["KRK-001-A", "Tanelio Susamlı Çubuk", "600 paket", "4", "ortam sıcaklığı 12–17 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-KRM-001-A": {
+      "title": "Sevk İrsaliyesi – Lorvena Kakaolu Krem / KRM-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 13 Kasım 2026 tarihinde ROT-SI-2026-6836 belge numarası ve A922620 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Sanayi Mahallesi Değirmen Sokak No:76, Gebze/Kocaeli. Telefon: 0 (436) 610 42 62."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Lorvena · Gebze Bisküvi ve Çikolata Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre KRM-001-A partisine ait 600 paket Lorvena Kakaolu Krem, 13 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 41 EZV 2317 plakalı araçla yapılmıştır. Çıkış saati 05:20, varış saati 11:40 olarak kaydedilmiştir. Yük 3 palet hâlinde taşınmıştır.",
+            "Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 15–21 °C."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["KRM-001-A", "Lorvena Kakaolu Krem", "600 paket", "3", "ortam sıcaklığı 15–21 °C"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    },
+    "EV-SEVK-PNR-001-A": {
+      "title": "Sevk İrsaliyesi – Yelmira Klasik Beyaz / PNR-001-A",
+      "sections": [
+        {
+          "heading": "Düzenleyen ve Belge Bilgileri",
+          "paragraphs": [
+            "Bu sevk irsaliyesi, taşıyıcı sıfatıyla Rotiva Lojistik A.Ş. tarafından 18 Kasım 2026 tarihinde ROT-SI-2026-2131 belge numarası ve A446758 irsaliye numarası ile düzenlenmiştir.",
+            "Düzenleyen adresi: Organize Sanayi Bölgesi 3. Cadde No:94, Selçuklu/Konya. Telefon: 0 (386) 382 14 42."
+          ]
+        },
+        {
+          "heading": "Gönderen, Alıcı ve Sevk Edilen Ürün",
+          "paragraphs": [
+            "Sevkiyat Yelmira · Bolu Süt İşleme Tesisi çıkışlıdır; teslim noktası Rafelya · Selçuklu mağazasıdır.",
+            "Kayda göre PNR-001-A partisine ait 600 teneke Yelmira Klasik Beyaz, 18 Kasım 2026 tarihinde Rafelya Selçuklu mağazasına teslim edilmiştir."
+          ]
+        },
+        {
+          "heading": "Taşıma Bilgileri",
+          "paragraphs": [
+            "Taşıma, Rotiva Lojistik A.Ş. tarafından 42 JV 6165 plakalı araçla yapılmıştır. Çıkış saati 05:20, varış saati 15:00 olarak kaydedilmiştir. Yük 4 palet hâlinde taşınmıştır.",
+            "Kayda göre taşıma sıcaklığı kayıtlıdır; irsaliyede belirtilen taşıma koşulu: +2 / +6 °C soğuk zincir."
+          ]
+        },
+        {
+          "heading": "Teslim",
+          "paragraphs": [
+            "Ürünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parti", "Ürün", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["PNR-001-A", "Yelmira Klasik Beyaz", "600 teneke", "4", "+2 / +6 °C soğuk zincir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir.",
+        "Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır."
+      ],
+      "signatory_role": "Taşıyıcı firma sevkiyat operasyon sorumlusu"
+    }
+  }
+}

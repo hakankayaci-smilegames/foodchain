@@ -1,0 +1,11 @@
+{
+ "run": "docs-v1",
+ "kind": "document",
+ "dataset": "foodatlas-shelf-v1",
+ "jobs": 83,
+ "created": "2026-12-04T09:43:29+00:00",
+ "prompt_sha256": [
+  "8c216487b5db2969db3e67df1405a87d88bb88620d304408bbfa5639b3774cd2"
+ ],
+ "protocol": "Claude Code alt ajanları: her ajana yalnız kendi parça dosyası (sistem istemi + işlerin bağlam metni) verildi; başka dosya okumaması, kural motoru kararını, altın cevapları ve depoyu görmemesi istendi. Çıktılar içe alınırken kaynak doğrulayıcı ve kural motoru denetiminden geçirildi."
+}

@@ -1,0 +1,364 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-HM-YULAF--01": {
+      "title": "Hammadde Kabul Kaydı – Yulaf ezmesi · HM-YULAF--01",
+      "sections": [
+        {
+          "heading": "Belge ve düzenleyen bilgileri",
+          "paragraphs": [
+            "Belge No: TAN-HK-2026-6529. Belge tarihi: 28 Ekim 2026. Bu kayıt sentetik bir kayıttır.",
+            "Düzenleyen: Tanevra Değirmencilik A.Ş., Tarım Yolu Küme Evleri No:50, Karatay/Konya. Tel: 0 (363) 864 48 26."
+          ]
+        },
+        {
+          "heading": "Hammadde ve kaynak bilgisi",
+          "paragraphs": [
+            "HM-YULAF--01 numaralı yulaf ezmesi partisi Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 kaynağından alınmış olup Tanevra · Karatay Öğütme Tesisi tarafından işlenmiştir.",
+            "Kabul tarihi 28 Ekim 2026, kabul edilen miktar 1200 kg olarak kayda geçirilmiştir."
+          ]
+        },
+        {
+          "heading": "Kabul sırasında kaydedilen bilgiler",
+          "paragraphs": [
+            "Hammadde 42 MR 6135 plakalı araçla saat 13:30'da tesise gelmiştir. Kabulde ürün sıcaklığı 22 °C, nem %11,4 olarak kaydedilmiştir.",
+            "Ambalaj şekli 1000 kg big-bag olup parti Depo A-1 alanına yerleştirilmiştir. Teslim alan: Hammadde kabul sorumlusu."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kayıt alanı", "Değer"],
+        "rows": [
+          ["Parti", "HM-YULAF--01"],
+          ["Hammadde", "Yulaf ezmesi"],
+          ["Miktar", "1200 kg"],
+          ["Kabul tarihi", "28 Ekim 2026"],
+          ["Kaynak", "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12"],
+          ["İşleyen tesis", "Tanevra · Karatay Öğütme Tesisi"],
+          ["Araç plakası", "42 MR 6135"],
+          ["Geliş saati", "13:30"],
+          ["Ürün sıcaklığı / Nem", "22 °C / %11,4"],
+          ["Ambalaj / Depo yeri", "1000 kg big-bag / Depo A-1"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayıttır.",
+        "Kabulde yapılan analiz veya duyusal kontrol sonuçları kayıtlı değildir."
+      ],
+      "signatory_role": "Hammadde Kabul Sorumlusu"
+    },
+    "EV-KRK-001-A": {
+      "title": "Üretim Kaydı – Tanelio Susamlı Çubuk / KRK-001-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Belge No: VEL-UK-2026-6498. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş., Lojistik Merkezi 2. Blok No:43, Selçuklu/Konya. Tel: 0 (272) 684 83 40.",
+            "Velnora · Selçuklu Atıştırmalık Tesisi'nde 14 Kasım 2026 tarihinde Velnora · Çıtır ürünler hattı 2 üzerinde Tanelio Susamlı Çubuk (Susamlı tuzlu kraker) üretilmiştir. Bitmiş parti KRK-001-A, tesis parti kodu -01-001-261114-A; miktar 3000 paket, birim başına 150 g.",
+            "Son tüketim tarihi: 11 Ağustos 2027."
+          ]
+        },
+        {
+          "heading": "Hat ve vardiya kayıtları",
+          "paragraphs": [
+            "Üretim 3. vardiyada saat 07:40'ta başlamış ve 14:30'da tamamlanmıştır. Hat hızı 41 paket/dk olarak kaydedilmiştir.",
+            "Metal dedektör kontrol sayısı 12, gramaj kontrol numune sayısı 20 olarak kayda geçmiştir. Hatta görev alan operatör sayısı 7'dir."
+          ]
+        },
+        {
+          "heading": "İzlenen girdiler ve etiket beyanları",
+          "paragraphs": [
+            "İzlenen girdiler: Buğday unu partisi HM-UN--01, Susam partisi HM-SUSAM--01, Ayçiçek yağı partisi HM-AYCICE--01. Alerjen içeren izlenen girdiler: Buğday unu, Susam.",
+            "Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+            "Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kayıt alanı", "Değer"],
+        "rows": [
+          ["Parti", "KRK-001-A"],
+          ["Ürün", "Tanelio Susamlı Çubuk (Susamlı tuzlu kraker)"],
+          ["Üretim tarihi", "14 Kasım 2026"],
+          ["Son tüketim tarihi", "11 Ağustos 2027"],
+          ["Tesis parti kodu", "-01-001-261114-A"],
+          ["Miktar", "3000 paket, birim başına 150 g"],
+          ["Hat", "Velnora · Çıtır ürünler hattı 2"],
+          ["Vardiya / saat", "3. vardiya, 07:40–14:30"],
+          ["İzlenen girdi partileri", "HM-UN--01, HM-SUSAM--01, HM-AYCICE--01"],
+          ["Alerjen / önlem beyanı", "Gluten, susam içerir / Eser miktarda süt içerebilir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayıttır.",
+        "Metal dedektör ve gramaj kontrollerinin sonuçları bu kayıtta yer almamaktadır; sonuçlar kayıtlı değildir."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-KRM-001-A": {
+      "title": "Üretim Kaydı – Lorvena Kakaolu Krem / KRM-001-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Belge No: LOR-UK-2026-9145. Düzenleyen: Lorvena Gıda Sanayi A.Ş., Fabrikalar Caddesi No:7, Gebze/Kocaeli. Tel: 0 (254) 540 83 14.",
+            "Lorvena · Gebze Bisküvi ve Çikolata Tesisi'nde 10 Kasım 2026 tarihinde Lorvena · Bisküvi hattı 1 üzerinde Lorvena Kakaolu Krem (Kakaolu kremalı sandviç bisküvi) üretilmiştir. Bitmiş parti KRM-001-A, tesis parti kodu LRV-001-261110-A; miktar 3000 paket, birim başına 100 g.",
+            "Son tüketim tarihi: 6 Eylül 2027."
+          ]
+        },
+        {
+          "heading": "Hat ve vardiya kayıtları",
+          "paragraphs": [
+            "Üretim 2. vardiyada saat 09:45'te başlamış ve 16:50'de tamamlanmıştır. Hat hızı 73 paket/dk olarak kaydedilmiştir.",
+            "Metal dedektör kontrol sayısı 9, gramaj kontrol numune sayısı 33 olarak kayda geçmiştir. Hatta görev alan operatör sayısı 6'dır."
+          ]
+        },
+        {
+          "heading": "İzlenen girdiler ve etiket beyanları",
+          "paragraphs": [
+            "İzlenen girdiler: Buğday unu partisi HM-UN-LRV, Şeker partisi HM-SEKER-LRV, Kakao partisi HM-KAKAO-LRV, Süt tozu partisi HM-SUTTOZ-LRV. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (palm, ayçiçek), kakao (%4,5), glikoz şurubu, süt tozu, kabartıcılar (amonyum bikarbonat, sodyum bikarbonat), emülgatör (soya lesitini), tuz, aroma verici (vanilin).",
+            "Alerjen beyanı: gluten, süt, soya içerir. Önlem beyanı: eser miktarda fındık içerebilir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kayıt alanı", "Değer"],
+        "rows": [
+          ["Parti", "KRM-001-A"],
+          ["Ürün", "Lorvena Kakaolu Krem (Kakaolu kremalı sandviç bisküvi)"],
+          ["Üretim tarihi", "10 Kasım 2026"],
+          ["Son tüketim tarihi", "6 Eylül 2027"],
+          ["Tesis parti kodu", "LRV-001-261110-A"],
+          ["Miktar", "3000 paket, birim başına 100 g"],
+          ["Hat", "Lorvena · Bisküvi hattı 1"],
+          ["Vardiya / saat", "2. vardiya, 09:45–16:50"],
+          ["İzlenen girdi partileri", "HM-UN-LRV, HM-SEKER-LRV, HM-KAKAO-LRV, HM-SUTTOZ-LRV"],
+          ["Alerjen / önlem beyanı", "Gluten, süt, soya içerir / Eser miktarda fındık içerebilir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayıttır.",
+        "Metal dedektör ve gramaj kontrollerinin sonuçları bu kayıtta yer almamaktadır; sonuçlar kayıtlı değildir."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-PNR-001-A": {
+      "title": "Üretim Kaydı – Yelmira Klasik Beyaz / PNR-001-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Belge No: YEL-UK-2026-9013. Düzenleyen: Yelmira Süt ve Süt Ürünleri A.Ş., Organize Sanayi Bölgesi 3. Cadde No:16, Merkez/Bolu. Tel: 0 (270) 991 25 93.",
+            "Yelmira · Bolu Süt İşleme Tesisi'nde 15 Kasım 2026 tarihinde Yelmira · Yoğurt ve peynir hattı üzerinde Yelmira Klasik Beyaz (Tam yağlı inek beyaz peyniri) üretilmiştir. Bitmiş parti PNR-001-A, tesis parti kodu YLM-001-261115-A; miktar 3000 teneke, birim başına 500 g.",
+            "Son tüketim tarihi: 13 Temmuz 2027."
+          ]
+        },
+        {
+          "heading": "Hat ve vardiya kayıtları",
+          "paragraphs": [
+            "Üretim 3. vardiyada saat 09:50'de başlamış ve 16:40'ta tamamlanmıştır. Hat hızı 85 teneke/dk olarak kaydedilmiştir.",
+            "Metal dedektör kontrol sayısı 9, gramaj kontrol numune sayısı 26 olarak kayda geçmiştir. Hatta görev alan operatör sayısı 4'tür."
+          ]
+        },
+        {
+          "heading": "İzlenen girdiler ve etiket beyanları",
+          "paragraphs": [
+            "İzlenen girdiler: Çiğ inek sütü partisi HM-CIGSUT-YLM, Peynir mayası (mikrobiyal) partisi HM-PEYNIR-YLM. Alerjen içeren izlenen girdiler: Çiğ inek sütü.",
+            "Etiket içerik beyanı: pastörize inek sütü, tuz, peynir mayası (mikrobiyal), peynir kültürü, kalsiyum klorür.",
+            "Alerjen beyanı: süt içerir. Önlem beyanı: kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Kayıt alanı", "Değer"],
+        "rows": [
+          ["Parti", "PNR-001-A"],
+          ["Ürün", "Yelmira Klasik Beyaz (Tam yağlı inek beyaz peyniri)"],
+          ["Üretim tarihi", "15 Kasım 2026"],
+          ["Son tüketim tarihi", "13 Temmuz 2027"],
+          ["Tesis parti kodu", "YLM-001-261115-A"],
+          ["Miktar", "3000 teneke, birim başına 500 g"],
+          ["Hat", "Yelmira · Yoğurt ve peynir hattı"],
+          ["Vardiya / saat", "3. vardiya, 09:50–16:40"],
+          ["İzlenen girdi partileri", "HM-CIGSUT-YLM, HM-PEYNIR-YLM"],
+          ["Alerjen / önlem beyanı", "Süt içerir / Kayıtlı değildir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayıttır.",
+        "Metal dedektör ve gramaj kontrollerinin sonuçları bu kayıtta yer almamaktadır; sonuçlar kayıtlı değildir."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-RAP-CPS-001-A-1": {
+      "title": "Laboratuvar Analiz Raporu – Kumbel Klasik Tuzlu / CPS-001-A",
+      "sections": [
+        {
+          "heading": "Rapor ve laboratuvar bilgileri",
+          "paragraphs": [
+            "Rapor No: RAP-CPS-001-A-1, rapor sürümü: 1. Rapor tarihi: 24 Kasım 2026. Akreditasyon No: AB-295-T.",
+            "Düzenleyen: Kalvion Gıda Analiz Laboratuvarı, Fabrikalar Caddesi No:45, Selçuklu/Konya. Tel: 0 (212) 604 75 88."
+          ]
+        },
+        {
+          "heading": "Numune bilgileri",
+          "paragraphs": [
+            "Numune No: NMN-CPS-001-A-1. Numune, Kumbel Klasik Tuzlu ürününün CPS-001-A partisinden 19 Kasım 2026 tarihinde alınmıştır.",
+            "Numune miktarı 500 g olup numune laboratuvara 20 Kasım 2026 tarihinde ulaşmıştır."
+          ]
+        },
+        {
+          "heading": "Yöntem ve sonuçlar",
+          "paragraphs": [
+            "Akrilamid parametresi LC-MS/MS (sentetik yöntem kodu M-30) ile analiz edilmiştir. Ölçüm sınırı (LOQ) 20.0 µg/kg'dır.",
+            "Numunede akrilamid 410.0 µg/kg olarak ölçülmüştür. Beyan edilen ölçüm belirsizliği %20'dir."
+          ]
+        },
+        {
+          "heading": "Sonuçların yasal sınırla ilişkisi",
+          "paragraphs": [
+            "Sonuçlar yasal sınırla karşılaştırılmamıştır. Kayıtta bu parametre için yasal sınır tanımlanmamıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parametre", "Yöntem", "Sonuç", "LOQ", "Yasal sınır"],
+        "rows": [
+          ["Akrilamid", "LC-MS/MS (sentetik yöntem kodu M-30)", "410.0 µg/kg", "20.0 µg/kg", "Tanımlı değil"]
+        ]
+      },
+      "notes": [
+        "Bu rapor sentetik bir kayıttır.",
+        "Sonuçlar yalnızca analiz edilen numuneye aittir."
+      ],
+      "signatory_role": "Laboratuvar Teknik Müdürü"
+    },
+    "EV-RAP-GOF-001-A-1": {
+      "title": "Laboratuvar Analiz Raporu – Nobira Fındıklı Gofret / GOF-001-A",
+      "sections": [
+        {
+          "heading": "Rapor ve laboratuvar bilgileri",
+          "paragraphs": [
+            "Rapor No: RAP-GOF-001-A-1, rapor sürümü: 1. Rapor tarihi: 9 Kasım 2026. Akreditasyon No: AB-555-T.",
+            "Düzenleyen: Kalvion Gıda Analiz Laboratuvarı, Organize Sanayi Bölgesi 3. Cadde No:76, Karatay/Konya. Tel: 0 (466) 980 60 45."
+          ]
+        },
+        {
+          "heading": "Numune bilgileri",
+          "paragraphs": [
+            "Numune No: NMN-GOF-001-A-1. Numune, Nobira Fındıklı Gofret ürününün GOF-001-A partisinden 6 Kasım 2026 tarihinde alınmıştır.",
+            "Numune miktarı 250 g olup numune laboratuvara 7 Kasım 2026 tarihinde ulaşmıştır."
+          ]
+        },
+        {
+          "heading": "Yöntem ve sonuçlar",
+          "paragraphs": [
+            "Aflatoksin B1 parametresi HPLC-FLD (sentetik yöntem kodu M-21) ile analiz edilmiştir. Ölçüm sınırı (LOQ) 0.2 µg/kg'dır.",
+            "Numunede aflatoksin B1 0.6 µg/kg olarak ölçülmüştür. Beyan edilen ölçüm belirsizliği %18'dir."
+          ]
+        },
+        {
+          "heading": "Sonuçların yasal sınırla ilişkisi",
+          "paragraphs": [
+            "Sonuçlar yasal sınırla karşılaştırılmamıştır. Kayıtta bu parametre için yasal sınır tanımlanmamıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parametre", "Yöntem", "Sonuç", "LOQ", "Yasal sınır"],
+        "rows": [
+          ["Aflatoksin B1", "HPLC-FLD (sentetik yöntem kodu M-21)", "0.6 µg/kg", "0.2 µg/kg", "Tanımlı değil"]
+        ]
+      },
+      "notes": [
+        "Bu rapor sentetik bir kayıttır.",
+        "Sonuçlar yalnızca analiz edilen numuneye aittir."
+      ],
+      "signatory_role": "Laboratuvar Teknik Müdürü"
+    },
+    "EV-RAP-SUT-001-A-1": {
+      "title": "Laboratuvar Analiz Raporu – Yelmira Tam Yağlı Süt / SUT-001-A",
+      "sections": [
+        {
+          "heading": "Rapor ve laboratuvar bilgileri",
+          "paragraphs": [
+            "Rapor No: RAP-SUT-001-A-1, rapor sürümü: 1. Rapor tarihi: 29 Kasım 2026. Akreditasyon No: AB-829-T.",
+            "Düzenleyen: Kalvion Gıda Analiz Laboratuvarı, Organize Sanayi Bölgesi 3. Cadde No:58, Nilüfer/Bursa. Tel: 0 (266) 817 33 52."
+          ]
+        },
+        {
+          "heading": "Numune bilgileri",
+          "paragraphs": [
+            "Numune No: NMN-SUT-001-A-1. Numune, Yelmira Tam Yağlı Süt ürününün SUT-001-A partisinden 26 Kasım 2026 tarihinde alınmıştır.",
+            "Numune miktarı 1000 g olup numune laboratuvara 27 Kasım 2026 tarihinde ulaşmıştır."
+          ]
+        },
+        {
+          "heading": "Yöntem ve sonuçlar",
+          "paragraphs": [
+            "Süt yağı parametresi Gerber yöntemi (sentetik yöntem kodu M-02) ile analiz edilmiş ve 3.3 % olarak ölçülmüştür (LOQ 0.1 %).",
+            "Aflatoksin M1 parametresi ELISA (sentetik yöntem kodu M-14) ile analiz edilmiş, numunede tespit edilmemiştir (LOQ 0.01 µg/kg).",
+            "Beyan edilen ölçüm belirsizliği %18'dir."
+          ]
+        },
+        {
+          "heading": "Sonuçların yasal sınırla ilişkisi",
+          "paragraphs": [
+            "Sonuçlar yasal sınırla karşılaştırılmamıştır. Kayıtta analiz edilen parametreler için yasal sınır tanımlanmamıştır."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Parametre", "Yöntem", "Sonuç", "LOQ", "Yasal sınır"],
+        "rows": [
+          ["Süt yağı", "Gerber yöntemi (sentetik yöntem kodu M-02)", "3.3 %", "0.1 %", "Tanımlı değil"],
+          ["Aflatoksin M1", "ELISA (sentetik yöntem kodu M-14)", "Tespit edilmedi", "0.01 µg/kg", "Tanımlı değil"]
+        ]
+      },
+      "notes": [
+        "Bu rapor sentetik bir kayıttır.",
+        "Sonuçlar yalnızca analiz edilen numuneye aittir."
+      ],
+      "signatory_role": "Laboratuvar Teknik Müdürü"
+    },
+    "EV-SEVK-AYR-001-A": {
+      "title": "Sevk İrsaliyesi – Yelmira Ayran / AYR-001-A",
+      "sections": [
+        {
+          "heading": "İrsaliye ve taşıyıcı bilgileri",
+          "paragraphs": [
+            "Belge No: ROT-SI-2026-1638. İrsaliye No: C324922. Sevk tarihi: 1 Aralık 2026.",
+            "Taşıyıcı: Rotiva Lojistik A.Ş., Fabrikalar Caddesi No:73, Selçuklu/Konya. Tel: 0 (302) 323 21 18."
+          ]
+        },
+        {
+          "heading": "Gönderen, alıcı ve ürün",
+          "paragraphs": [
+            "Gönderen (çıkış tesisi): Yelmira · Bolu Süt İşleme Tesisi. Alıcı (teslim noktası): Rafelya · Selçuklu mağazası.",
+            "Sevk edilen ürün: Yelmira Ayran, parti AYR-001-A, miktar 600 şişe."
+          ]
+        },
+        {
+          "heading": "Taşıma ve teslim",
+          "paragraphs": [
+            "Sevkiyat 42 YGS 5426 plakalı araçla yapılmıştır. Çıkış saati 07:50, varış saati 14:45'tir. Yük 1 palet olarak taşınmıştır.",
+            "Taşıma sıcaklığı: +2 / +6 °C soğuk zincir. Taşıma ortam sıcaklığı kayıtlıdır.",
+            "Ürün Rafelya · Selçuklu mağazasına teslim edilmiştir. Teslim alan: Mağaza mal kabul görevlisi."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Ürün", "Parti", "Miktar", "Palet sayısı", "Taşıma sıcaklığı"],
+        "rows": [
+          ["Yelmira Ayran", "AYR-001-A", "600 şişe", "1", "+2 / +6 °C soğuk zincir"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik bir kayıttır.",
+        "Taşıma ortam sıcaklığı kayıtlıdır; ölçüm değerleri bu irsaliyede gösterilmemiştir."
+      ],
+      "signatory_role": "Taşıyıcı Firma Sevk Sorumlusu"
+    }
+  }
+}

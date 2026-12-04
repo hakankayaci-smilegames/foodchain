@@ -33,6 +33,8 @@ PLACES = {"Gebze": ("Gebze", "Kocaeli", 41), "Selçuklu": ("Selçuklu", "Konya",
           "Bolu": ("Merkez", "Bolu", 14), "Mengen": ("Mengen", "Bolu", 14), "Ceyhan": ("Ceyhan", "Adana", 1),
           "Manisa": ("Yunusemre", "Manisa", 45), "Bursa": ("Nilüfer", "Bursa", 16), "İzmir": ("Bornova", "İzmir", 35),
           "Afyon": ("Merkez", "Afyonkarahisar", 3), "Trabzon": ("Ortahisar", "Trabzon", 61), "Giresun": ("Merkez", "Giresun", 28)}
+AREA_CODES = {"Kocaeli": 262, "Konya": 332, "Mersin": 324, "Eskişehir": 222, "Bolu": 374, "Adana": 322,
+              "Manisa": 236, "Bursa": 224, "İzmir": 232, "Afyonkarahisar": 272, "Trabzon": 462, "Giresun": 454}
 STREETS = ("Organize Sanayi Bölgesi 3. Cadde", "Sanayi Mahallesi Değirmen Sokak", "İstasyon Caddesi", "Tarım Yolu Küme Evleri",
            "Lojistik Merkezi 2. Blok", "Fabrikalar Caddesi")
 DAIRY_LOTS = ("SUT-", "AYR-", "YOG-", "PNR-")  # chilled products ship in the cold chain
@@ -198,10 +200,25 @@ def _facts(kind: str, evidence: dict) -> tuple[dict, str | None, str | None]:
     return facts, None, facility.get("organization_id") or evidence.get("issuer_id")
 
 
+def org_contact(org_id: str | None, fallback: str = "") -> tuple[str, str, tuple[str, str, int]]:
+    """Address, phone and place of an organization: seeded by the organization, so every document of
+    one issuer shows the same letterhead, placed in the town its facilities' labels name."""
+    org = _org(org_id)
+    rng = random.Random(f"org:{org_id or fallback}")
+    labels = [n.get("label", "") for n in store.all_records("nodes") if org_id and n.get("organization_id") == org_id]
+    place = _place(rng, " ".join(labels), org.get("name", ""), fallback)
+    district, city, _code = place
+    address = f"{rng.choice(STREETS)} No:{rng.randint(2, 98)}, {district}/{city}"
+    phone = f"0 ({AREA_CODES.get(city, 212)}) {rng.randint(200, 999)} {rng.randint(10, 99)} {rng.randint(10, 99)}"
+    return address, phone, place
+
+
 def _decor(kind: str, rng: random.Random, facts: dict, main_date: str | None, place: tuple[str, str, int]) -> dict:
-    district, city, plate_code = place
-    decor: dict = {"adres": f"{rng.choice(STREETS)} No:{rng.randint(2, 98)}, {district}/{city}",
-                   "telefon": f"0 ({rng.randint(212, 488)}) {rng.randint(200, 999)} {rng.randint(10, 99)} {rng.randint(10, 99)}"}
+    _district, _city, plate_code = place
+    # The first draws once produced the per-document address and phone; they are still drawn so every
+    # later decor value (plates, times, numbers) stays identical to the generated documents.
+    rng.choice(STREETS), rng.randint(2, 98), rng.randint(212, 488), rng.randint(200, 999), rng.randint(10, 99), rng.randint(10, 99)
+    decor: dict = {}
     if kind == "raw_material_receipt":
         decor |= {"arac_plakasi": _plate(rng, plate_code), "gelis_saati": _time(rng, 6, 15),
                   "urun_sicakligi_c": rng.randint(12, 22), "nem_yuzde": f"{rng.uniform(8, 13):.1f}".replace(".", ","),
@@ -245,12 +262,12 @@ def skeleton(evidence_id: str) -> dict:
     rng = random.Random(evidence_id)
     place = _place(rng, json.dumps(facts, ensure_ascii=False), org.get("name", ""), evidence.get("title", ""))
     decor = _decor(kind, rng, facts, main_date, place)
+    address, phone, _org_place = org_contact(org.get("id") or org_id, evidence.get("title", ""))
     number = facts.get("belge_no") or facts.get("rapor_no") or \
         f"{(org.get('name') or 'GEN')[:3].upper()}-{KIND_CODES[kind]}-{(main_date or '2026')[:4]}-{rng.randint(1000, 9999)}"
     return {"evidence_id": evidence_id, "kind": kind, "kind_title": KIND_TITLES[kind], "title": evidence.get("title", ""),
             "document_no": number, "date": main_date,
-            "issuer": {"name": org.get("name", ""), "role": org.get("role", ""), "address": decor.pop("adres"),
-                       "phone": decor.pop("telefon")},
+            "issuer": {"name": org.get("name", ""), "role": org.get("role", ""), "address": address, "phone": phone},
             "record_text": evidence.get("source_body", evidence.get("body", "")), "facts": facts, "decor": decor}
 
 

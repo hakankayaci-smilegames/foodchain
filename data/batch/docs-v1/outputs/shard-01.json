@@ -1,0 +1,429 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "EV-AYR-001-A": {
+      "title": "Üretim Kaydı – Yelmira Ayran / AYR-001-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Yelmira Süt ve Süt Ürünleri A.Ş. tarafından düzenlenen YEL-UK-2026-6202 numaralı bu kayıt, Yelmira · Bolu Süt İşleme Tesisi'nde 28 Kasım 2026 tarihinde Yelmira · UHT süt ve ayran hattı üzerinde gerçekleştirilen Yelmira Ayran (Tuzlu ayran) üretimine aittir.",
+            "Bitmiş ürün parti numarası AYR-001-A, tesis parti kodu YLM-001-261128-A olarak kayıt altına alınmıştır. Üretim miktarı 3000 şişe olup birim başına net miktar 300 g'dır. Son tüketim tarihi 19 Aralık 2026'dır."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdi: Çiğ inek sütü partisi HM-CIGSUT-YLM.",
+            "Etiket içerik beyanı: yoğurt (pastörize inek sütü, yoğurt kültürü), su, tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: süt içerir. Alerjen içeren izlenen girdi: Çiğ inek sütü.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 3. vardiyada, 09:00 ile 16:30 saatleri arasında 6 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 94 birimdir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 10, gramaj kontrolü numune sayısı 31 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "YEL-UK-2026-6202"],
+          ["Ürün", "Yelmira Ayran (Tuzlu ayran)"],
+          ["Parti no", "AYR-001-A"],
+          ["Tesis parti kodu", "YLM-001-261128-A"],
+          ["Üretim tarihi", "28 Kasım 2026"],
+          ["Son tüketim tarihi", "19 Aralık 2026"],
+          ["Miktar", "3000 şişe"],
+          ["Birim net miktar", "300 g"],
+          ["Hat", "Yelmira · UHT süt ve ayran hattı"],
+          ["Vardiya / saat", "3. vardiya, 09:00–16:30"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamında yer almamaktadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-001-A": {
+      "title": "Üretim Kaydı – Mivora Luniva / BIS-001-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-2537 numaralı bu kayıt, Velnora Selçuklu tesisinde 16 Kasım 2026 tarihinde VL-HAT-01 (Velnora · Bisküvi hattı 1) üzerinde gerçekleştirilen Mivora Luniva (Süt tozlu buğday bisküvisi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-001-A, tesis parti kodu VL-001-261116-A olarak kayıt altına alınmıştır. Üretim miktarı 2400 paket olup paket gramajı 125 g'dır. Son tüketim tarihi 16 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Buğday unu partisi UN-01 ve Süt tozu partisi SUT-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: gluten, süt. Alerjen beyanı durumu kayıtta beyan edilmiş (declared) olarak yer almaktadır.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 3. vardiyada, 08:00 ile 17:00 saatleri arasında 6 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 113 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 10, gramaj kontrolü numune sayısı 40 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-2537"],
+          ["Ürün", "Mivora Luniva (Süt tozlu buğday bisküvisi)"],
+          ["Parti no", "BIS-001-A"],
+          ["Tesis parti kodu", "VL-001-261116-A"],
+          ["Üretim tarihi", "16 Kasım 2026"],
+          ["Son tüketim tarihi", "16 Mayıs 2027"],
+          ["Miktar", "2400 paket"],
+          ["Paket gramajı", "125 g"],
+          ["Hat", "Velnora · Bisküvi hattı 1 (VL-HAT-01)"],
+          ["Vardiya / saat", "3. vardiya, 08:00–17:00"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-001-B": {
+      "title": "Üretim Kaydı – Mivora Luniva / BIS-001-B",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-4844 numaralı bu kayıt, Velnora Selçuklu tesisinde 17 Kasım 2026 tarihinde VL-HAT-01 (Velnora · Bisküvi hattı 1) üzerinde gerçekleştirilen Mivora Luniva (Süt tozlu buğday bisküvisi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-001-B, tesis parti kodu VL-001-261117-B olarak kayıt altına alınmıştır. Üretim miktarı 1800 paket olup paket gramajı 125 g'dır. Son tüketim tarihi 17 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Buğday unu partisi UN-01 ve Süt tozu partisi SUT-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), süt tozu, kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: gluten, süt. Alerjen beyanı durumu kayıtta beyan edilmiş (declared) olarak yer almaktadır.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 3. vardiyada, 06:40 ile 14:00 saatleri arasında 6 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 105 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 6, gramaj kontrolü numune sayısı 21 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-4844"],
+          ["Ürün", "Mivora Luniva (Süt tozlu buğday bisküvisi)"],
+          ["Parti no", "BIS-001-B"],
+          ["Tesis parti kodu", "VL-001-261117-B"],
+          ["Üretim tarihi", "17 Kasım 2026"],
+          ["Son tüketim tarihi", "17 Mayıs 2027"],
+          ["Miktar", "1800 paket"],
+          ["Paket gramajı", "125 g"],
+          ["Hat", "Velnora · Bisküvi hattı 1 (VL-HAT-01)"],
+          ["Vardiya / saat", "3. vardiya, 06:40–14:00"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-002-A": {
+      "title": "Üretim Kaydı – Mivora Kavrino / BIS-002-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-7793 numaralı bu kayıt, Velnora Selçuklu tesisinde 16 Kasım 2026 tarihinde VL-HAT-01 (Velnora · Bisküvi hattı 1) üzerinde gerçekleştirilen Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-002-A, tesis parti kodu VL-002-261116-A olarak kayıt altına alınmıştır. Üretim miktarı 2400 paket olup paket gramajı 110 g'dır. Son tüketim tarihi 16 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Buğday unu partisi UN-01 ve Fındık partisi FINDIK-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: gluten, fındık. Alerjen beyanı durumu kayıtta beyan edilmiş (declared) olarak yer almaktadır.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 3. vardiyada, 09:50 ile 17:30 saatleri arasında 4 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 112 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 7, gramaj kontrolü numune sayısı 38 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-7793"],
+          ["Ürün", "Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi)"],
+          ["Parti no", "BIS-002-A"],
+          ["Tesis parti kodu", "VL-002-261116-A"],
+          ["Üretim tarihi", "16 Kasım 2026"],
+          ["Son tüketim tarihi", "16 Mayıs 2027"],
+          ["Miktar", "2400 paket"],
+          ["Paket gramajı", "110 g"],
+          ["Hat", "Velnora · Bisküvi hattı 1 (VL-HAT-01)"],
+          ["Vardiya / saat", "3. vardiya, 09:50–17:30"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-002-B": {
+      "title": "Üretim Kaydı – Mivora Kavrino / BIS-002-B",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-8684 numaralı bu kayıt, Velnora Selçuklu tesisinde 17 Kasım 2026 tarihinde VL-HAT-01 (Velnora · Bisküvi hattı 1) üzerinde gerçekleştirilen Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-002-B, tesis parti kodu VL-002-261117-B olarak kayıt altına alınmıştır. Üretim miktarı 1800 paket olup paket gramajı 110 g'dır. Son tüketim tarihi 17 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Buğday unu partisi UN-01 ve Fındık partisi FINDIK-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (ayçiçek), fındık, kakao tozu, kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: gluten, fındık. Alerjen beyanı durumu kayıtta beyan edilmiş (declared) olarak yer almaktadır.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 2. vardiyada, 06:00 ile 17:50 saatleri arasında 5 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 94 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 11, gramaj kontrolü numune sayısı 39 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-8684"],
+          ["Ürün", "Mivora Kavrino (Fındık parçacıklı kakaolu bisküvi)"],
+          ["Parti no", "BIS-002-B"],
+          ["Tesis parti kodu", "VL-002-261117-B"],
+          ["Üretim tarihi", "17 Kasım 2026"],
+          ["Son tüketim tarihi", "17 Mayıs 2027"],
+          ["Miktar", "1800 paket"],
+          ["Paket gramajı", "110 g"],
+          ["Hat", "Velnora · Bisküvi hattı 1 (VL-HAT-01)"],
+          ["Vardiya / saat", "2. vardiya, 06:00–17:50"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-003-A": {
+      "title": "Üretim Kaydı – Tanelio Pofira / BIS-003-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-6307 numaralı bu kayıt, Velnora Selçuklu tesisinde 16 Kasım 2026 tarihinde VL-HAT-02 (Velnora · Çıtır ürünler hattı 2) üzerinde gerçekleştirilen Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-003-A, tesis parti kodu VL-003-261116-A olarak kayıt altına alınmıştır. Üretim miktarı 2400 paket olup paket gramajı 90 g'dır. Son tüketim tarihi 16 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Mısır unu MISIR-01 ve Pirinç unu PIRINC-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Alerjen beyanı durumu kayıtta eksik (incomplete) olarak yer almaktadır; alerjen beyanı için bilgi yetersizdir. Tamamlanmış alerjen beyanı kayıtlı değildir.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 2. vardiyada, 09:20 ile 14:20 saatleri arasında 6 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 45 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 9, gramaj kontrolü numune sayısı 33 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-6307"],
+          ["Ürün", "Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi)"],
+          ["Parti no", "BIS-003-A"],
+          ["Tesis parti kodu", "VL-003-261116-A"],
+          ["Üretim tarihi", "16 Kasım 2026"],
+          ["Son tüketim tarihi", "16 Mayıs 2027"],
+          ["Miktar", "2400 paket"],
+          ["Paket gramajı", "90 g"],
+          ["Hat", "Velnora · Çıtır ürünler hattı 2 (VL-HAT-02)"],
+          ["Alerjen beyanı", "Bilgi yetersiz (incomplete)"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Alerjen beyanı eksik olarak kayıtlıdır; ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-003-B": {
+      "title": "Üretim Kaydı – Tanelio Pofira / BIS-003-B",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Velnora Atıştırmalık Gıda A.Ş. tarafından düzenlenen VEL-UK-2026-7802 numaralı bu kayıt, Velnora Selçuklu tesisinde 17 Kasım 2026 tarihinde VL-HAT-02 (Velnora · Çıtır ürünler hattı 2) üzerinde gerçekleştirilen Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-003-B, tesis parti kodu VL-003-261117-B olarak kayıt altına alınmıştır. Üretim miktarı 1800 paket olup paket gramajı 90 g'dır. Son tüketim tarihi 17 Mayıs 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Mısır unu MISIR-01 ve Pirinç unu PIRINC-01. Tüm yardımcı girdilerin tedarik zinciri henüz modellenmemiştir.",
+            "Etiket içerik beyanı: mısır unu, pirinç unu, şeker, bitkisel yağ (ayçiçek), kabartıcı (sodyum bikarbonat), tuz."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Alerjen beyanı durumu kayıtta eksik (incomplete) olarak yer almaktadır; alerjen beyanı için bilgi yetersizdir. Tamamlanmış alerjen beyanı kayıtlı değildir.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgede bulunmaz; bu bilgiler kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 3. vardiyada, 06:45 ile 17:10 saatleri arasında 5 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 48 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 9, gramaj kontrolü numune sayısı 32 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "VEL-UK-2026-7802"],
+          ["Ürün", "Tanelio Pofira (Mısır ve pirinç unlu çıtır bisküvi)"],
+          ["Parti no", "BIS-003-B"],
+          ["Tesis parti kodu", "VL-003-261117-B"],
+          ["Üretim tarihi", "17 Kasım 2026"],
+          ["Son tüketim tarihi", "17 Mayıs 2027"],
+          ["Miktar", "1800 paket"],
+          ["Paket gramajı", "90 g"],
+          ["Hat", "Velnora · Çıtır ürünler hattı 2 (VL-HAT-02)"],
+          ["Alerjen beyanı", "Bilgi yetersiz (incomplete)"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Alerjen beyanı eksik olarak kayıtlıdır; ortak hat çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamı dışındadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    },
+    "EV-BIS-004-A": {
+      "title": "Üretim Kaydı – Lorvena Petibör / BIS-004-A",
+      "sections": [
+        {
+          "heading": "Üretim bilgileri",
+          "paragraphs": [
+            "Lorvena Gıda Sanayi A.Ş. tarafından düzenlenen LOR-UK-2026-1634 numaralı bu kayıt, Lorvena · Gebze Bisküvi ve Çikolata Tesisi'nde 12 Kasım 2026 tarihinde Lorvena · Bisküvi hattı 1 üzerinde gerçekleştirilen Lorvena Petibör (Sade petibör bisküvi) üretimine aittir.",
+            "Bitmiş ürün parti numarası BIS-004-A, tesis parti kodu LRV-004-261112-A olarak kayıt altına alınmıştır. Üretim miktarı 3000 paket olup paket gramajı 175 g'dır. Son tüketim tarihi 8 Eylül 2027'dir."
+          ]
+        },
+        {
+          "heading": "Girdiler ve içerik beyanı",
+          "paragraphs": [
+            "Grafla izlenen girdiler: Buğday unu partisi HM-UN-LRV, Şeker partisi HM-SEKER-LRV ve Süt tozu partisi HM-SUTTOZ-LRV.",
+            "Etiket içerik beyanı: buğday unu, şeker, bitkisel yağ (palm), glikoz-fruktoz şurubu, süt tozu, kabartıcılar (amonyum bikarbonat, sodyum bikarbonat), tuz, aroma verici (vanilin)."
+          ]
+        },
+        {
+          "heading": "Alerjen beyanı",
+          "paragraphs": [
+            "Etiket alerjen beyanı: gluten, süt içerir. Alerjen içeren izlenen girdiler: Buğday unu, Süt tozu.",
+            "Ortak hat çapraz temas incelemesi ve laboratuvar sonucu kayıtlı değildir."
+          ]
+        },
+        {
+          "heading": "Vardiya ve proses kontrolleri",
+          "paragraphs": [
+            "Üretim 2. vardiyada, 09:30 ile 17:30 saatleri arasında 6 operatör ile yürütülmüştür. Kayıtlı hat hızı dakikada 90 pakettir.",
+            "Vardiya süresince metal dedektör kontrol sayısı 9, gramaj kontrolü numune sayısı 25 olarak kaydedilmiştir. Kontrol sonuçları kayıtlı değildir."
+          ]
+        }
+      ],
+      "table": {
+        "columns": ["Alan", "Değer"],
+        "rows": [
+          ["Belge no", "LOR-UK-2026-1634"],
+          ["Ürün", "Lorvena Petibör (Sade petibör bisküvi)"],
+          ["Parti no", "BIS-004-A"],
+          ["Tesis parti kodu", "LRV-004-261112-A"],
+          ["Üretim tarihi", "12 Kasım 2026"],
+          ["Son tüketim tarihi", "8 Eylül 2027"],
+          ["Miktar", "3000 paket"],
+          ["Paket gramajı", "175 g"],
+          ["Hat", "Lorvena · Bisküvi hattı 1"],
+          ["Vardiya / saat", "2. vardiya, 09:30–17:30"]
+        ]
+      },
+      "notes": [
+        "Bu belge sentetik kayıttır (SENTETİK KAYIT).",
+        "Çapraz temas incelemesi ve laboratuvar sonucu bu belgenin kapsamında yer almamaktadır."
+      ],
+      "signatory_role": "Üretim Sorumlusu"
+    }
+  }
+}

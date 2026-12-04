@@ -251,8 +251,8 @@ def rasterize(pdf_path: Path, out_dir: Path, dpi: int = 110, aspect: float = 1.9
 
 def _has_ink(image) -> bool:
     """Skip near-empty bands (only margins / watermark)."""
-    gray = image.convert("L").resize((60, max(1, int(60 * image.height / image.width))))
-    return sum(1 for v in gray.getdata() if v < 150) > 25
+    gray = image.convert("L").resize((150, max(1, int(150 * image.height / image.width))))
+    return sum(gray.histogram()[:220]) > 250   # a text band scores ~700-2000, margins/watermark ~0
 
 
 def render_all(out_dir: Path | None = None, dpi: int = 110) -> int:
