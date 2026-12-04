@@ -3358,6 +3358,7 @@
     "description": "Fiziksel raf gösterimi için 16 sentetik ürün. Ürün türleri ve etiket değerleri sıradan market ürünlerinden esinlenmiştir; marka, kuruluş ve belge adları hayalîdir.",
     "traceability_scope": "partial_demo",
     "untraced_materials_note": "Graf ana hammaddeleri kapsar; reçetedeki her yardımcı girdinin tedarik geçmişi henüz modellenmemiştir.",
+    "reference_date": "2026-12-03",
     "content_sha256": "40852fa70076a975135b9c04fb78d322e7c5ddf63c78e8585d4e92f6fa8a92ee"
   },
   "brands": [

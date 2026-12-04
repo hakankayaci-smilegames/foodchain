@@ -15,6 +15,7 @@ from datetime import date, timedelta
 
 import networkx as nx
 
+from foodchain import clock
 from foodchain import app as store
 
 LINE_WINDOW_DAYS = 14
@@ -333,7 +334,7 @@ def halal_status(product: dict, cert: dict | None, today: date) -> dict:
 def product_halal(product: dict, today: date | None = None) -> dict:
     cert_id = product.get("halal_certificate_id")
     cert = store.one_record("certificates", cert_id) if cert_id else None
-    return halal_status(product, cert, today or date.today())
+    return halal_status(product, cert, today or clock.today())
 
 
 def halal_verdict(lot_id: str, today: date | None = None) -> Verdict:

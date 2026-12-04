@@ -19,10 +19,10 @@ from __future__ import annotations
 import argparse
 import json
 from dataclasses import replace
-from datetime import date
 from pathlib import Path
 
 from foodchain import app as store
+from foodchain import clock
 from foodchain.documents import search_chunks
 from foodchain.rag.context import Packet, TextUnit, build_packet, render
 from foodchain.rag.providers import SYSTEM_PROMPT, ProviderError, _extract_json, get_provider
@@ -30,7 +30,6 @@ from foodchain.rag.validate import FORBIDDEN, check
 
 ROOT = Path(__file__).resolve().parents[3]
 QUESTIONS = ROOT / "data" / "eval" / "questions.json"
-TODAY = date(2026, 12, 3)
 
 EVAL_PROMPT = SYSTEM_PROMPT.replace(
     "2. KURAL MOTORU KARARI değiştirilemez. Onu açıkla; daha iyimser ya da daha kötümser bir sonuç çıkarma.",
@@ -47,7 +46,7 @@ def _strip_verdict(packet: Packet) -> Packet:
 
 
 def context_for(system: str, lot: str, profile: str, question: str) -> Packet:
-    full = _strip_verdict(build_packet(lot, profile, question, TODAY))
+    full = _strip_verdict(build_packet(lot, profile, question, clock.today()))
     label = [f for f in full.facts if f.kind == "label"]
     if system == "llm_only":
         return replace(full, facts=label, units=[], reports=[])

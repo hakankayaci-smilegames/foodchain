@@ -451,7 +451,7 @@ def build(starter_path: Path = STARTER) -> dict:
     if not any(o["id"] == "ORG-KALVION" for o in data["organizations"]):
         data["organizations"].append({"id": "ORG-KALVION", "name": "Kalvion Gıda Analiz Laboratuvarı",
                                       "role": "laboratory", "synthetic": True})
-    data["dataset"] = dict(data["dataset"], id="foodatlas-shelf-v1",
+    data["dataset"] = dict(data["dataset"], id="foodatlas-shelf-v1", reference_date="2026-12-03",
                            description="Fiziksel raf gösterimi için 16 sentetik ürün. Ürün türleri ve etiket değerleri "
                                        "sıradan market ürünlerinden esinlenmiştir; marka, kuruluş ve belge adları hayalîdir.")
     body = json.dumps({k: v for k, v in data.items() if k != "dataset"}, ensure_ascii=False, sort_keys=True)

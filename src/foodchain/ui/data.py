@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 from datetime import date
 
 from foodchain import app as store
+from foodchain import clock
 from foodchain.documents import verify_document
 from foodchain.domain import RetrievalRequest
 from foodchain.graphrag import retrieve
@@ -83,7 +84,7 @@ class KioskData:
 
     def halal(self, product: dict, today: date | None = None) -> dict:
         return halal_status(product, store.one_record("certificates", product.get("halal_certificate_id") or "")
-                            if product.get("halal_certificate_id") else None, today or date.today())
+                            if product.get("halal_certificate_id") else None, today or clock.today())
 
     def answer(self, lot_id: str, question_type: str) -> Answer:
         result = retrieve(RetrievalRequest(lot_id=lot_id, question_type=question_type,
