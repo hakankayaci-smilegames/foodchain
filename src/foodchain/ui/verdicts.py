@@ -14,6 +14,7 @@ from foodchain.ui.data import ALLERGEN_TEXT, QUESTIONS, llm_evidence, tr_date
 from foodchain.ui.layout import paginate
 from foodchain.ui.lineage import LineageView
 from foodchain.ui.screens import TONE, page, pager
+from foodchain.ui.star import StarView, star_nodes
 from foodchain.ui.widgets import back_button, button, card, chip, font, label, top_bar
 
 if TYPE_CHECKING:
@@ -106,15 +107,16 @@ class StatusGlyph(QWidget):
         p.end()
 
 
-def _tile(th, title: str, status: str, fg: str, bg: str, on_click) -> QPushButton:
+def _tile(th, title: str, status: str, fg: str, bg: str, on_click, selected: bool = False) -> QPushButton:
     """Profile tile: name plus its verdict in colour. A QPushButton so the crawler and touch see it."""
     b = QPushButton()
     b.setCursor(Qt.CursorShape.PointingHandCursor)
     b.setFocusPolicy(Qt.FocusPolicy.NoFocus)
-    b.setMinimumHeight(th.px(50))
+    b.setMinimumHeight(th.px(33))
     b.setMinimumWidth(1)
     b.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
-    b.setStyleSheet(f"QPushButton{{background:{t.SURFACE}; border:{th.px(2)}px solid {t.LINE};"
+    edge = fg if selected else t.LINE
+    b.setStyleSheet(f"QPushButton{{background:{bg if selected else t.SURFACE}; border:{th.px(2)}px solid {edge};"
                     f" border-left:{th.px(6)}px solid {fg}; border-radius:{th.px(12)}px;}}"
                     f"QPushButton:pressed{{background:{bg};}}")
     lay = QVBoxLayout(b)
@@ -140,7 +142,7 @@ def product_screen(w: "KioskWindow") -> QWidget:
     lot = next(n for n in p["history"] if n["id"] == p["lot_id"])
     root, body = page(th, top_bar(th, back_button(th, "← Yeni ürün", w.show_scan), product.get("name", "Ürün")))
 
-    info_w, info_box = card(th, padding=10, spacing=0)
+    info_w, info_box = card(th, padding=6, spacing=0)
     info = QHBoxLayout()
     info.setSpacing(th.px(14))
     info_box.addLayout(info)
@@ -149,7 +151,7 @@ def product_screen(w: "KioskWindow") -> QWidget:
     brand = " · ".join(x for x in [product.get("brand_name"),
                                    f"{product.get('net_weight_g')} g" if product.get("net_weight_g") else None] if x)
     who.addWidget(label(th, brand.upper(), th.caption, color=t.MUTED, bold=True, wrap=False))
-    who.addWidget(label(th, product.get("product_description") or product.get("name", ""), th.title, bold=True))
+    who.addWidget(label(th, product.get("product_description") or product.get("name", ""), th.px(19), bold=True))
     info.addLayout(who, 1)
     dates = QVBoxLayout()
     dates.setSpacing(th.px(2))
@@ -164,7 +166,7 @@ def product_screen(w: "KioskWindow") -> QWidget:
     fg, bg = TONE.get(halal["tone"], (t.MUTED, "#ECE8DF"))
     short = {"valid": "Helal belgeli", "expiring": "Helal · bitiyor", "expired": "Helal · süresi dolmuş",
              "out_of_scope": "Helal · kapsam dışı", "none": "Helal belgesi yok"}[halal["status"]]
-    hb = button(th, short + "  ›", w.show_certificate, height=th.px(30))
+    hb = button(th, short + "  ›", w.show_certificate, height=th.px(26))
     hb.setFont(font(th, th.caption, QFont.Weight.Bold))
     hb.setMinimumWidth(1)
     hb.setStyleSheet(f"QPushButton{{background:{bg}; color:{fg}; border:none; border-radius:{th.px(10)}px;"
@@ -180,63 +182,76 @@ def product_screen(w: "KioskWindow") -> QWidget:
     ring_lay = QVBoxLayout(ring_btn)
     ring_lay.setContentsMargins(0, 0, 0, 0)
     ring_lay.setSpacing(0)
-    ring = ScoreRing(th, index["score"], th.px(56))
+    ring = ScoreRing(th, index["score"], th.px(46))
     ring.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
     ring_lay.addWidget(ring, 0, Qt.AlignmentFlag.AlignHCenter)
     cap = label(th, "Kanıt", th.caption, color=t.MUTED, bold=True, wrap=False, align=Qt.AlignmentFlag.AlignCenter)
     cap.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
     ring_lay.addWidget(cap)
-    ring_btn.setFixedSize(th.px(70), th.px(76))
+    ring_btn.setFixedSize(th.px(62), th.px(64))
     ring_btn.clicked.connect(lambda _c=False: w.show_index())
     ring_btn.setProperty("crawl_name", "Kanıt endeksi")
     info.addWidget(ring_btn)
     body.addWidget(info_w)
 
+    row = QHBoxLayout()
+    row.setSpacing(th.px(10))
+    lot_id = p["lot_id"]
+    profile = w.selected_profile
+    shown, more = star_nodes(lot_id, profile, w.llm_answer(profile) if profile else None)
+    star = StarView(th, product.get("name", ""), f"Parti {lot_id}", shown, more, w.open_star_node, w.open_star_more)
+    star.setProperty("crawl_name", "Yıldız graf")
+    row.addWidget(star, 3)
+
+    side = QVBoxLayout()
+    side.setSpacing(th.px(6))
     # allergen banner: what the records say, strongest first
     groups = w.overview()
-    banner_w, banner = card(th, padding=10, spacing=6)
+    banner_w, banner = card(th, padding=8, spacing=4)
     rows = [("İÇERİR", groups["contains"], t.ALERT, t.ALERT_SOFT),
-            ("BULAŞMA İHTİMALİ", groups["possible"], t.WARN, t.WARN_SOFT),
+            ("BULAŞMA İHT.", groups["possible"], t.WARN, t.WARN_SOFT),
             ("DOĞRULANAMADI", groups["unverified"], "#8A6100", "#FFF6D6")]
-    shown = 0
+    shown_rows = 0
     for caption, items, fg, bg in rows:
         if not items:
             continue
         line = QHBoxLayout()
-        line.setSpacing(th.px(6))
-        cap_l = label(th, caption, th.caption, color=fg, bold=True, wrap=False)
-        cap_l.setFixedWidth(th.px(130))
+        line.setSpacing(th.px(4))
+        cap_l = label(th, caption, th.px(11), color=fg, bold=True, wrap=False)
+        cap_l.setFixedWidth(th.px(96))
         line.addWidget(cap_l)
-        for item in items[:5]:
-            line.addWidget(chip(th, _name(item), fg, bg, size=th.px(15)))
+        for item in items[:3]:
+            line.addWidget(chip(th, _name(item), fg, bg, size=th.px(12)))
         line.addStretch()
         banner.addLayout(line)
-        shown += 1
-    if not shown:
-        banner.addWidget(label(th, "Kayıtlarda alerjen bulgusu yok. Bu, alerjen içermediğinin kanıtı değildir.",
-                               th.small, color=t.MUTED))
-    body.addWidget(banner_w)
-
-    head = QHBoxLayout()
-    head.addWidget(label(th, "Size göre kontrol edin", th.body, bold=True, wrap=False))
-    head.addStretch()
-    head.addWidget(label(th, "Bir kutuya dokunun · kişisel tıbbi tavsiye değildir", th.caption, color=t.MUTED, wrap=False))
-    body.addLayout(head)
+        shown_rows += 1
+    if not shown_rows:
+        banner.addWidget(label(th, "Kayıtlarda alerjen bulgusu yok; bu, içermediğinin kanıtı değildir.",
+                               th.px(12), color=t.MUTED))
+    side.addWidget(banner_w)
+    side.addWidget(label(th, "Size göre kontrol edin · tıbbi tavsiye değildir", th.px(12), color=t.MUTED, wrap=False))
     grid = QGridLayout()
-    grid.setSpacing(th.px(8))
+    grid.setSpacing(th.px(5))
     verdicts = w.verdicts()
-    for i, profile in enumerate(PROFILE_ORDER):
-        verdict = verdicts[profile]
+    for i, prof in enumerate(PROFILE_ORDER):
+        verdict = verdicts[prof]
         text, fg, bg = LEVEL_STYLE[verdict.level]
         text = {"no_finding": "Bulgu yok", "possible": "Bulaşma ihtimali"}.get(verdict.level, text)
-        if profile == "diabetes":
+        if prof == "diabetes":
             text = verdict.headline.replace("Porsiyonda ", "").replace(" karbonhidrat", " karb.")
-        if profile == "overview":
+        if prof == "overview":
             text = "Tüm bulgular"
-        grid.addWidget(_tile(th, TILE_TITLES.get(profile, PROFILES[profile][0]), text, fg, bg, lambda pr=profile: w.show_verdict(pr)), i // 5, i % 5)
-    grid.addWidget(_tile(th, "Yolculuğu gör", "Tarladan rafa", t.BRAND, t.BRAND_SOFT, w.show_journey), 1, 3)
-    grid.addWidget(_tile(th, "Etiket ve lab", "Besin · analiz", t.BRAND, t.BRAND_SOFT, w.show_label), 1, 4)
-    body.addLayout(grid, 1)
+        tile = _tile(th, TILE_TITLES.get(prof, PROFILES[prof][0]), text, fg, bg, lambda pr=prof: w.show_verdict(pr),
+                     selected=prof == profile)
+        grid.addWidget(tile, i // 2, i % 2)
+    grid.addWidget(_tile(th, "Yolculuğu gör", "Tarladan rafa", t.BRAND, t.BRAND_SOFT, w.show_journey), 4, 0)
+    grid.addWidget(_tile(th, "Etiket ve lab", "Besin · analiz", t.BRAND, t.BRAND_SOFT, w.show_label), 4, 1)
+    side.addLayout(grid, 1)
+    side_w = QWidget()
+    side_w.setLayout(side)
+    side_w.setFixedWidth(th.px(300))
+    row.addWidget(side_w)
+    body.addLayout(row, 1)
     return root
 
 
@@ -308,10 +323,14 @@ def verdict_screen(w: "KioskWindow", profile: str, text_page: int = 0, ev_page: 
 
     right_w, right = card(th, padding=12, spacing=6)
     head = QHBoxLayout()
-    head.addWidget(label(th, "Cevabın dayandığı kanıtlar", th.body, bold=True, wrap=False))
+    head.addWidget(label(th, "Dayandığı kanıtlar", th.body, bold=True, wrap=False))
     head.addStretch()
+    gb = button(th, "Grafta göster", lambda: w.show_graph(profile), kind="quiet", height=th.px(34))
+    gb.setFont(font(th, th.caption, QFont.Weight.Bold))
+    gb.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+    head.addWidget(gb)
     if verdict.highlight - {w.passport["lot_id"]}:
-        jb = button(th, "Yolda göster", lambda: w.show_journey(verdict.highlight), kind="quiet", height=th.px(34))
+        jb = button(th, "Yolda", lambda: w.show_journey(verdict.highlight), kind="quiet", height=th.px(34))
         jb.setFont(font(th, th.caption, QFont.Weight.Bold))
         jb.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
         head.addWidget(jb)

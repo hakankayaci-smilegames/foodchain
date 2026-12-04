@@ -197,3 +197,26 @@ def test_stale_decision_falls_back_to_rule_engine_card(qapp, monkeypatch, tmp_pa
     texts, _ = _verdict_texts(qapp, monkeypatch, tmp_path)
     assert "Gluten içerir (GraphRAG)" not in texts
     assert any(t.startswith("Kayıtlardan otomatik değerlendirme") for t in texts)
+
+
+def test_show_in_graph_returns_to_product_with_profile_lit(qapp):
+    from foodchain.ui.main import KioskWindow
+    from foodchain.ui.star import StarView
+
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    try:
+        window.open_code("FC-BIS-001-A")
+        qapp.processEvents()
+        plain = window.stack.currentWidget().findChildren(StarView)
+        assert len(plain) == 1 and not plain[0].any_lit
+        window.show_verdict("gluten")
+        window.show_graph("gluten")
+        qapp.processEvents()
+        assert window.selected_profile == "gluten"
+        views = window.stack.currentWidget().findChildren(StarView)
+        assert len(views) == 1 and views[0].any_lit
+        assert any(n.title == "Alerji profili" for n in views[0].nodes)
+    finally:
+        window.close()

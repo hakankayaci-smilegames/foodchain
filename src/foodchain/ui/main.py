@@ -38,6 +38,7 @@ class KioskWindow(QMainWindow):
         self.qr = QRWorker()
         self.passport: dict | None = None
         self._answers: dict[str, Answer] = {}
+        self.selected_profile: str | None = None  # profile whose evidence the star graph lights up
         self._cache: dict[str, object] = {}  # per-lot analysis results (verdicts, overview, index, halal)
         self._history: list[Callable[[], None]] = []
         self._current: Callable[[], None] | None = None
@@ -112,6 +113,7 @@ class KioskWindow(QMainWindow):
     def show_idle(self) -> None:
         self._reset_history()
         self.passport = None
+        self.selected_profile = None
         self._answers.clear()
         self._cache.clear()
         self._show(screens.idle_screen(self), self.show_idle, push=False, idle_ms=None, depth=DEPTH["IdleScreen"])
@@ -132,6 +134,7 @@ class KioskWindow(QMainWindow):
             return
         self._answers.clear()
         self._cache.clear()
+        self.selected_profile = None
         self._reset_history()
         self.show_product()
 
@@ -141,6 +144,26 @@ class KioskWindow(QMainWindow):
         self._history.clear()
         self._current = None
         self._show(verdicts.product_screen(self), self.show_product, push=False, depth=DEPTH["product"])
+
+    def show_graph(self, profile: str | None) -> None:
+        """Back to the product screen with this profile's evidence lit in the star graph."""
+        self.selected_profile = profile
+        self.show_product()
+
+    def open_star_node(self, node) -> None:
+        history = {n["id"] for n in self.passport["history"]}
+        if node.evidence_id:
+            self.show_document(node.evidence_id)
+        elif node.node_ids and node.node_ids[0] in history:
+            self.show_node(node.node_ids[0])
+        elif node.id in ("risk", "profile") and self.selected_profile:
+            self.show_verdict(self.selected_profile)
+
+    def open_star_more(self, nodes) -> None:
+        history = {n["id"] for n in self.passport["history"]}
+        ids = [n.node_ids[0] for n in nodes if n.node_ids and n.node_ids[0] in history]
+        if ids:
+            self.show_node_list(ids)
 
     def show_node(self, node_id: str) -> None:
         # Steps replace each other (prev/next); "back" from a step always returns to the journey.
