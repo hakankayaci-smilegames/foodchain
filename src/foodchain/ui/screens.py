@@ -293,25 +293,106 @@ def node_screen(w: "KioskWindow", node_id: str) -> QWidget:
 
 
 # 5. Document (paged) ---------------------------------------------------------------------------
-class PageImage(QWidget):
-    """One rendered band of a PDF page, scaled to fit its box (aspect kept, never cropped)."""
+class PageReader(QWidget):
+    """Document reader for one rendered page (D28): fits the page width, drag to scroll, double tap or
+    the +/- buttons to zoom (then drag sideways too). The only screen allowed to scroll."""
+    MAX_ZOOM = 3.0
+    STEP = 0.5
 
     def __init__(self, path):
         super().__init__()
         self.pixmap = QPixmap(str(path))
+        self.zoom = 1.0
+        self.offset = QPointF(0, 0)
+        self._last: QPointF | None = None
+        self._moved = False
+        self._scaled: tuple[tuple[int, float], QPixmap] | None = None
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
         self.setMinimumSize(1, 1)
 
+    # geometry --------------------------------------------------------------------------------
+    def page_size(self) -> tuple[float, float]:
+        if self.pixmap.isNull() or self.width() <= 1:
+            return 0.0, 0.0
+        w = self.width() * self.zoom
+        return w, w * self.pixmap.height() / self.pixmap.width()
+
+    def max_offset(self) -> QPointF:
+        w, h = self.page_size()
+        return QPointF(max(0.0, w - self.width()), max(0.0, h - self.height()))
+
+    def _clamp(self) -> None:
+        m = self.max_offset()
+        self.offset = QPointF(min(max(0.0, self.offset.x()), m.x()), min(max(0.0, self.offset.y()), m.y()))
+
+    def pan(self, delta: QPointF) -> None:
+        """Move the page with the finger: dragging up scrolls down."""
+        self.offset = QPointF(self.offset.x() - delta.x(), self.offset.y() - delta.y())
+        self._clamp()
+        self.update()
+
+    def set_zoom(self, zoom: float, anchor: QPointF | None = None) -> None:
+        zoom = min(self.MAX_ZOOM, max(1.0, zoom))
+        anchor = anchor or QPointF(self.width() / 2, self.height() / 2)
+        ratio = zoom / self.zoom
+        # keep the point under the finger where it is
+        self.offset = QPointF((self.offset.x() + anchor.x()) * ratio - anchor.x(),
+                              (self.offset.y() + anchor.y()) * ratio - anchor.y())
+        self.zoom = zoom
+        self._clamp()
+        self.update()
+
+    def zoom_by(self, steps: float) -> None:
+        self.set_zoom(self.zoom + steps * self.STEP)
+
+    def toggle_zoom(self, at: QPointF) -> None:
+        self.set_zoom(1.0 if self.zoom > 1.0 else 2.0, at)
+
+    # events ----------------------------------------------------------------------------------
+    def resizeEvent(self, event) -> None:  # noqa: N802
+        self._clamp()
+        super().resizeEvent(event)
+
+    def mousePressEvent(self, event) -> None:  # noqa: N802
+        self._last, self._moved = event.position(), False
+
+    def mouseMoveEvent(self, event) -> None:  # noqa: N802
+        if self._last is not None:
+            pos = event.position()
+            delta = pos - self._last
+            if abs(delta.x()) + abs(delta.y()) > 1:
+                self._moved = True
+            self.pan(delta)
+            self._last = pos
+
+    def mouseReleaseEvent(self, _event) -> None:  # noqa: N802
+        self._last = None
+
+    def mouseDoubleClickEvent(self, event) -> None:  # noqa: N802
+        self.toggle_zoom(event.position())
+
+    def wheelEvent(self, event) -> None:  # noqa: N802
+        self.pan(QPointF(0, event.angleDelta().y() / 2))
+
+    # drawing ---------------------------------------------------------------------------------
     def paintEvent(self, _event) -> None:  # noqa: N802
         if self.pixmap.isNull():
             return
-        scaled = self.pixmap.scaled(self.size(), Qt.AspectRatioMode.KeepAspectRatio,
-                                    Qt.TransformationMode.SmoothTransformation)
+        w, h = self.page_size()
+        key = (int(w), self.zoom)
+        if not self._scaled or self._scaled[0] != key:
+            self._scaled = (key, self.pixmap.scaledToWidth(int(w), Qt.TransformationMode.SmoothTransformation))
         p = QPainter(self)
-        x, y = (self.width() - scaled.width()) // 2, (self.height() - scaled.height()) // 2
-        p.drawPixmap(x, y, scaled)
-        p.setPen(QPen(QColor(t.LINE), 1))
-        p.drawRect(x, y, scaled.width() - 1, scaled.height() - 1)
+        p.fillRect(self.rect(), QColor("#E7E3DA"))
+        p.drawPixmap(QPointF(-self.offset.x(), -self.offset.y()), self._scaled[1])
+        m = self.max_offset()
+        if m.y() > 0:   # scroll position on the right
+            track = self.height() - 8
+            thumb = max(24.0, track * self.height() / h)
+            y = 4 + (track - thumb) * (self.offset.y() / m.y())
+            p.setPen(Qt.PenStyle.NoPen)
+            p.setBrush(QColor(0, 0, 0, 90))
+            p.drawRoundedRect(QRectF(self.width() - 8, y, 5, thumb), 2.5, 2.5)
         p.end()
 
 
@@ -332,15 +413,23 @@ def document_screen(w: "KioskWindow", evidence_id: str, page_index: int = 0) -> 
     head.addWidget(chip(th, tone[0], *TONE[tone[1]], size=th.caption), 0, Qt.AlignmentFlag.AlignTop)
     box.addLayout(head)
     if bands:
-        box.addWidget(PageImage(pages[page_index]), 1)
+        reader = PageReader(pages[page_index])
+        for text, steps in (("−", -1), ("+", 1)):
+            zb = button(th, text, lambda s=steps: reader.zoom_by(s), kind="quiet", height=th.px(30))
+            zb.setFixedWidth(th.px(42))
+            zb.setProperty("crawl_name", f"Yakınlaştır {text}")
+            head.addWidget(zb, 0, Qt.AlignmentFlag.AlignTop)
+        box.addWidget(reader, 1)
     else:
         text = label(th, pages[page_index], th.px(18))
         text.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
         box.addWidget(text, 1)
-    box.addWidget(label(th, "Sentetik belge. Gerçek bir kuruluşa ait değildir.", th.caption, color=t.MUTED))
+    box.addWidget(label(th, "Sentetik belge. Gerçek bir kuruluşa ait değildir."
+                        + ("  ·  Sürükleyerek kaydırın, çift dokunarak yakınlaştırın." if bands else ""),
+                        th.caption, color=t.MUTED))
     body.addWidget(box_w, 1)
     body.addWidget(pager(th, len(pages), page_index, lambda i: w.show_document(evidence_id, i, push=False),
-                         noun="bölüm" if bands else "sayfa"))
+                         noun="sayfa"))
     return root
 
 

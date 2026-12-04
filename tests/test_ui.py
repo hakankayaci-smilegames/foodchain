@@ -110,36 +110,49 @@ def _document_window(qapp):
     return window, window.passport["evidence"][0]["id"]
 
 
-def test_document_screen_shows_rendered_page_bands(qapp, tmp_path, monkeypatch):
+def test_document_reader_shows_whole_page_and_pans_and_zooms(qapp, tmp_path, monkeypatch):
+    from PyQt6.QtCore import QPointF
     from PyQt6.QtGui import QColor, QImage
 
-    from foodchain.ui.screens import PageImage
+    from foodchain.ui.screens import PageReader
 
     window, evidence = _document_window(qapp)
     (tmp_path / evidence).mkdir()
     for n in (1, 2):
-        image = QImage(900, 470, QImage.Format.Format_RGB32)
+        image = QImage(900, 1270, QImage.Format.Format_RGB32)   # A4 portrait
         image.fill(QColor("white"))
-        image.save(str(tmp_path / evidence / f"s0{n}.png"))
+        image.save(str(tmp_path / evidence / f"p0{n}.png"))
     monkeypatch.setenv("FOODCHAIN_DOCS_DIR", str(tmp_path))
     try:
         window.show_document(evidence)
         qapp.processEvents()
-        views = window.stack.currentWidget().findChildren(PageImage)
-        assert len(views) == 1 and not views[0].pixmap.isNull()
+        readers = window.stack.currentWidget().findChildren(PageReader)
+        assert len(readers) == 1
+        r = readers[0]
+        assert r.zoom == 1.0 and r.offset.y() == 0 and r.max_offset().y() > 0     # fit width, page taller than view
+        r.pan(QPointF(0, -200))                                                   # drag up -> scroll down
+        assert r.offset.y() == 200
+        r.pan(QPointF(0, -10_000))
+        assert r.offset.y() == r.max_offset().y()                                 # clamped at the page end
+        r.toggle_zoom(QPointF(r.width() / 2, r.height() / 2))
+        assert r.zoom == 2.0 and r.max_offset().x() > 0                           # zoomed: sideways too
+        r.zoom_by(10)
+        assert r.zoom == r.MAX_ZOOM
+        r.toggle_zoom(QPointF(0, 0))
+        assert r.zoom == 1.0 and r.offset.x() == 0
     finally:
         window.close()
 
 
 def test_document_screen_falls_back_to_text_without_pages(qapp, tmp_path, monkeypatch):
-    from foodchain.ui.screens import PageImage
+    from foodchain.ui.screens import PageReader
 
     window, evidence = _document_window(qapp)
     monkeypatch.setenv("FOODCHAIN_DOCS_DIR", str(tmp_path))
     try:
         window.show_document(evidence)
         qapp.processEvents()
-        assert window.stack.currentWidget().findChildren(PageImage) == []
+        assert window.stack.currentWidget().findChildren(PageReader) == []
     finally:
         window.close()
 

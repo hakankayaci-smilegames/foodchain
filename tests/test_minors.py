@@ -62,26 +62,25 @@ def test_malformed_today_falls_back_to_reference_date(tmp_path):
     assert _run(CLOCK, tmp_path, FOODCHAIN_TODAY="03-12-2026")["today"] == "2026-12-03"
 
 
-BANDS = r"""
+PAGES = r"""
 import json, sys
 from pathlib import Path
 from PIL import Image
 from foodchain.docgen import pdf
 out = Path(sys.argv[1])
-(out / "EV-GONE").mkdir(); (out / "EV-GONE" / "s01.png").write_bytes(b"x")
+(out / "EV-GONE").mkdir(); (out / "EV-GONE" / "p01.png").write_bytes(b"x")
 count = pdf.render_all(out, dpi=60, only=["EV-CIK-001-A", "EV-NOT-GENERATED"])
-bands = sorted((out / "EV-CIK-001-A").glob("s*.png"))
-def stamped(path):
-    im = Image.open(path).convert("RGB"); w, h = im.size
-    strip = im.crop((0, int(h * 0.85), w, h))
-    return any(r > 140 and g < 80 and b < 80 for r, g, b in strip.getdata())
-print(json.dumps({"count": count, "bands": len(bands), "stamped": [stamped(b) for b in bands],
+pages = sorted((out / "EV-CIK-001-A").glob("p*.png"))
+sizes = [Image.open(p).size for p in pages]
+print(json.dumps({"count": count, "pages": len(pages), "sizes": sizes,
+                  "bands": len(list((out / "EV-CIK-001-A").glob("s*.png"))),
                   "stale_removed": not (out / "EV-GONE").exists()}))
 """
 
 
-def test_every_band_carries_the_synthetic_mark_and_stale_pages_go(tmp_path):
+def test_whole_pages_are_rendered_and_stale_pages_go(tmp_path):
     pytest.importorskip("reportlab")
-    r = _run(BANDS, tmp_path)
-    assert r["count"] == 1 and r["bands"] >= 2 and all(r["stamped"])
+    r = _run(PAGES, tmp_path)
+    assert r["count"] == 1 and r["pages"] >= 1 and r["bands"] == 0
+    assert all(h > w for w, h in r["sizes"])          # portrait A4 page, not a band
     assert r["stale_removed"]

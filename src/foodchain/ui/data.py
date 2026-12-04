@@ -82,9 +82,9 @@ class KioskData:
         return "missing" if result is None else result["integrity_status"]
 
     def document_pages(self, evidence_id: str) -> list[Path]:
-        """PNG bands of the rendered PDF (data/docs/<id>/s01.png...), or [] to show the text body."""
+        """Whole rendered pages (data/docs/<id>/p01.png...), or [] to show the text body."""
         base = Path(os.environ.get("FOODCHAIN_DOCS_DIR", store.ROOT / "data" / "docs"))
-        return sorted((base / evidence_id).glob("s*.png"))
+        return sorted((base / evidence_id).glob("p*.png"))
 
     def analyses(self, lot_id: str) -> dict:
         return store.lot_analyses(lot_id)

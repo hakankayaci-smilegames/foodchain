@@ -1,5 +1,9 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — Belge okuyucu (D28)
+
+- Belgeler artık bantlara bölünmüyor: tam sayfa 150 dpi PNG (95 sayfa), kioskta kaydırma + çift dokunuş / −/+ ile yakınlaştırma. Testler geçiyor; **Pi dokunmatik ekranda denenmedi**.
+
 ## 2026-12-04 — Pi kurulum betikleri
 
 - `pi/install.sh` (apt paketleri, masaüstü kısayolu, `~/.config/autostart` ile açılışta başlatma), `pi/kiosk.sh` (kısayol / `--loop` ile çökünce yeniden açma), `pi/stop.sh`. Döngü ve durdurma bu bilgisayarda sahte uygulamayla denendi; **Pi'de denenmedi**.

@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import shutil
 import subprocess
 import tempfile
 from datetime import date
@@ -38,7 +39,6 @@ ROOT = Path(__file__).resolve().parents[3]
 FOOTER = "SENTETİK ÖRNEK BELGE — gerçek bir kuruluşa ait değildir. TÜBİTAK 2204-A prototipi."
 FONT_DIRS = (Path("/usr/share/fonts/truetype/dejavu"), Path("/usr/share/fonts/dejavu"), Path("/usr/share/fonts/TTF"))
 FONT_DIR = next((d for d in FONT_DIRS if (d / "DejaVuSans.ttf").exists()), FONT_DIRS[0])
-BAND_MARK = "SENTETİK ÖRNEK BELGE"
 MONTHS = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 PALETTE = ["#1E6B4F", "#2F5BA8", "#8B3A62", "#9A6A12", "#0E7470", "#5B4FA8", "#A0442C"]
 INK = colors.HexColor("#1B2430")
@@ -222,63 +222,25 @@ def render_pdf(evidence_id: str, out: Path) -> Path:
     return out
 
 
-def rasterize(pdf_path: Path, out_dir: Path, dpi: int = 110, aspect: float = 1.9) -> list[Path]:
-    """Pages -> PNG bands with the kiosk's aspect ratio (width/height), so a page reads without scrolling."""
-    from PIL import Image
-
+def rasterize(pdf_path: Path, out_dir: Path, dpi: int = 150) -> list[Path]:
+    """Whole pages as PNG (p01.png, p02.png...) for the kiosk's document reader (pan and zoom).
+    150 dpi keeps text sharp at 2x zoom on the 7" screen; the footer is on every page already."""
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob("*.png"):
         old.unlink()
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(["pdftoppm", "-png", "-r", str(dpi), str(pdf_path), f"{tmp}/p"], check=True)
         pages = sorted(Path(tmp).glob("p-*.png"), key=lambda p: int(p.stem.split("-")[-1]))
-        bands: list[Path] = []
-        for page in pages:
-            image = Image.open(page).convert("RGB")
-            w, h = image.size
-            band = int(w / aspect)
-            step = band - int(band * 0.08)
-            top = 0
-            while top < h:
-                crop = image.crop((0, top, w, min(h, top + band)))
-                if crop.getbbox() and _has_ink(crop):
-                    path = out_dir / f"s{len(bands) + 1:02d}.png"
-                    _stamp(crop).save(path, optimize=True)
-                    bands.append(path)
-                if top + band >= h:
-                    break
-                top += step
-    return bands
+        out = []
+        for n, page in enumerate(pages, start=1):
+            target = out_dir / f"p{n:02d}.png"
+            shutil.move(str(page), target)
+            out.append(target)
+    return out
 
 
-def _stamp(image):
-    """Every band the kiosk shows carries the synthetic mark, not only the page's last one."""
-    from PIL import ImageDraw, ImageFont
-
-    draw = ImageDraw.Draw(image)
-    size = max(10, image.width // 70)
-    try:
-        face = ImageFont.truetype(str(FONT_DIR / "DejaVuSans-Bold.ttf"), size)
-    except OSError:
-        face = ImageFont.load_default()
-    w, h = image.size
-    box = draw.textbbox((0, 0), BAND_MARK, font=face)
-    tw, th = box[2] - box[0], box[3] - box[1]
-    x, y = w - tw - size, h - th - size // 2 - 2
-    draw.rectangle((x - 4, y - 2, x + tw + 4, y + th + 4), fill=(255, 255, 255))
-    draw.text((x, y - box[1]), BAND_MARK, font=face, fill=(180, 35, 24))
-    return image
-
-
-def _has_ink(image) -> bool:
-    """Skip near-empty bands (only margins / watermark)."""
-    gray = image.convert("L").resize((150, max(1, int(150 * image.height / image.width))))
-    return sum(gray.histogram()[:220]) > 250   # a text band scores ~700-2000, margins/watermark ~0
-
-
-def render_all(out_dir: Path | None = None, dpi: int = 110, only: list[str] | None = None) -> int:
+def render_all(out_dir: Path | None = None, dpi: int = 150, only: list[str] | None = None) -> int:
     """Render every document with generated content; drop pages of documents that no longer have any."""
-    import shutil
 
     out_dir = out_dir or ROOT / "data" / "docs"
     path = documents_path(store.SEED_PATH)
@@ -299,7 +261,7 @@ def render_all(out_dir: Path | None = None, dpi: int = 110, only: list[str] | No
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Üretilmiş belge içeriklerinden PDF ve kiosk PNG'leri")
-    parser.add_argument("--dpi", type=int, default=110)
+    parser.add_argument("--dpi", type=int, default=150)
     args = parser.parse_args()
     print(f"{render_all(dpi=args.dpi)} belge çizildi")
 
