@@ -80,8 +80,18 @@ def decision_jobs(lots: list[str] | None = None) -> list[Job]:
     return jobs
 
 
-BUILDERS = {"decision": decision_jobs}
-IMPORTERS: dict = {}
+def _document_jobs(ids: list[str] | None = None) -> list[Job]:
+    from foodchain.docgen.skeleton import document_jobs
+    return document_jobs(ids)
+
+
+def _import_documents(run: str) -> dict:
+    from foodchain.docgen.skeleton import import_documents
+    return import_documents(run)
+
+
+BUILDERS = {"decision": decision_jobs, "document": _document_jobs}
+IMPORTERS: dict = {"document": _import_documents}
 
 
 # ---------------------------------------------------------------------------------------------

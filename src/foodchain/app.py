@@ -9,6 +9,7 @@ import networkx as nx
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 
+from foodchain.docgen.text import content_text, documents_path
 from foodchain.documents import latest_manifests, sync_evidence_documents, verify_document
 from foodchain.domain import RetrievalRequest, RiskCaseRecord
 from foodchain.graphrag import retrieve
@@ -21,6 +22,24 @@ if not SEED_PATH.exists():
     raise SystemExit(f'Veri seti bulunamadı: {SEED_PATH}. Geniş katalog için önce '
                      '`uv run python -m foodchain.catalog_gen` çalıştırın.')
 SEED = json.loads(SEED_PATH.read_text(encoding='utf-8'))
+
+
+def _merge_documents(seed: dict) -> None:
+    """Swap evidence bodies for their generated realistic text; the record text stays in source_body."""
+    path = documents_path(SEED_PATH)
+    if not path.exists():
+        return
+    documents = json.loads(path.read_text(encoding='utf-8')).get('documents', {})
+    for evidence in seed.get('evidence', []):
+        doc = documents.get(evidence['id'])
+        if doc and doc.get('content'):
+            evidence['source_body'] = evidence['body']
+            evidence['body'] = content_text(doc['content'])
+            evidence['doc_kind'] = (doc.get('skeleton') or {}).get('kind')
+            evidence['has_content'] = True
+
+
+_merge_documents(SEED)
 # Each dataset gets its own DB so append-only document history never mixes datasets.
 DB_PATH = Path(os.environ.get('FOODCHAIN_DB', SEED_PATH.with_suffix('.sqlite3')))
 RECORD_KINDS = ('products', 'brands', 'organizations', 'nodes', 'evidence', 'risk_cases', 'analyses',
