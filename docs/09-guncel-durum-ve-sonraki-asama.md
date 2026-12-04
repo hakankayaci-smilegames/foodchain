@@ -6,14 +6,7 @@ Güncelleme: **4 Aralık 2026** (önce §0'ı okuyun; §1–8 3 Aralık devridir
 
 **Yapılanlar (D27).** Kioskta profil kararını artık GraphRAG veriyor: 128 karar (16 parti × 8 profil) Claude Opus 5.5 alt ajanlarıyla API'siz, bir kez üretildi ve kural motoruyla denetlendi (128/128 aynı seviye). 83 sentetik belge gerçekçi metin + PDF + kiosk PNG'si oldu. Ürün ekranında referans görseldeki yıldız graf var; profil kartındaki "Grafta göster" kanıtları grafta yakıyor. A/B/C: seviye doğruluğu 13/16, 13/16, **15/16**; aynı hat soruları 1/4, 1/4, **4/4** (docs/11). Tasarım ve plan: `docs/superpowers/specs/2026-12-04-…`, `docs/superpowers/plans/2026-12-04-…`.
 
-**Pi'ye kopyalama (bu turda yapılamadı — Pi bu ağdan erişilemedi).** Bu bilgisayar Pi ile aynı ağdayken:
-```bash
-uv run python -m foodchain.docgen.pdf     # yalnız belge içeriği değiştiyse (PDF + PNG depoda)
-rsync -az --delete src tests li@192.168.0.195:foodchain/
-rsync -az data/shelf.json data/shelf-documents.json data/answers li@192.168.0.195:foodchain/data/
-rsync -az --delete --exclude '*.pdf' data/docs li@192.168.0.195:foodchain/data/
-```
-Sonra Pi masaüstündeki kısayolla aç; QR → yıldız graf, profil kartı, belge sayfaları denenmeli.
+**Pi kurulumu (önerilen, 4 Aralık).** Depoyu Pi masaüstüne klonlayıp `bash foodchain/pi/install.sh` çalıştırın; ayrıntı README "Raspberry Pi'ye sıfırdan kurulum". Eski `~/foodchain` kopyası ve elle yapılan kısayol artık gerekmez. **Pi'de henüz denenmedi.**
 
 **Dikkat:** `data/shelf-documents.json` Pi'ye kopyalanmazsa kararların özeti tutmaz ve kiosk sessizce yalnız kural motoru kartlarını gösterir.
 

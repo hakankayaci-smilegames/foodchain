@@ -1,5 +1,9 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — Pi kurulum betikleri
+
+- `pi/install.sh` (apt paketleri, masaüstü kısayolu, `~/.config/autostart` ile açılışta başlatma), `pi/kiosk.sh` (kısayol / `--loop` ile çökünce yeniden açma), `pi/stop.sh`. Döngü ve durdurma bu bilgisayarda sahte uygulamayla denendi; **Pi'de denenmedi**.
+
 ## 2026-12-04 — GraphRAG kararları, gerçekçi belgeler, yıldız graf (D27)
 
 - `foodchain.rag.batch`: sağlayıcıdan bağımsız toplu iş (export → shard / `--provider` → import); karar, belge ve değerlendirme türleri.

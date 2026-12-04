@@ -70,6 +70,21 @@ FOODCHAIN_DATASET=data/shelf.json uv run python -m foodchain.ui    # kiosk raf v
 
 Raf veri seti 16 hayalî markalı ürün içerir (Mivora, Tanelio, Lorvena, Nobira, Kumbel, Yelmira): bisküvi, kraker, gofret, çikolata, üç cips, süt, ayran, yoğurt, beyaz peynir. Her ürünün etiket bilgileri, "eser miktarda içerebilir" beyanı ve helal sertifikası vardır. Senaryolar: peynirde belgenin süresi dolmuş, çikolatada belge yalnız tesisi kapsıyor, acı biberli cipste belge yok, mısır cipsinde "glutensiz" beyanı var. Ürün ekranındaki helal düğmesi sertifika ayrıntısını açar.
 
+### Raspberry Pi'ye sıfırdan kurulum (pi/ betikleri)
+
+```bash
+cd ~/Desktop                      # Türkçe sistemde de klasör adı Desktop
+git clone https://github.com/hakankayaci-smilegames/foodchain.git
+bash foodchain/pi/install.sh      # paketler + masaüstü kısayolu + açılışta otomatik başlatma
+```
+
+Depo özel olduğu için `git clone` GitHub kullanıcı adı ve şifre yerine **kişisel erişim belirteci (token)** ister. Okul ağı GitHub'a TLS bağlantısını engelleyebilir; klonlarken telefon hotspot'u kullanın. Güncellemek için: `cd ~/Desktop/foodchain && git pull`, sonra masaüstündeki kısayola tıklayın.
+
+- Başlat / yeniden başlat: masaüstündeki **FoodChain Kiosk** ya da `~/Desktop/foodchain/pi/kiosk.sh`
+- Kapat (yeniden açılmaz): `~/Desktop/foodchain/pi/stop.sh` — uzaktan: `ssh li@<pi-ip> '~/Desktop/foodchain/pi/stop.sh'`
+- Otomatik başlatmasız kurulum: `bash pi/install.sh --no-autostart`; kaldırma: `bash pi/install.sh --remove`
+- Kayıt dosyası: `~/.cache/foodchain-kiosk.log`. Açılışta kiosk çökerse 3 sn sonra kendiliğinden yeniden açılır.
+
 ### Raspberry Pi (3 Aralık 2026'da Pi 3B üzerinde denendi)
 
 32 bit Raspberry Pi OS için PyPI'da OpenCV tekerleği olmadığından bağımlılıklar `apt` ile kurulur ve depo sistem Python'uyla çalıştırılır (zincir/`web3` Pi'de kullanılmaz):
