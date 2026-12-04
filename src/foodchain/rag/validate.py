@@ -22,8 +22,10 @@ MAX_CHARS = 520
 
 FORBIDDEN = ("güvenli", "güvenle", "risk yok", "risksiz", "yiyebilirsiniz", "tüketebilirsiniz", "kesinlikle",
              "sorun yok", "zararsız", "endişe etmeyin", "doktor", "tedavi")
-NEGATIONS = ("içermez", "içermiyor", "bulunmaz", "bulunmuyor", "yoktur")
-POSSIBLE_WORDS = ("ihtimal", "olasılı", "bulaş", "içerebilir", "temas")
+NEGATIONS = ("içermez", "içermiyor", "bulunmaz", "bulunmuyor", "yoktur", "yer almıyor", "yer almaz")
+POSSIBLE_WORDS = ("ihtimal", "olasılı", "bulaş", "içerebil", "temas")
+# A negative sentence that names its source (a label list, a record) reports that source; it is not a denial.
+SOURCE_WORDS = ("analiz", "rapor", "kayıt", "belge", "beyan", "içindekiler", "liste", "etiket")
 ALLERGENS = ("gluten", "süt", "fındık", "badem", "ceviz", "yer fıstığı", "yumurta", "susam", "soya", "hardal",
              "kereviz", "balık")
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?")
@@ -90,7 +92,7 @@ def check(packet: Packet, raw: dict) -> Check:
             if word in low:
                 errors.append(("forbidden_claim", word))
         if level in ("contains", "possible") and any(n in low for n in NEGATIONS) and not any(
-                w in low for w in ("analiz", "rapor", "kayıt", "belge", "beyan")):
+                w in low for w in SOURCE_WORDS + POSSIBLE_WORDS):
             errors.append(("level_conflict", s.text))
         for allergen in ALLERGENS:
             if allergen in low and allergen not in whole:
