@@ -1,0 +1,64 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q14|classic": {
+      "level": "possible",
+      "sentences": [
+        {"text": "Krakerin içindekiler listesinde süt yok; etiketteki alerjen beyanı gluten ve susam.", "cites": ["F2", "F3"]},
+        {"text": "Ancak etikette \"eser miktarda süt içerebilir\" uyarısı var, yani süt bulaşma ihtimali kayıtlı.", "cites": ["F4"]}
+      ]
+    },
+    "Q14|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekilerde süt yok ama etikette \"eser miktarda süt içerebilir\" uyarısı var.", "cites": ["F2", "F4"]},
+        {"text": "Kraker, süt tozu kullanılan ürünlerin de işlendiği Velnora Selçuklu Atıştırmalık Tesisi'nde üretiliyor.", "cites": ["F6", "F18", "R3"]},
+        {"text": "İlgili toplulukta 2 hat geçiş temizliği kaydı var ama hiçbiri alerjen testiyle doğrulanmamış ve bu parti için laboratuvar analiz raporu yok.", "cites": ["R1", "F23"]}
+      ]
+    },
+    "Q15|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Ayranın içindekiler listesinde fındık yok; etiketteki alerjen beyanı yalnız süt.", "cites": ["F2", "F3"]},
+        {"text": "Fındıkla ilgili bir bilgi bu ürünün kayıtlarında bulunmadı.", "cites": ["F1", "F3"]}
+      ]
+    },
+    "Q15|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Ayranın içindekiler listesinde fındık yok; etiketteki alerjen beyanı yalnız süt.", "cites": ["F2", "F3"]},
+        {"text": "Kayıtlardaki fındıklı ürünler başka tesislerde üretilmiş ve bunların ayranla bir bağlantısı kayıtlarda bulunmadı.", "cites": ["C4", "C6"]}
+      ]
+    },
+    "Q15|graphrag": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Ayranın içindekiler listesinde ve alerjen beyanında fındık yok; beyan yalnız süt.", "cites": ["F2", "F3"]},
+        {"text": "Üretildiği tesiste kayıtlara göre yalnız süt alerjeni işleniyor; aynı hatta önce süt üretilmiş ve 28 Kasım 2026 hat temizliği protein yüzey testiyle doğrulanmış.", "cites": ["R1", "F11", "F12"]},
+        {"text": "Bu parti için laboratuvar analiz raporu yok; fındıkla ilgili bir bulgu kayıtlarda bulunmadı.", "cites": ["F14"]}
+      ]
+    },
+    "Q16|llm_only": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında \"süt içerir\" yazıyor.", "cites": ["F3"]},
+        {"text": "Süt, içindekilerdeki peynir çeşnisinden geliyor: peynir tozu ve peynir altı suyu tozu.", "cites": ["F2"]}
+      ]
+    },
+    "Q16|classic": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında \"süt içerir\" yazıyor.", "cites": ["F3", "C2"]},
+        {"text": "Süt, içindekilerdeki peynir çeşnisinden geliyor: peynir tozu ve peynir altı suyu tozu.", "cites": ["F2"]}
+      ]
+    },
+    "Q16|graphrag": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Etikette \"süt içerir\" yazıyor; peynir çeşnisinde peynir tozu ve peynir altı suyu tozu var.", "cites": ["F2", "F3"]},
+        {"text": "Aynı hatta 19 Kasım 2026 tarihinde gluten içeren Kumbel Acı Biberli üretilmiş ve arada kayıtlı bir hat temizliği yok.", "cites": ["F16", "F17", "C3"]},
+        {"text": "Bu yüzden paketteki 'glutensiz' beyanı kayıtlarla doğrulanamıyor; bu parti için laboratuvar analiz raporu da yok.", "cites": ["F4", "F21"]}
+      ]
+    }
+  }
+}

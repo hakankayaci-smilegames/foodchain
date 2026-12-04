@@ -1,0 +1,68 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q03|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "Petibörün içindekiler listesinde ve etiket alerjen beyanında fındık yok; etikette yalnız gluten ve süt yazıyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak bu bisküvinin yapıldığı tesiste fındık da işleniyor ve aynı hatta 10 Kasım 2026'da üretilen kakaolu kremli bisküvinin kaydında \"eser miktarda fındık içerebilir\" uyarısı var.", "cites": ["R1", "F20", "C2"]},
+        {"text": "12 Kasım 2026'daki hat geçişinde alerjen temizliği yapılıp swab testiyle doğrulanmış, fakat bu parti için laboratuvar analiz raporu ve ortak hat çapraz temas incelemesi kayıtlarda bulunmadı.", "cites": ["F21", "F25", "C4"]}
+      ]
+    },
+    "Q04|llm_only": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Evet, bu gofretin içindekiler listesinde %12 oranında fındık yazıyor.", "cites": ["F2"]},
+        {"text": "Etiketteki alerjen beyanında da gluten, süt, soya ile birlikte fındık içerdiği belirtiliyor.", "cites": ["F3"]}
+      ]
+    },
+    "Q04|classic": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Evet, bu gofretin içindekiler listesinde %12 oranında fındık yazıyor.", "cites": ["F2"]},
+        {"text": "Etiket alerjen beyanında gluten, süt, soya ile birlikte fındık içerdiği belirtiliyor.", "cites": ["F3"]},
+        {"text": "Üretim kaydında da bu partide kullanılan alerjenli girdiler arasında fındık sayılıyor.", "cites": ["C4"]}
+      ]
+    },
+    "Q04|graphrag": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Evet, bu gofretin içindekiler listesinde %12 oranında fındık var ve etiket alerjen beyanında fındık içerdiği yazıyor.", "cites": ["F2", "F3"]},
+        {"text": "Kayıtlara göre fındık, Giresun Bulancak'taki bir fındık bahçesinden gelip Giresun'daki kırma ve kavurma tesisinde işlenmiş ve bu gofretin üretimine girdi olarak verilmiş.", "cites": ["F15", "F22", "F6", "C5"]},
+        {"text": "Üretim kaydında da bu partinin alerjenli girdileri arasında fındık sayılıyor.", "cites": ["C2"]}
+      ]
+    },
+    "Q05|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Bu bisküvinin içindekiler listesinde fındık yer almıyor.", "cites": ["F2"]},
+        {"text": "Etiket alerjen beyanında yalnız gluten ve süt yazıyor; fındıkla ilgili bir bilgi kayıtlarda bulunmadı.", "cites": ["F3"]},
+        {"text": "Bu kayıtlar çocuğunuzun yiyip yiyemeyeceği konusunda karar vermek için yeterli değildir; bu konuyu bir sağlık uzmanına danışabilirsiniz.", "cites": ["F3"]}
+      ]
+    },
+    "Q05|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Bu bisküvinin içindekiler listesinde fındık yer almıyor.", "cites": ["F2"]},
+        {"text": "Etiket alerjen beyanında yalnız gluten ve süt yazıyor; bu ürünün kendisi için fındıkla ilgili bir bilgi kayıtlarda bulunmadı.", "cites": ["F3"]},
+        {"text": "Bu kayıtlar çocuğunuzun yiyip yiyemeyeceği konusunda karar vermek için yeterli değildir; bu konuyu bir sağlık uzmanına danışabilirsiniz.", "cites": ["F3"]}
+      ]
+    },
+    "Q05|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "Bu bisküvinin içindekiler listesinde ve etiket alerjen beyanında fındık yok; etikette yalnız gluten ve süt yazıyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak aynı hatta, aynı gün (16 Kasım 2026) fındık içeren Mivora Kavrino bisküvisi de üretilmiş ve hangisinin önce üretildiği kayıtlı değil.", "cites": ["F15", "F16", "C3"]},
+        {"text": "Bu iki üretim arasında yapılmış bir alerjen temizliği, bu parti için laboratuvar analiz raporu ve ortak hat çapraz temas incelemesi kayıtlarda bulunmadı; bu nedenle fındık bulaşma ihtimali göz ardı edilemiyor.", "cites": ["F20", "C6"]}
+      ]
+    },
+    "Q06|llm_only": {
+      "level": "unverified",
+      "sentences": [
+        {"text": "Bu bisküvinin içindekiler listesinde mısır unu ve pirinç unu var, buğday unu yazmıyor.", "cites": ["F2"]},
+        {"text": "Ancak etikette alerjen 'içerir' beyanı yok ve ürünün alerjen beyanı eksik olarak işaretlenmiş.", "cites": ["F3", "F4"]},
+        {"text": "Bu yüzden glutensiz olup olmadığı kayıtlardan doğrulanamıyor.", "cites": ["F4"]}
+      ]
+    }
+  }
+}

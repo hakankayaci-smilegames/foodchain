@@ -1,5 +1,15 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — GraphRAG kararları, gerçekçi belgeler, yıldız graf (D27)
+
+- `foodchain.rag.batch`: sağlayıcıdan bağımsız toplu iş (export → shard / `--provider` → import); karar, belge ve değerlendirme türleri.
+- Kararlar (`decisions-v1`): 128 karar, Claude Opus 5.5 alt ajanları; 128/128 seviye kural motoruyla aynı, 1 karar bir kez yeniden üretildi. Kiosk profil kartı GraphRAG kararını ve kanıtlarını gösteriyor; geçersiz/eskimişse kural kartına dönüyor.
+- Belgeler (`docs-v1`): 83 belge iskeleti (`foodchain.docgen.skeleton`, kuruluş başına antet), içerik denetimi (iskelette olmayan sayı/kod reddi), `data/shelf-documents.json`; PDF + kiosk PNG bantları (`python -m foodchain.docgen.pdf`, `data/docs/` depoya girmez).
+- Yıldız graf (`foodchain.ui.star`): referans görseldeki 3×3 düzen, renk göstergesi; "Grafta göster" ile profilin kanıtları yanıyor.
+- A/B/C (`eval-v1`): seviye doğruluğu 13/16, 13/16, **15/16**; aynı hat soruları 1/4, 1/4, **4/4** (docs/11).
+- Sabit gösterim tarihi (`clock.today()`, `FOODCHAIN_TODAY`); doğrulayıcı düzeltmesi; Gemini sağlayıcısı.
+- Doğrulama: `uv run pytest -q` 78 geçti 1 atlandı; `ui.crawl` 16 raf partisinde 0 hata; ekranlar 800×480. **Pi'de denenmedi** (Pi bu ağdan erişilemedi).
+
 ## 2026-12-04 — Gemini sağlayıcısı
 
 - `foodchain.rag.providers.GeminiProvider` (`FOODCHAIN_LLM=gemini`, `GEMINI_API_KEY`, varsayılan `gemini-4-hydrogen`; REST generateContent, JSON modu, düşünce parçaları atlanır, anahtar URL'de değil başlıkta).

@@ -1,0 +1,66 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q06|classic": {
+      "level": "unverified",
+      "sentences": [
+        {"text": "Bisküvinin içindekiler listesinde mısır unu, pirinç unu, şeker, ayçiçek yağı, kabartıcı ve tuz yazıyor; buğday unu yazmıyor.", "cites": ["F2"]},
+        {"text": "Ancak bu partinin alerjen beyanı kayıtta eksik olarak işaretlenmiş ve paketin glutensiz olduğuna dair bir beyan kayıtlarda bulunmadı.", "cites": ["F3", "F4", "C6"]},
+        {"text": "Bu yüzden ürünün glutensiz olup olmadığı kayıtlarla doğrulanamıyor.", "cites": ["F4", "C6"]}
+      ]
+    },
+    "Q06|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekilerde buğday unu yok, fakat bu partinin alerjen beyanı eksik olarak kayıtlı ve laboratuvar analiz raporu yok.", "cites": ["F2", "F4", "F16"]},
+        {"text": "Aynı hatta 14 Kasım 2026 tarihinde gluten ve susam içeren Tanelio Susamlı Çubuk üretilmiş, ardından bu bisküvi üretilmiş.", "cites": ["F13", "C2", "C4"]},
+        {"text": "Aradaki 16 Kasım 2026 hat temizliği yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş; bu yüzden glutenle bulaşma ihtimali var.", "cites": ["F14", "C2"]}
+      ]
+    },
+    "Q07|llm_only": {
+      "level": "unverified",
+      "sentences": [
+        {"text": "İçindekiler listesinde yumurta yazmıyor ve etikette alerjen 'içerir' beyanı yok.", "cites": ["F2", "F3"]},
+        {"text": "Ancak ürünün alerjen beyanı eksik olarak işaretlenmiş, bu yüzden yumurta konusu kayıtlarla doğrulanamıyor.", "cites": ["F4"]}
+      ]
+    },
+    "Q07|classic": {
+      "level": "unverified",
+      "sentences": [
+        {"text": "İçindekiler listesinde yumurta yazmıyor ve etikette alerjen 'içerir' beyanı yok.", "cites": ["F2", "F3"]},
+        {"text": "Ancak ürünün alerjen beyanı eksik olarak işaretlenmiş, bu yüzden yumurta konusu kayıtlarla doğrulanamıyor.", "cites": ["F4"]}
+      ]
+    },
+    "Q07|graphrag": {
+      "level": "unverified",
+      "sentences": [
+        {"text": "İçindekilerde yumurta yazmıyor, ancak bu partinin alerjen beyanı eksik olarak kayıtlı ve laboratuvar analiz raporu yok.", "cites": ["F2", "F4", "F16", "C1"]},
+        {"text": "Aynı hatta önce gluten ve susam içeren, eser miktarda süt içerebilen Tanelio Susamlı Çubuk üretilmiş; aradaki temizlik yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş.", "cites": ["F13", "F14", "C2", "C4"]},
+        {"text": "Tesiste veya bu hatta yumurta işlendiğine dair bir bilgi kayıtlarda bulunmadı, ama eksik beyan nedeniyle yumurta durumu doğrulanamıyor.", "cites": ["R1", "F4"]}
+      ]
+    },
+    "Q08|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Cipsin içindekiler listesinde yalnız patates, ayçiçek yağı ve tuz yazıyor.", "cites": ["F2"]},
+        {"text": "Etikette alerjen 'içerir' beyanı yok; gluten kayıtlarda bulunmadı.", "cites": ["F3"]}
+      ]
+    },
+    "Q08|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Cipsin içindekiler listesinde yalnız patates, ayçiçek yağı ve tuz yazıyor ve etikette alerjen beyanı yok.", "cites": ["F2", "F3", "C2"]},
+        {"text": "Önlem beyanı kayıtlı değil ve bu partinin laboratuvar raporu yalnız akrilamid ölçümünü içeriyor, gluten testi içermiyor.", "cites": ["C2", "C3"]},
+        {"text": "Bu ürün için gluten kayıtlarda bulunmadı.", "cites": ["F2", "F3"]}
+      ]
+    },
+    "Q08|graphrag": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Cipsin içindekiler listesinde yalnız patates, ayçiçek yağı ve tuz yazıyor ve etikette alerjen beyanı yok.", "cites": ["F2", "F3", "C2"]},
+        {"text": "Ürün, kayıtlara göre yalnız patates cipsi yapılan hatta üretilmiş; ancak aynı tesiste gluten işleniyor ve tesisteki hat geçiş temizliklerinin hiçbiri alerjen testiyle doğrulanmamış.", "cites": ["F9", "C6", "R1"]},
+        {"text": "Bu partinin laboratuvar sonucu yalnız akrilamid için var; bu ürün için gluten kayıtlarda bulunmadı.", "cites": ["F16", "C3"]}
+      ]
+    }
+  }
+}

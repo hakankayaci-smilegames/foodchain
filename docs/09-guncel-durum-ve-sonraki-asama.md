@@ -1,6 +1,23 @@
 # Güncel durum ve devir notu
 
-Güncelleme: **3 Aralık 2026** (gün sonu). Bu belge yarın çalışmaya buradan devam edilsin diye yazıldı: proje ne, ne yapıldı, hangi kararlar alındı, mimari nasıl, sırada ne var. Ayrıntılı kararlar [05](05-kararlar-ve-calisma-duzeni.md), GraphRAG [11](11-graphrag-mimarisi.md), değişiklikler [CHANGELOG](../CHANGELOG.md) içindedir. Eski (30 Kasım) durum notunun tamamı git geçmişindedir (`5f34fa1`).
+Güncelleme: **4 Aralık 2026** (önce §0'ı okuyun; §1–8 3 Aralık devridir ve hâlâ geçerlidir). Bu belge yarın çalışmaya buradan devam edilsin diye yazıldı: proje ne, ne yapıldı, hangi kararlar alındı, mimari nasıl, sırada ne var. Ayrıntılı kararlar [05](05-kararlar-ve-calisma-duzeni.md), GraphRAG [11](11-graphrag-mimarisi.md), değişiklikler [CHANGELOG](../CHANGELOG.md) içindedir. Eski (30 Kasım) durum notunun tamamı git geçmişindedir (`5f34fa1`).
+
+## 0. 4 Aralık devri (en güncel)
+
+**Yapılanlar (D27).** Kioskta profil kararını artık GraphRAG veriyor: 128 karar (16 parti × 8 profil) Claude Opus 5.5 alt ajanlarıyla API'siz, bir kez üretildi ve kural motoruyla denetlendi (128/128 aynı seviye). 83 sentetik belge gerçekçi metin + PDF + kiosk PNG'si oldu. Ürün ekranında referans görseldeki yıldız graf var; profil kartındaki "Grafta göster" kanıtları grafta yakıyor. A/B/C: seviye doğruluğu 13/16, 13/16, **15/16**; aynı hat soruları 1/4, 1/4, **4/4** (docs/11). Tasarım ve plan: `docs/superpowers/specs/2026-12-04-…`, `docs/superpowers/plans/2026-12-04-…`.
+
+**Pi'ye kopyalama (bu turda yapılamadı — Pi bu ağdan erişilemedi).** Bu bilgisayar Pi ile aynı ağdayken:
+```bash
+uv run python -m foodchain.docgen.pdf     # data/docs/ yoksa (PDF + PNG, depoya girmez)
+rsync -az --delete src tests li@192.168.0.195:foodchain/
+rsync -az data/shelf.json data/shelf-documents.json data/answers li@192.168.0.195:foodchain/data/
+rsync -az --delete --exclude '*.pdf' data/docs li@192.168.0.195:foodchain/data/
+```
+Sonra Pi masaüstündeki kısayolla aç; QR → yıldız graf, profil kartı, belge sayfaları denenmeli.
+
+**Bilinen sınırlar (yeni).** Q03'te GraphRAG aşırı temkinli (doğrulanmış temizliğe rağmen "bulaşma ihtimali"). Doğrulayıcı Türkçe çekimli kaynak sözcüklerini ("kaydı") tanımıyor. Kanıt satırlarında belge parçası başlıkları ham kod içerebiliyor ("LRV-HAT-2 … · 2026-11-06"). Belge içeriği değişirse kararların özeti değişir → `batch export/shard/import` yeniden çalıştırılmalı (yalnız eksik/eskimiş işler).
+
+**Sıradaki adımlar.** 1) Pi'ye kopyala ve dene (7" ekran dahil). 2) Gerçek raf ürünleriyle QR eşlemesi — değişen ürünler için belge + karar yeniden üretimi. 3) Küresel GraphRAG ("Raf geneli" ekranı). 4) Rapor: docs/11'deki tablo ve sınırlılıklar. 5) Otomatik başlatma; Tkinter kioskunu kaldırma.
 
 ## 1. Proje bir cümlede
 

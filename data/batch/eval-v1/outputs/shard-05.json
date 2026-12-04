@@ -1,0 +1,67 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q11|graphrag": {
+      "level": "contains",
+      "sentences": [
+        {"text": "Bu ürünün tek içeriği inek sütüdür ve etiketinde \"süt içerir\" beyanı vardır.", "cites": ["F2", "F3", "C3"]},
+        {"text": "Süt, Dereköy Çiftliği'nden gelen çiğ inek sütüyle Bolu'daki tesiste UHT süt ve ayran hattında üretilmiştir.", "cites": ["F4", "F5", "F6", "F8", "C1"]},
+        {"text": "Bu partinin laboratuvar raporunda yalnız süt yağı ve aflatoksin M1 ölçülmüştür; süt alerjeni ürünün kendisinde bulunduğu için bu bir bulaşma değil, ana içeriktir.", "cites": ["F13", "F14", "C2"]}
+      ]
+    },
+    "Q12|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "İçindekiler listesinde pastörize inek sütü, süt tozu ve yoğurt kültürü var; gluten içeren bir içerik kayıtlarda bulunmadı.", "cites": ["F2"]},
+        {"text": "Etiketteki alerjen beyanında yalnız süt yazıyor, gluten beyanı yok.", "cites": ["F3"]},
+        {"text": "Üretim hattı ve temizlik bilgisi bu kayıtlarda yer almadığı için bulaşma durumu hakkında bilgi kayıtlarda bulunmadı.", "cites": ["F1"]}
+      ]
+    },
+    "Q12|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "İçindekiler listesinde pastörize inek sütü, süt tozu ve yoğurt kültürü var; gluten içeren bir içerik kayıtlarda bulunmadı.", "cites": ["F2"]},
+        {"text": "Etiketteki alerjen beyanında yalnız süt yazıyor, gluten beyanı yok.", "cites": ["F3"]},
+        {"text": "Bulunan belgeler başka ürünlere ait olduğundan bu yoğurdun üretildiği hat ve temizlik hakkında bilgi kayıtlarda bulunmadı.", "cites": ["F1"]}
+      ]
+    },
+    "Q12|graphrag": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Yoğurdun içeriğinde ve etiket beyanında gluten yok; yalnız süt beyan edilmiş.", "cites": ["F2", "F3", "C2"]},
+        {"text": "Yoğurdun üretildiği tesiste işlenen tek alerjen süttür ve aynı hatta daha önce üretilen beyaz peynir de yalnız süt içerir.", "cites": ["R1", "F14"]},
+        {"text": "27 Kasım 2026'da hat değişiminde alerjen temizliği yapılmış ve yüzey testiyle doğrulanmıştır; bu parti için laboratuvar raporu ise yoktur.", "cites": ["F15", "C3", "F18"]}
+      ]
+    },
+    "Q13|llm_only": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekiler listesinde fındık yok; etiket gluten ve süt içerdiğini belirtiyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak etikette \"eser miktarda fındık içerebilir\" önlem beyanı var, yani fındık bulaşma ihtimali kayıtlıdır.", "cites": ["F4"]}
+      ]
+    },
+    "Q13|classic": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekiler listesinde fındık yok; etiket gluten ve süt içerdiğini belirtiyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak etikette \"eser miktarda fındık içerebilir\" önlem beyanı var, yani fındık bulaşma ihtimali kayıtlıdır.", "cites": ["F4"]},
+        {"text": "Bulunan belgeler başka ürünlere ait olduğu için bu bisküvinin hattı hakkında ek bilgi kayıtlarda bulunmadı.", "cites": ["F1"]}
+      ]
+    },
+    "Q13|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekilerde fındık yok ama etikette \"eser miktarda fındık içerebilir\" uyarısı var.", "cites": ["F2", "F4"]},
+        {"text": "Aynı bisküvi hattında 16 Kasım 2026 ve 17 Kasım 2026 tarihlerinde fındık içeren Mivora Kavrino üretilmiş ve 16 Kasım üretimi ile bu parti arasında kayıtlı bir hat temizliği yok.", "cites": ["F22", "F23", "F25", "C5", "C6"]},
+        {"text": "Bu hattaki temizlik kayıtlarının hiçbiri alerjen testiyle doğrulanmamış ve bu parti için laboratuvar analiz raporu da yok.", "cites": ["R1", "F28"]}
+      ]
+    },
+    "Q14|llm_only": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekiler listesinde süt yok; etiket gluten ve susam içerdiğini belirtiyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak etikette \"eser miktarda süt içerebilir\" önlem beyanı var, yani süt bulaşma ihtimali kayıtlıdır.", "cites": ["F4"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q09|llm_only": {
+      "level": "contains",
+      "sentences": [
+        {
+          "text": "Bu cipsin etiketinde gluten içerdiği yazıyor.",
+          "cites": [
+            "F3"
+          ]
+        },
+        {
+          "text": "Acı biber çeşnisinin içinde buğday unu var, gluten buradan geliyor.",
+          "cites": [
+            "F2"
+          ]
+        },
+        {
+          "text": "Etikette ayrıca eser miktarda süt içerebileceği belirtilmiş.",
+          "cites": [
+            "F4"
+          ]
+        }
+      ]
+    },
+    "Q09|classic": {
+      "level": "contains",
+      "sentences": [
+        {
+          "text": "Bu cipsin etiketinde ve üretim kaydında gluten içerdiği yazıyor.",
+          "cites": [
+            "F3",
+            "C1"
+          ]
+        },
+        {
+          "text": "Acı biber çeşnisinin içinde buğday unu var, gluten buradan geliyor.",
+          "cites": [
+            "F2",
+            "C1"
+          ]
+        },
+        {
+          "text": "Etikette ayrıca eser miktarda süt içerebileceği belirtilmiş.",
+          "cites": [
+            "F4",
+            "C1"
+          ]
+        }
+      ]
+    },
+    "Q09|graphrag": {
+      "level": "contains",
+      "sentences": [
+        {
+          "text": "Bu cipsin etiketinde gluten içerdiği yazıyor; acı biber çeşnisinde buğday unu var.",
+          "cites": [
+            "F2",
+            "F3",
+            "C5"
+          ]
+        },
+        {
+          "text": "Cipsin üretildiği Niğde tesisinde gluten ve süt işleniyor; hat geçişlerinde alerjen testiyle doğrulanmış temizlik kaydı yok ve 1 geçişte hiç temizlik kaydı bulunmuyor.",
+          "cites": [
+            "F5",
+            "F10",
+            "R1"
+          ]
+        },
+        {
+          "text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.",
+          "cites": [
+            "F16"
+          ]
+        }
+      ]
+    },
+    "Q10|llm_only": {
+      "level": "possible",
+      "sentences": [
+        {
+          "text": "Bu bisküvinin içindekiler listesinde fındık yok.",
+          "cites": [
+            "F2"
+          ]
+        },
+        {
+          "text": "Ancak etikette eser miktarda fındık içerebileceği yazıyor, yani bulaşma ihtimali belirtilmiş.",
+          "cites": [
+            "F4"
+          ]
+        }
+      ]
+    },
+    "Q10|classic": {
+      "level": "possible",
+      "sentences": [
+        {
+          "text": "Bu bisküvinin içindekiler listesinde fındık yok, ama etikette eser miktarda fındık içerebileceği yazıyor.",
+          "cites": [
+            "F2",
+            "F4",
+            "C1"
+          ]
+        },
+        {
+          "text": "Aynı Gebze tesisinde, başka bir hatta fındıklı gofret de üretiliyor.",
+          "cites": [
+            "C2",
+            "C4"
+          ]
+        }
+      ]
+    },
+    "Q10|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {
+          "text": "Bu bisküvinin içindekilerinde ve izlenen girdilerinde fındık yok, ama etikette eser miktarda fındık içerebileceği yazıyor.",
+          "cites": [
+            "F2",
+            "F4",
+            "F7",
+            "F8",
+            "F9",
+            "F10"
+          ]
+        },
+        {
+          "text": "Üretildiği Gebze tesisinde fındıklı gofret de yapılıyor ve fındık işleniyor; 2 hat geçiş temizliğinden yalnız 1 tanesi alerjen testiyle doğrulanmış.",
+          "cites": [
+            "F6",
+            "R1"
+          ]
+        },
+        {
+          "text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.",
+          "cites": [
+            "F28"
+          ]
+        }
+      ]
+    },
+    "Q11|llm_only": {
+      "level": "contains",
+      "sentences": [
+        {
+          "text": "Bu ürün inek sütünden yapılmış bir süttür.",
+          "cites": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "text": "Etiketinde süt içerdiği açıkça yazıyor.",
+          "cites": [
+            "F3"
+          ]
+        }
+      ]
+    },
+    "Q11|classic": {
+      "level": "contains",
+      "sentences": [
+        {
+          "text": "Bu ürün inek sütünden yapılmış bir UHT süttür.",
+          "cites": [
+            "F1",
+            "F2",
+            "C4"
+          ]
+        },
+        {
+          "text": "Etiketinde süt içerdiği açıkça yazıyor.",
+          "cites": [
+            "F3"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -90,8 +90,18 @@ def _import_documents(run: str) -> dict:
     return import_documents(run)
 
 
-BUILDERS = {"decision": decision_jobs, "document": _document_jobs}
-IMPORTERS: dict = {"document": _import_documents}
+def _eval_jobs(_lots: list[str] | None = None) -> list[Job]:
+    from foodchain.rag.evaluate import eval_jobs
+    return eval_jobs()
+
+
+def _import_eval(run: str) -> dict:
+    from foodchain.rag.evaluate import import_eval
+    return import_eval(run)
+
+
+BUILDERS = {"decision": decision_jobs, "document": _document_jobs, "eval": _eval_jobs}
+IMPORTERS: dict = {"document": _import_documents, "eval": _import_eval}
 
 
 # ---------------------------------------------------------------------------------------------

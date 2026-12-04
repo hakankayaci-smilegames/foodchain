@@ -1,0 +1,69 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "Q01|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Paketin üzerinde 'glutensiz' beyanı var ve içindekiler listesinde gluten içeren bir madde kayıtlarda bulunmadı.", "cites": ["F2", "F4"]},
+        {"text": "Etikette yalnız süt alerjeni beyan edilmiş.", "cites": ["F3"]},
+        {"text": "Üretim hattı veya laboratuvar testiyle ilgili bir bilgi bu kayıtlarda yok, bu yüzden beyan ayrıca doğrulanamadı.", "cites": ["F1"]}
+      ]
+    },
+    "Q01|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Paketin üzerinde 'glutensiz' beyanı var ve içindekilerde gluten içeren bir madde kayıtlarda bulunmadı.", "cites": ["F2", "F4", "C2"]},
+        {"text": "Etikette yalnız süt alerjeni beyan edilmiş, önlem beyanı ise kayıtlı değil.", "cites": ["F3", "C2"]},
+        {"text": "Ürün, mısır cipsi ve çeşnilendirme hattında üretilmiş; bu hatta başka hangi ürünlerin yapıldığı bu kayıtlarda bulunmadı.", "cites": ["C1"]}
+      ]
+    },
+    "Q01|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "Pakette 'glutensiz' yazıyor ve içindekilerde gluten görünmüyor.", "cites": ["F2", "F4"]},
+        {"text": "Ancak aynı hatta bir gün önce, 19 Kasım 2026 tarihinde gluten içeren Kumbel Acı Biberli üretilmiş ve iki üretim arasında kayıtlı bir hat temizliği yok.", "cites": ["F16", "F17", "R1"]},
+        {"text": "Bu parti için laboratuvar analiz raporu da olmadığından glutensiz beyanı testle doğrulanmamış; bulaşma ihtimali kayıtlarda açık kalıyor.", "cites": ["F21", "F4"]}
+      ]
+    },
+    "Q02|llm_only": {
+      "level": "possible",
+      "sentences": [
+        {"text": "Bu sütlü çikolatanın içindekiler listesinde fındık yok.", "cites": ["F2"]},
+        {"text": "Ancak etikette 'eser miktarda fındık, gluten içerebilir' diye bir önlem beyanı var.", "cites": ["F4"]},
+        {"text": "Yani üreticiye göre fındık bulaşma ihtimali bulunuyor.", "cites": ["F4"]}
+      ]
+    },
+    "Q02|classic": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekilerde fındık yok, ama etikette 'eser miktarda fındık, gluten içerebilir' önlem beyanı var.", "cites": ["F2", "F4", "C1"]},
+        {"text": "Bu çikolata, bir gün önce fındık kremalı Nobira Fındıklı Gofret'in üretildiği aynı gofret ve çikolata hattında yapılmış.", "cites": ["C5", "C2"]},
+        {"text": "Bu partiyle ilgili bir laboratuvar sonucu kayıtlarda bulunmadı, bu yüzden fındık bulaşma ihtimali açık kalıyor.", "cites": ["C1", "C5"]}
+      ]
+    },
+    "Q02|graphrag": {
+      "level": "possible",
+      "sentences": [
+        {"text": "İçindekilerde fındık yok, ama etikette 'eser miktarda fındık, gluten içerebilir' önlem beyanı var.", "cites": ["F2", "F4"]},
+        {"text": "Aynı hatta bir gün önce, 5 Kasım 2026 tarihinde fındık içeren Nobira Fındıklı Gofret üretilmiş; aradaki temizlik yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş.", "cites": ["F19", "F20", "C4"]},
+        {"text": "Bu parti için laboratuvar analiz raporu da yok, bu yüzden fındık bulaşma ihtimali kayıtlarda açık kalıyor.", "cites": ["F23"]}
+      ]
+    },
+    "Q03|llm_only": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Petibörün içindekiler listesinde fındık yok.", "cites": ["F2"]},
+        {"text": "Etikette yalnız gluten ve süt alerjenleri beyan edilmiş.", "cites": ["F3"]},
+        {"text": "Fındık bulaşmasına dair bir bilgi kayıtlarda bulunmadı.", "cites": ["F1", "F3"]}
+      ]
+    },
+    "Q03|classic": {
+      "level": "no_finding",
+      "sentences": [
+        {"text": "Petibörün içindekilerinde fındık yok, etikette yalnız gluten ve süt beyan edilmiş.", "cites": ["F2", "F3"]},
+        {"text": "Ürün Lorvena Bisküvi hattı 1'de üretilmiş; üretim kaydı çapraz temas incelemesi ve laboratuvar sonucunu kapsamıyor.", "cites": ["C3"]},
+        {"text": "Bu parti için fındık bulaşmasına dair bir bulgu kayıtlarda bulunmadı.", "cites": ["C3", "F3"]}
+      ]
+    }
+  }
+}
