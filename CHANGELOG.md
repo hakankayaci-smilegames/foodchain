@@ -1,5 +1,9 @@
 # Değişiklik günlüğü
 
+## 2026-12-04 — Pi güç durumu
+
+- Kullanıcı Pi'nin aktif olduğunu ve düşük voltaj sorununun çözüldüğünü bildirdi; docs/09 bilinen sınırlar ve sıradaki adımlar güncellendi. `get_throttled` bu oturumda ölçülmedi.
+
 ## 2026-12-03 — Gün sonu devir notu
 
 - docs/09 devir notu olarak yeniden yazıldı: proje tanımı, mimari şema ve modül tablosu, karar özeti (D13–D26), tamamlananlar, Pi çalıştırma, bilinen sınırlar, öncelikli sıradaki adımlar.
