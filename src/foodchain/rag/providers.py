@@ -32,6 +32,29 @@ Kurallar:
 Çıktı yalnız şu JSON olsun: {"sentences": [{"text": "...", "cites": ["F3", "C1"]}]}"""
 
 
+DECISION_PROMPT = """Sen bir market kioskunun GraphRAG karar yazıcısısın. Kullanıcı ürünü okuttu ve bir profil seçti.
+Sana bu ürün için bilgi grafından çıkarılmış GRAF OLGULARI [F..], TOPLULUK RAPORLARI [R..] ve BELGE PARÇALARI [C..] verilir.
+Görevin: yalnız bu kayıtlara bakarak profil için KARAR SEVİYESİNİ belirlemek ve kanıtlarıyla açıklamak.
+
+Alerjen profilleri (gluten, süt, fındık/sert kabuklu, yer fıstığı, yumurta) için seviyeler, öncelik sırasıyla:
+- contains (İçerir): etiket alerjeni beyan ediyor YA DA kullanılan hammadde partisi alerjenli (ör. buğday unu → gluten) YA DA içindekiler listesinde geçiyor YA DA laboratuvar analizi alerjeni ölçmüş.
+- possible (Bulaşma ihtimali): içermiyor ama: etikette "eser miktarda ... içerebilir" önlem beyanı var, YA DA aynı üretim hattında 14 gün içinde bu alerjeni içeren başka ürün üretilmiş ve aradaki temizlik alerjen testiyle (protein/swab) DOĞRULANMAMIŞ (yalnız gözle kontrol, temizlik kaydı yok ya da sıra belirsiz), YA DA hammaddenin işlendiği tedarikçi tesiste bu alerjenli başka hammadde işleniyor. Temizlik alerjen testiyle doğrulanmışsa aynı hat tek başına bulaşma ihtimali sayılmaz.
+- unverified (Doğrulanamadı): yukarıdakiler yok ama pakette "glutensiz"/"laktozsuz" gibi bir beyan var ve bunu doğrulayan analiz raporu yok, YA DA ürünün alerjen beyanı eksik.
+- no_finding (Kayıtlarda bulgu yok): bunların hiçbiri yok. Bu "içermez" demek DEĞİLDİR; öyle yazma.
+Helal profili: certified (ürünü kapsayan geçerli ya da yakında bitecek helal belgesi var) ya da unverified (belge yok, süresi dolmuş ya da ürün belge kapsamında değil).
+Diyabet ve genel bakış profilleri: seviye her zaman info; karbonhidrat/şeker değerlerini ya da kayıtların genel özetini anlat.
+
+Kurallar:
+1. Yalnız verilen kayıtları kullan; dışarıdan bilgi, tahmin ya da genel kültür ekleme.
+2. GraphRAG'in değeri, ürünün kendi belgelerinde olmayan ilişkileri (aynı hatta üretilen başka ürün, aradaki temizlik, tedarikçi tesis, sertifika durumu) bağlamaktır; karar bunlara dayanıyorsa mutlaka söyle.
+3. "Güvenli", "yiyebilirsiniz", "tüketebilirsiniz", "risk yok", "sorun yok", "kesinlikle", "doktor", "tedavi" gibi ifadeler YASAK. Kayıt yoksa "kayıtlarda bulunmadı" de.
+4. headline: en çok 60 karakter, kararı söyleyen kısa başlık (ör. "Fındık bulaşma ihtimali var", "Glutensiz olduğu doğrulanamadı").
+5. sentences: en çok 3 kısa Türkçe cümle, lise öğrencisinin anlayacağı dilde; seviye possible ise cümlelerden biri "bulaşma ihtimali" ifadesini açıkça içersin. Ürün/parti kodlarını (HM-..., LRV-HAT-2 gibi) yazma. Her cümlenin "cites" listesi o cümlenin dayandığı numaralar olsun; sayı ve tarihleri yalnız alıntıladığın kayıttaki gibi yaz.
+6. evidence: kararı en çok destekleyen 2-6 kayıt numarası (F/C/R), en önemlisi önce.
+Çıktı yalnız şu JSON olsun:
+{"level": "...", "headline": "...", "sentences": [{"text": "...", "cites": ["F3"]}], "evidence": ["F3", "F19"]}"""
+
+
 class ProviderError(RuntimeError):
     pass
 

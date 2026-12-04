@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,12 +26,26 @@ ROOT = Path(__file__).resolve().parents[3]
 
 
 def cache_path() -> Path:
-    return ROOT / "data" / "answers" / f"{store.SEED['dataset']['id']}.json"
+    base = Path(os.environ.get("FOODCHAIN_ANSWERS_DIR", ROOT / "data" / "answers"))
+    return base / f"{store.SEED['dataset']['id']}.json"
 
 
 def load() -> dict:
     path = cache_path()
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"entries": {}}
+
+
+def shelf_lots() -> list[str]:
+    """The lots a shelf visitor can scan: the first lot ("-A") of every shelf product."""
+    return sorted(n["id"] for n in store.all_records("nodes") if n["type"] == "finished_lot"
+                  and (store.one_record("products", n["product_id"]) or {}).get("shelf_demo", True)
+                  and n["id"].endswith("-A"))
+
+
+def save(cache: dict) -> None:
+    path = cache_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(cache, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def lookup(lot_id: str, profile: str, cache: dict | None = None) -> dict | None:
@@ -47,9 +62,7 @@ def build(provider_name: str | None = None, lots: list[str] | None = None, retri
     provider = get_provider(provider_name)
     cache = load()
     cache.update({"dataset": store.SEED["dataset"]["id"], "provider": provider.name, "model": provider.model})
-    lots = lots or sorted(n["id"] for n in store.all_records("nodes") if n["type"] == "finished_lot"
-                          and (store.one_record("products", n["product_id"]) or {}).get("shelf_demo", True)
-                          and n["id"].endswith("-A"))
+    lots = lots or shelf_lots()
     for lot in lots:
         for profile in PROFILES:
             packet = build_packet(lot, profile)
