@@ -27,6 +27,7 @@ uv run pytest -q
 - [Güncel durum ve sonraki aşama](docs/09-guncel-durum-ve-sonraki-asama.md)
 - [Teknik iyileştirme önerileri](docs/10-teknik-oneriler.md)
 - [GraphRAG mimarisi ve değerlendirme](docs/11-graphrag-mimarisi.md)
+- [Sunum: ürünler ve gösterecekleri durumlar](docs/12-sunum-urun-senaryolari.md)
 - [Değişiklik günlüğü](CHANGELOG.md)
 
 Çalışma kuralı: kullanıcının talebiyle doğrudan `main`; yeni dal/worktree ve PR açılmaz. Küçük ve anlamlı commitler kullanılır. İlgili mimari/veri belgeleri davranış değişikliğiyle birlikte güncellenir. Sırlar, kişisel sağlık verileri ve gerçek ticari belgeler Git'e alınmaz.
