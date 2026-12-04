@@ -16,7 +16,9 @@ def dump(lot, profile, n=8):
     shown, more = star_nodes(lot, profile, max_nodes=n)
     return {"shown": [[s.title, s.category, s.lit] for s in shown], "more": len(more)}
 print(json.dumps({"nuts": dump("CIK-001-A", "nuts"), "plain": dump("CIK-001-A", None),
-                  "small": dump("CIK-001-A", None, n=3), "milk": dump("SUT-001-A", "milk")}, ensure_ascii=False))
+                  "small": dump("CIK-001-A", None, n=3), "milk": dump("SUT-001-A", "milk"),
+                  "plain_milk": dump("SUT-001-A", None), "plain_crisps": dump("CPS-001-A", None),
+                  "plain_ids": [n.id for n in star_nodes("CIK-001-A", None)[0] if n.category == "risk"]}, ensure_ascii=False))
 """
 
 
@@ -53,3 +55,14 @@ def test_overflow_goes_to_more(result):
 
 def test_contains_level_names_the_allergen(result):
     assert any(s[1] == "risk" and s[0] == "Süt alerjeni" for s in result["milk"]["shown"])
+
+
+def test_default_view_shows_the_main_health_risks(result):
+    risks = [s[0] for s in result["plain"]["shown"] if s[1] == "risk"]
+    assert risks == ["Süt alerjeni", "Gluten bulaşması"]        # strongest first, at most two
+    assert result["plain_ids"] == ["risk:milk", "risk:gluten"]   # tap opens that profile's card
+    assert [s[0] for s in result["plain_milk"]["shown"] if s[1] == "risk"] == ["Süt alerjeni"]
+
+
+def test_no_finding_product_has_no_red_node(result):
+    assert not [s for s in result["plain_crisps"]["shown"] if s[1] == "risk"]

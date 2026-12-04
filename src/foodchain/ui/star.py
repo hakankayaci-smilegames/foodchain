@@ -80,6 +80,37 @@ def _risk(profile: str, level: str | None, headline: str) -> StarNode | None:
     return None
 
 
+ALLERGEN_PROFILE = {"gluten": "gluten", "süt": "milk", "fındık": "nuts", "sert kabuklu meyve": "nuts",
+                    "yer fıstığı": "peanut", "yumurta": "egg"}
+NAMES = {"gluten": "Gluten", "süt": "Süt", "fındık": "Fındık", "sert kabuklu meyve": "Sert kabuklu",
+         "yer fıstığı": "Yer fıstığı", "yumurta": "Yumurta", "susam": "Susam", "soya": "Soya"}
+
+
+def _overview_risks(lot_id: str, limit: int = 2) -> list[StarNode]:
+    """Right after a scan: the strongest health risks as red nodes (contains before possible before
+    unverified; allergens with a profile card first). Not lit, so nothing else is dimmed."""
+    groups = analysis.allergen_overview(lot_id)
+    titles = {"contains": "{} alerjeni", "possible": "{} bulaşması", "unverified": "{} doğrulanamadı"}
+    subtitles = {"contains": "İçerir", "possible": "Bulaşma ihtimali", "unverified": "Doğrulanamadı"}
+    ranked = []
+    for rank, level in enumerate(("contains", "possible", "unverified")):
+        for item in groups.get(level, []):
+            profile = ALLERGEN_PROFILE.get(item)
+            ranked.append((profile is None, rank, item, level, profile))
+    ranked.sort(key=lambda r: (r[0], r[1]))
+    nodes, seen = [], set()
+    for _no_card, _rank, item, level, profile in ranked:
+        key = profile or "overview"
+        if key in seen and profile:
+            continue
+        seen.add(key)
+        title = "Alerjen beyanı eksik" if item == "alerjen beyanı" else titles[level].format(NAMES.get(item, item.capitalize()))
+        nodes.append(StarNode(f"risk:{key}", title, subtitles[level], "risk"))
+        if len(nodes) == limit:
+            break
+    return nodes
+
+
 def star_nodes(lot_id: str, profile: str | None = None, entry: dict | None = None,
                max_nodes: int = 8) -> tuple[list[StarNode], list[StarNode]]:
     graph = store.graph()
@@ -94,6 +125,8 @@ def star_nodes(lot_id: str, profile: str | None = None, entry: dict | None = Non
                               analysis.PROFILES[profile][0], "risk"))
     for node in fixed:
         node.lit = True
+    if not profile:
+        fixed = _overview_risks(lot_id)
 
     candidates: list[StarNode] = []
     facility = lot.get("facility_id")

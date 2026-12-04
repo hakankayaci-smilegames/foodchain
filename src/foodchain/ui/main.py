@@ -158,6 +158,8 @@ class KioskWindow(QMainWindow):
             self.show_node(node.node_ids[0])
         elif node.id in ("risk", "profile") and self.selected_profile:
             self.show_verdict(self.selected_profile)
+        elif node.id.startswith("risk:"):
+            self.show_verdict(node.id.split(":", 1)[1])
 
     def open_star_more(self, nodes, page_index: int = 0, push: bool = True) -> None:
         """Hidden star nodes as a list: steps of this lot's history and documents alike."""
