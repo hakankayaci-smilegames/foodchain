@@ -14,7 +14,7 @@ from foodchain.ui.data import ALLERGEN_TEXT, QUESTIONS, llm_evidence, tr_date
 from foodchain.ui.layout import paginate
 from foodchain.ui.lineage import LineageView
 from foodchain.ui.screens import TONE, page, pager
-from foodchain.ui.star import StarView, star_nodes
+from foodchain.ui.star import StarView, star_links, star_nodes
 from foodchain.ui.widgets import back_button, button, card, chip, font, label, top_bar
 
 if TYPE_CHECKING:
@@ -199,7 +199,8 @@ def product_screen(w: "KioskWindow") -> QWidget:
     lot_id = p["lot_id"]
     profile = w.selected_profile
     shown, more = star_nodes(lot_id, profile, w.llm_answer(profile) if profile else None)
-    star = StarView(th, product.get("name", ""), f"Parti {lot_id}", shown, more, w.open_star_node, w.open_star_more)
+    star = StarView(th, product.get("name", ""), f"Parti {lot_id}", shown, more, w.open_star_node, w.open_star_more,
+                    star_links(lot_id, shown))
     star.setProperty("crawl_name", "Yıldız graf")
     row.addWidget(star, 3)
 
