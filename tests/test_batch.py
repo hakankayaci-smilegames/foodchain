@@ -38,6 +38,8 @@ print(json.dumps({
   "summary": summary,
   "nuts": {k: entries["CIK-001-A|nuts"].get(k) for k in ("valid", "level", "headline", "evidence", "provider")},
   "nuts_meta": entries["CIK-001-A|nuts"]["fact_meta"].get(line),
+  "unit_meta": entries["CIK-001-A|nuts"]["fact_meta"].get("C1"),
+  "report_meta": entries["CIK-001-A|nuts"]["fact_meta"].get("R1"),
   "milk_valid": entries["CIK-001-A|milk"]["valid"], "milk_audit": entries["CIK-001-A|milk"]["audit"],
   "lookup_nuts": cache.lookup("CIK-001-A", "nuts") is not None,
   "lookup_milk": cache.lookup("CIK-001-A", "milk") is not None,
@@ -73,6 +75,8 @@ def test_import_accepts_agreeing_decision(result):
     assert nuts["provider"] == "test"
     assert result["nuts_meta"]["kind"] == "line" and result["nuts_meta"]["source_id"]
     assert result["lookup_nuts"]
+    assert result["unit_meta"]["kind"] == "document" and result["unit_meta"]["source_id"].startswith("EV-")
+    assert result["report_meta"]["kind"] == "community" and result["report_meta"]["title"]
 
 
 def test_import_rejects_level_disagreement(result):

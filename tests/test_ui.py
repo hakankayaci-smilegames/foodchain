@@ -142,3 +142,58 @@ def test_document_screen_falls_back_to_text_without_pages(qapp, tmp_path, monkey
         assert window.stack.currentWidget().findChildren(PageImage) == []
     finally:
         window.close()
+
+
+def _write_decision(tmp_path, digest_ok=True):
+    import json
+
+    from foodchain import app as store
+    from foodchain.rag.context import build_packet
+
+    p = build_packet("BIS-001-A", "gluten")
+    label = next(f for f in p.facts if f.kind == "label")
+    entry = {"digest": p.digest() if digest_ok else "0" * 64, "provider": "claude-code", "model": "claude-opus-5-5",
+             "valid": True, "level": p.verdict["level"], "headline": "Gluten içerir (GraphRAG)",
+             "sentences": [{"text": "Etikette gluten beyan edilmiş.", "cites": [label.id]}], "evidence": [label.id],
+             "facts": {label.id: label.text},
+             "fact_meta": {label.id: {"kind": "label", "source_id": label.source_id, "node_ids": label.node_ids}},
+             "audit": {"rule_level": p.verdict["level"], "agree": True}}
+    (tmp_path / f"{store.SEED['dataset']['id']}.json").write_text(
+        json.dumps({"entries": {"BIS-001-A|gluten": entry}}, ensure_ascii=False), encoding="utf-8")
+    return label
+
+
+def _verdict_texts(qapp, monkeypatch, tmp_path):
+    from PyQt6.QtWidgets import QLabel
+
+    from foodchain.ui.main import KioskWindow
+
+    monkeypatch.setenv("FOODCHAIN_ANSWERS_DIR", str(tmp_path))
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    try:
+        window.open_code("FC-BIS-001-A")
+        window.show_verdict("gluten")
+        qapp.processEvents()
+        widget = window.stack.currentWidget()
+        texts = [lab.text() for lab in widget.findChildren(QLabel)]
+        names = [b.property("crawl_name") for b in widget.findChildren(object) if hasattr(b, "property")]
+        return texts, names
+    finally:
+        window.close()
+
+
+def test_verdict_card_shows_audited_graphrag_decision(qapp, monkeypatch, tmp_path):
+    label = _write_decision(tmp_path)
+    texts, names = _verdict_texts(qapp, monkeypatch, tmp_path)
+    assert "Gluten içerir (GraphRAG)" in texts
+    assert any(t.startswith("GraphRAG değerlendirmesi · kayıtlardan yapay zekâ ile çıkarıldı") for t in texts)
+    assert any(label.text[:30] in (n or "") for n in names)
+
+
+def test_stale_decision_falls_back_to_rule_engine_card(qapp, monkeypatch, tmp_path):
+    _write_decision(tmp_path, digest_ok=False)
+    texts, _ = _verdict_texts(qapp, monkeypatch, tmp_path)
+    assert "Gluten içerir (GraphRAG)" not in texts
+    assert any(t.startswith("Kayıtlardan otomatik değerlendirme") for t in texts)

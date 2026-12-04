@@ -1,0 +1,84 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "CPS-002-A|gluten": {
+      "level": "possible",
+      "headline": "Gluten bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Bu ürünle aynı hatta 19 Kasım 2026 tarihinde gluten içeren Kumbel Acı Biberli üretilmiş.", "cites": ["F16", "C2"]},
+        {"text": "İki üretim arasında kayıtlı bir hat temizliği olmadığı için gluten bulaşma ihtimali var.", "cites": ["F17", "R1"]},
+        {"text": "Paketteki 'glutensiz' beyanını doğrulayan bir laboratuvar analiz raporu da kayıtlarda bulunmadı.", "cites": ["F4", "F21"]}
+      ],
+      "evidence": ["F16", "F17", "R1", "F4", "F21", "C2"]
+    },
+    "CPS-002-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında ürünün süt içerdiği yazıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde peynir tozu ve peynir altı suyu tozu bulunuyor.", "cites": ["F2", "C3"]}
+      ],
+      "evidence": ["F3", "F2", "C1", "C3"]
+    },
+    "CPS-002-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık/sert kabuklu için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesinde fındık ya da sert kabuklu meyve kayıtlarda bulunmadı.", "cites": ["F3", "F2", "C2"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; aynı hatta sert kabuklu meyveli bir üretim kaydı bulunmadı.", "cites": ["R1", "F16"]},
+        {"text": "Partiye ait laboratuvar analiz raporu yok; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["F21"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F16", "F21", "C2"]
+    },
+    "CPS-002-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesinde yer fıstığı kayıtlarda bulunmadı.", "cites": ["F3", "F2", "C5"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; aynı hatta yer fıstıklı bir üretim kaydı bulunmadı.", "cites": ["R1", "F16"]},
+        {"text": "Partiye ait laboratuvar analiz raporu yok; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["F21"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F16", "F21", "C5"]
+    },
+    "CPS-002-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesinde yumurta kayıtlarda bulunmadı.", "cites": ["F3", "F2", "C2"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; aynı hatta yumurtalı bir üretim kaydı bulunmadı.", "cites": ["R1", "F16"]},
+        {"text": "Partiye ait laboratuvar analiz raporu yok; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["F21"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F16", "F21", "C2"]
+    },
+    "CPS-002-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Ürün, Mizan Helal Belgelendirme A.Ş. tarafından verilen ve bu ürünü kapsayan bir helal belgesine sahip.", "cites": ["F18", "C1"]},
+        {"text": "Belgenin geçerlilik bitişi 28 Şubat 2027; son denetim 15 Eylül 2026 tarihinde yapılmış ve sonuç uygun.", "cites": ["F18", "C2"]},
+        {"text": "Kayıtlı kontrol noktalarına göre peynir tozu mikrobiyal maya ile üretilmiş ve aroma vericide alkol kullanılmıyor.", "cites": ["F19", "F20", "C2"]}
+      ],
+      "evidence": ["F18", "C1", "C2", "F19", "F20"]
+    },
+    "CPS-002-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 62 g karbonhidrat, 3.0 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre bu üründe 100 g'da 62 g karbonhidrat, 3.0 g şeker ve 4.6 g lif var.", "cites": ["F22"]},
+        {"text": "Porsiyon 30 g olarak kayıtlı.", "cites": ["F22"]},
+        {"text": "İçindekiler listesinde ilk sırada mısır unu yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F22", "F2"]
+    },
+    "CPS-002-A|overview": {
+      "level": "info",
+      "headline": "Süt içerir; gluten bulaşma ihtimali, helal belgeli",
+      "sentences": [
+        {"text": "Etikette süt içerdiği yazıyor; pakette 'glutensiz' beyanı var ama partiye ait laboratuvar analiz raporu yok.", "cites": ["F3", "F4", "F21"]},
+        {"text": "Aynı hatta 19 Kasım 2026 tarihinde gluten içeren Kumbel Acı Biberli üretilmiş ve arada kayıtlı temizlik olmadığı için gluten bulaşma ihtimali var.", "cites": ["F16", "F17", "R1"]},
+        {"text": "Ürünü kapsayan helal belgesinin geçerlilik bitişi 28 Şubat 2027; 100 g'da 62 g karbonhidrat ve 3.0 g şeker var.", "cites": ["F18", "F22"]}
+      ],
+      "evidence": ["F3", "F16", "F17", "F4", "F18", "F22"]
+    }
+  }
+}

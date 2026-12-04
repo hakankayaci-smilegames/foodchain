@@ -154,3 +154,37 @@ def template_answer(question_type: str, facts: dict, status: str) -> str:
         return (f"{name}, {place} üzerinde üretildi. Aynı yerde {len(others)} başka parti daha üretilmiş: "
                 f"{shown}. Aynı hatta üretim, temas olduğu anlamına gelmez.")
     return "Bu soru için kayıt bulunamadı." if status != "retrieved_only" else ""
+
+
+LLM_KIND_TITLES = {"line": "Aynı üretim hattı", "cleaning": "Hat temizliği", "absence": "Eksik kayıt",
+                   "supplier": "Tedarikçi tesis", "label": "Etiket", "certificate": "Helal belgesi",
+                   "analysis": "Laboratuvar analizi", "lineage": "Tedarik zinciri", "document": "Belge",
+                   "community": "Topluluk raporu"}
+
+
+def _short(text: str, limit: int = 64) -> str:
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return cut.rstrip(",;:") + "…"
+
+
+def llm_evidence(entry: dict) -> list:
+    """Evidence rows for a cached GraphRAG decision: the records the model named, most important first."""
+    from foodchain.analysis import Evidence
+
+    rows = []
+    meta, texts = entry.get("fact_meta", {}), entry.get("facts", {})
+    for ref in entry.get("evidence", []):
+        info = meta.get(ref)
+        if not info or info.get("kind") == "verdict":
+            continue
+        kind = info.get("kind", "")
+        status = {"line": "warn", "cleaning": "warn", "supplier": "warn", "absence": "missing"}.get(kind, "info")
+        if kind == "label" and entry.get("level") == "contains":
+            status = "alert"
+        title = info.get("title") or texts.get(ref, ref)
+        rows.append(Evidence(_short(title), status, LLM_KIND_TITLES.get(kind, "Kayıt"), info.get("source_id"),
+                             tuple(info.get("node_ids") or ())))
+    return rows

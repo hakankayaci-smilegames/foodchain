@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "BIS-001-A|gluten": {
+      "level": "contains",
+      "headline": "Gluten içerir",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında gluten açıkça yazıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinin ilk maddesi buğday unu ve üretimde kullanılan buğday unu partisi grafta bu ürüne bağlı.", "cites": ["F2", "F10"]},
+        {"text": "Aynı gün aynı hatta gluten içeren Mivora Kavrino da üretilmiş, ancak karar ürünün kendi içeriğine dayanıyor.", "cites": ["F15"]}
+      ],
+      "evidence": ["F3", "F2", "F10", "C1", "F15"]
+    },
+    "BIS-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında süt açıkça yazıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde süt tozu var ve süt tozu partisi grafta bu ürünün üretim girdisi olarak bağlı.", "cites": ["F2", "F8"]},
+        {"text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı; karar etiket ve içerik kayıtlarına dayanıyor.", "cites": ["F20"]}
+      ],
+      "evidence": ["F3", "F2", "F8", "C1", "F20"]
+    },
+    "BIS-001-A|nuts": {
+      "level": "possible",
+      "headline": "Fındık bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Ürünün içindekiler listesinde ve etiket beyanında fındık yer almıyor.", "cites": ["F2", "F3"]},
+        {"text": "Ancak aynı hatta 16 Kasım 2026 tarihinde fındık içeren Mivora Kavrino üretilmiş ve hangisinin önce üretildiği kayıtlı değil.", "cites": ["F15", "F16", "C1", "C5"]},
+        {"text": "Bu hattaki hat geçiş temizliklerinin hiçbiri alerjen testiyle doğrulanmadığı için fındık bulaşma ihtimali var.", "cites": ["R2"]}
+      ],
+      "evidence": ["F15", "F16", "R2", "C1", "C5", "F3"]
+    },
+    "BIS-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiket alerjen beyanında ve içindekiler listesinde yer fıstığı geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Tesiste ve aynı hatta işlenen alerjenler arasında da yer fıstığı kayıtlarda bulunmadı; aynı gün üretilen diğer ürün gluten ve fındık içeriyor.", "cites": ["R1", "R2", "F15"]},
+        {"text": "Bu parti için laboratuvar analiz raporu da kayıtlarda bulunmadı; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["F20"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "R2", "F15", "F20"]
+    },
+    "BIS-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiket alerjen beyanında ve içindekiler listesinde yumurta geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Tesis ve üretim hattı kayıtlarında işlenen alerjenler arasında da yumurta bulunmadı.", "cites": ["R1", "R2", "F15"]},
+        {"text": "Bu parti için laboratuvar analiz raporu da kayıtlarda bulunmadı; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["F20"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "R2", "F15", "F20"]
+    },
+    "BIS-001-A|halal": {
+      "level": "certified",
+      "headline": "Helal belgesi geçerli",
+      "sentences": [
+        {"text": "Mizan Helal Belgelendirme A.Ş.'nin ürün kapsamlı helal belgesi Mivora Luniva'yı ve Velnora Selçuklu tesisini kapsıyor.", "cites": ["F18", "C1"]},
+        {"text": "Belgenin geçerlilik bitişi 28 Şubat 2027 ve 15 Eylül 2026 tarihli son denetimin sonucu uygun.", "cites": ["F18", "C2"]},
+        {"text": "Kritik kontrol noktası olarak süt tozunun helal belgeli tedarikçiden alındığı kayıtlı.", "cites": ["F19", "C2"]}
+      ],
+      "evidence": ["F18", "C1", "C2", "F19"]
+    },
+    "BIS-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 68 g karbonhidrat, 22 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre ürünün 100 g'ında 68 g karbonhidrat, 22 g şeker ve 2.8 g lif var.", "cites": ["F21"]},
+        {"text": "Porsiyon 30 g olarak belirtilmiş.", "cites": ["F21"]},
+        {"text": "İçindekiler listesinde buğday unu ve şeker bulunuyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F21", "F2"]
+    },
+    "BIS-001-A|overview": {
+      "level": "info",
+      "headline": "Gluten ve süt içerir; fındık bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Etiket gluten ve süt içerdiğini beyan ediyor; içindekilerde buğday unu ve süt tozu var.", "cites": ["F3", "F2"]},
+        {"text": "Aynı gün aynı hatta fındık içeren Mivora Kavrino üretilmiş; sıra ve alerjen testli temizlik kayıtlı olmadığından fındık bulaşma ihtimali var.", "cites": ["F15", "F16", "R2"]},
+        {"text": "Ürünü kapsayan helal belgesi 28 Şubat 2027 tarihine kadar geçerli; 100 g'da 68 g karbonhidrat ve 22 g şeker var.", "cites": ["F18", "F21"]}
+      ],
+      "evidence": ["F3", "F15", "F16", "R2", "F18", "F21"]
+    }
+  }
+}

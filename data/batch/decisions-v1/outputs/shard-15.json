@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "SUT-001-A|gluten": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda gluten bulgusu yok",
+      "sentences": [
+        {"text": "Ürünün içindekiler listesinde yalnız inek sütü var ve etiket yalnız süt alerjenini beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste kayıtlı tek alerjen süt; 2 hat geçiş temizliği kaydının 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F8"]},
+        {"text": "Gluten ile ilgili kayıtlarda bir bulgu bulunmadı.", "cites": ["F2", "F3", "R1"]}
+      ],
+      "evidence": ["F2", "F3", "R1", "F8", "C4"]
+    },
+    "SUT-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir: etikette beyan edilmiş",
+      "sentences": [
+        {"text": "Ürünün etiketinde 'süt içerir' alerjen beyanı yer alıyor.", "cites": ["F3"]},
+        {"text": "İçindekiler listesinde yalnız inek sütü (%3,3 yağ) bulunuyor.", "cites": ["F2"]},
+        {"text": "Üretimde kullanılan hammadde çiğ inek sütüdür ve üretim kaydında alerjen içeren girdi olarak geçiyor.", "cites": ["F5", "C2"]}
+      ],
+      "evidence": ["F3", "F2", "C2", "F5", "C3"]
+    },
+    "SUT-001-A|nuts": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda fındık/sert kabuklu bulgusu yok",
+      "sentences": [
+        {"text": "Ürünün içindekiler listesinde yalnız inek sütü var ve etiket yalnız süt alerjenini beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste kayıtlı tek alerjen süt; 2 hat geçiş temizliği kaydının 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F8"]},
+        {"text": "Fındık ve sert kabuklu meyveler için kayıtlarda bir bulgu bulunmadı.", "cites": ["F2", "F3", "R1"]}
+      ],
+      "evidence": ["F2", "F3", "R1", "F8", "C4"]
+    },
+    "SUT-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda yer fıstığı bulgusu yok",
+      "sentences": [
+        {"text": "Ürünün içindekiler listesinde yalnız inek sütü var ve etiket yalnız süt alerjenini beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste kayıtlı tek alerjen süt; 2 hat geçiş temizliği kaydının 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F8"]},
+        {"text": "Yer fıstığı için kayıtlarda bir bulgu bulunmadı.", "cites": ["F2", "F3", "R1"]}
+      ],
+      "evidence": ["F2", "F3", "R1", "F8", "C5"]
+    },
+    "SUT-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda yumurta bulgusu yok",
+      "sentences": [
+        {"text": "Ürünün içindekiler listesinde yalnız inek sütü var ve etiket yalnız süt alerjenini beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste kayıtlı tek alerjen süt; 2 hat geçiş temizliği kaydının 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F8"]},
+        {"text": "Yumurta için kayıtlarda bir bulgu bulunmadı.", "cites": ["F2", "F3", "R1"]}
+      ],
+      "evidence": ["F2", "F3", "R1", "F8", "C4"]
+    },
+    "SUT-001-A|halal": {
+      "level": "certified",
+      "headline": "Geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Ürün, Mizan Helal Belgelendirme A.Ş.'nin ürün kapsamlı helal belgesiyle kayıtlı ve belge bugün geçerli.", "cites": ["F11", "C1"]},
+        {"text": "Belgenin geçerlilik bitişi 28 Şubat 2027; son denetim tarihi 15 Eylül 2026 ve sonucu uygun.", "cites": ["F11", "C1"]},
+        {"text": "Kritik kontrol noktası olarak ürünün tek bileşenli olduğu ve katkı maddesi bulunmadığı kayıtlı.", "cites": ["F12", "C2"]}
+      ],
+      "evidence": ["F11", "C1", "C2", "F12"]
+    },
+    "SUT-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 4.7 g karbonhidrat, 4.7 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre ürünün 100 g'ında 4.7 g karbonhidrat ve 4.7 g şeker var.", "cites": ["F15"]},
+        {"text": "Lif miktarı 100 g'da 0.0 g, porsiyon büyüklüğü 200 g olarak kayıtlı.", "cites": ["F15"]},
+        {"text": "Ürün tek bileşenli; içindekiler listesinde yalnız inek sütü (%3,3 yağ) var.", "cites": ["F2", "F12"]}
+      ],
+      "evidence": ["F15", "F2", "F12"]
+    },
+    "SUT-001-A|overview": {
+      "level": "info",
+      "headline": "Tek bileşenli UHT süt; helal belgesi geçerli",
+      "sentences": [
+        {"text": "Ürün UHT tam yağlı inek sütüdür; içindekiler yalnız inek sütü (%3,3 yağ) ve etikette 'süt içerir' beyanı var.", "cites": ["F1", "F2", "F3"]},
+        {"text": "Ürünü kapsayan helal belgesi geçerli ve geçerlilik bitişi 28 Şubat 2027.", "cites": ["F11", "C3"]},
+        {"text": "Laboratuvarda aflatoksin M1 tespit edilmedi; 100 g'da 4.7 g karbonhidrat ve 4.7 g şeker kayıtlı.", "cites": ["F14", "F15"]}
+      ],
+      "evidence": ["F3", "F11", "F14", "F15", "F2", "R1"]
+    }
+  }
+}

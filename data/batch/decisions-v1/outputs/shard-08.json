@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "CPS-001-A|gluten": {
+      "level": "no_finding",
+      "headline": "Gluten için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette alerjen ya da önlem beyanı yok; içindekiler patates, ayçiçek yağı ve tuzdan oluşuyor ve kullanılan partilerde alerjen içeren girdi kayıtlı değil.", "cites": ["F2", "F3", "C1", "C2"]},
+        {"text": "Tesiste gluten işlendiği kayıtlı, ancak ürünün üretildiği patates cipsi hattında glutenli bir ürün üretildiğine dair kayıt bulunmadı.", "cites": ["R1", "F9", "C5"]},
+        {"text": "Laboratuvar kaydında yalnız akrilamid ölçümü var; gluten analizi kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "C2", "R1", "F9", "C5"]
+    },
+    "CPS-001-A|milk": {
+      "level": "no_finding",
+      "headline": "Süt için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette alerjen ya da önlem beyanı yok; içindekiler patates, ayçiçek yağı ve tuzdan oluşuyor ve kullanılan partilerde alerjen içeren girdi kayıtlı değil.", "cites": ["F2", "F3", "C1", "C2"]},
+        {"text": "Tesiste süt işlendiği kayıtlı, ancak ürünün üretildiği patates cipsi hattında sütlü bir ürün üretildiğine dair kayıt bulunmadı.", "cites": ["R1", "F9", "C5"]},
+        {"text": "Laboratuvar kaydında yalnız akrilamid ölçümü var; süt analizi kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "C2", "R1", "F9", "C5"]
+    },
+    "CPS-001-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette alerjen ya da önlem beyanı yok; içindekiler patates, ayçiçek yağı ve tuzdan oluşuyor.", "cites": ["F2", "F3", "C1"]},
+        {"text": "Kullanılan patates ve ayçiçek yağı partilerinde alerjen içeren girdi kayıtlı değil.", "cites": ["C2", "F5", "F6"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; fındık ya da sert kabuklu meyve kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "C2", "R1", "C1"]
+    },
+    "CPS-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette alerjen ya da önlem beyanı yok; içindekiler patates, ayçiçek yağı ve tuzdan oluşuyor.", "cites": ["F2", "F3", "C1"]},
+        {"text": "Kullanılan patates ve ayçiçek yağı partilerinde alerjen içeren girdi kayıtlı değil.", "cites": ["C5", "F5", "F6"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; yer fıstığı kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "C5", "R1", "C1"]
+    },
+    "CPS-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette alerjen ya da önlem beyanı yok; içindekiler patates, ayçiçek yağı ve tuzdan oluşuyor.", "cites": ["F2", "F3", "C1"]},
+        {"text": "Kullanılan patates ve ayçiçek yağı partilerinde alerjen içeren girdi kayıtlı değil.", "cites": ["C2", "F5", "F6"]},
+        {"text": "Tesiste işlenen alerjenler gluten ve süt olarak kayıtlı; yumurta kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "C2", "R1", "C1"]
+    },
+    "CPS-001-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Mizan Helal Belgelendirme A.Ş. belgesi bu ürünü kapsıyor ve geçerlilik bitişi 28 Şubat 2027.", "cites": ["F14", "C2"]},
+        {"text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonucu uygun bulunmuş.", "cites": ["F14", "C1"]},
+        {"text": "Belgedeki kontrol noktasına göre kızartma yağı yalnız bitkisel.", "cites": ["F15", "C1"]}
+      ],
+      "evidence": ["F14", "C2", "C1", "F15"]
+    },
+    "CPS-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 51 g karbonhidrat, 0.6 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre 100 g üründe 51 g karbonhidrat, 0.6 g şeker ve 4.5 g lif var.", "cites": ["F17"]},
+        {"text": "Porsiyon 30 g olarak kayıtlı; değerler 100 g için verilmiş.", "cites": ["F17"]},
+        {"text": "İçindekiler patates, ayçiçek yağı ve tuzdan oluşuyor.", "cites": ["F2", "C3"]}
+      ],
+      "evidence": ["F17", "F2"]
+    },
+    "CPS-001-A|overview": {
+      "level": "info",
+      "headline": "Kumbel Klasik Tuzlu için kayıt özeti",
+      "sentences": [
+        {"text": "Ürün 18 Kasım 2026'da Kumbel · Niğde Cips Tesisi'nin patates cipsi hattında patates, ayçiçek yağı ve tuzla üretilmiş.", "cites": ["F1", "F2", "F9", "C2"]},
+        {"text": "Etikette alerjen beyanı yok; tesiste gluten ve süt işlendiği kayıtlı, hat geçiş temizliği kaydı ise bulunmadı.", "cites": ["F3", "R1"]},
+        {"text": "Ürünü kapsayan helal belgesi geçerli ve 100 g'da 51 g karbonhidrat, 0.6 g şeker kayıtlı.", "cites": ["F14", "F17"]}
+      ],
+      "evidence": ["F1", "F2", "F3", "R1", "F14", "F17"]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "BIS-003-A|gluten": {
+      "level": "possible",
+      "headline": "Gluten bulaşma ihtimali var",
+      "sentences": [
+        {
+          "text": "İçindekiler listesinde buğday ya da gluten geçmiyor, ancak ürünün alerjen beyanı eksik olarak işaretlenmiş.",
+          "cites": ["F2", "F4", "C6"]
+        },
+        {
+          "text": "Aynı hatta 14 Kasım 2026'da gluten içeren Tanelio Susamlı Çubuk üretilmiş.",
+          "cites": ["F13", "C1"]
+        },
+        {
+          "text": "16 Kasım 2026'daki hat temizliği yalnız gözle kontrol edilmiş ve alerjen kalıntısı test edilmemiş; bu yüzden gluten bulaşma ihtimali var.",
+          "cites": ["F14", "C3"]
+        }
+      ],
+      "evidence": ["F13", "F14", "C3", "C1", "F4"]
+    },
+    "BIS-003-A|milk": {
+      "level": "unverified",
+      "headline": "Süt açısından durum doğrulanamadı",
+      "sentences": [
+        {
+          "text": "Ürünün alerjen beyanı kayıtlarda eksik olarak işaretlenmiş, bu yüzden süt açısından durum doğrulanamadı.",
+          "cites": ["F4", "C2", "C6"]
+        },
+        {
+          "text": "İçindekiler listesinde süt geçmiyor ve bu parti için laboratuvar analiz raporu yok.",
+          "cites": ["F2", "F16"]
+        },
+        {
+          "text": "Topluluk raporuna göre tesiste süt işleniyor, ancak bu ürünün hattında süt içeren bir ürün üretildiğine dair kayıt bulunmadı.",
+          "cites": ["R1", "F13"]
+        }
+      ],
+      "evidence": ["F4", "C6", "F2", "F16", "R1"]
+    },
+    "BIS-003-A|nuts": {
+      "level": "unverified",
+      "headline": "Fındık açısından durum doğrulanamadı",
+      "sentences": [
+        {
+          "text": "Ürünün alerjen beyanı kayıtlarda eksik olarak işaretlenmiş, bu yüzden fındık ve sert kabuklu yemiş açısından durum doğrulanamadı.",
+          "cites": ["F4", "C1", "C4"]
+        },
+        {
+          "text": "İçindekiler listesinde fındık ya da sert kabuklu yemiş geçmiyor ve bu parti için laboratuvar analiz raporu yok.",
+          "cites": ["F2", "F16"]
+        },
+        {
+          "text": "Topluluk raporuna göre tesiste fındık işleniyor, ancak bu ürünün hattında fındık içeren bir ürün üretildiğine dair kayıt bulunmadı.",
+          "cites": ["R1", "F13"]
+        }
+      ],
+      "evidence": ["F4", "C4", "F2", "F16", "R1"]
+    },
+    "BIS-003-A|peanut": {
+      "level": "unverified",
+      "headline": "Yer fıstığı açısından durum doğrulanamadı",
+      "sentences": [
+        {
+          "text": "Ürünün alerjen beyanı kayıtlarda eksik olarak işaretlenmiş, bu yüzden yer fıstığı açısından durum doğrulanamadı.",
+          "cites": ["F4", "C1", "C5"]
+        },
+        {
+          "text": "İçindekiler listesinde yer fıstığı geçmiyor ve bu parti için laboratuvar analiz raporu yok.",
+          "cites": ["F2", "F16"]
+        },
+        {
+          "text": "Aynı hatta ya da tesiste yer fıstığı işlendiğine dair kayıt bulunmadı.",
+          "cites": ["F13", "R1"]
+        }
+      ],
+      "evidence": ["F4", "C5", "F2", "F16"]
+    },
+    "BIS-003-A|egg": {
+      "level": "unverified",
+      "headline": "Yumurta açısından durum doğrulanamadı",
+      "sentences": [
+        {
+          "text": "Ürünün alerjen beyanı kayıtlarda eksik olarak işaretlenmiş, bu yüzden yumurta açısından durum doğrulanamadı.",
+          "cites": ["F4", "C1", "C4"]
+        },
+        {
+          "text": "İçindekiler listesinde yumurta geçmiyor ve bu parti için laboratuvar analiz raporu yok.",
+          "cites": ["F2", "F16"]
+        },
+        {
+          "text": "Aynı hatta ya da tesiste yumurta işlendiğine dair kayıt bulunmadı.",
+          "cites": ["F13", "R1"]
+        }
+      ],
+      "evidence": ["F4", "C4", "F2", "F16"]
+    },
+    "BIS-003-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {
+          "text": "Mizan Helal Belgelendirme A.Ş. tarafından düzenlenen ürün kapsamlı helal belgesi bugün geçerli.",
+          "cites": ["F15", "C1"]
+        },
+        {
+          "text": "Belgenin geçerlilik bitişi 28 Şubat 2027; son denetim 15 Eylül 2026'da yapılmış ve sonucu uygun.",
+          "cites": ["F15", "C2"]
+        },
+        {
+          "text": "Belge Tanelio Pofira ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi'ni kapsıyor.",
+          "cites": ["C1", "C2"]
+        }
+      ],
+      "evidence": ["F15", "C1", "C2"]
+    },
+    "BIS-003-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 74 g karbonhidrat, 14 g şeker",
+      "sentences": [
+        {
+          "text": "Kayıtlara göre ürünün 100 g'ında 74 g karbonhidrat, 14 g şeker ve 2 g lif var.",
+          "cites": ["F17"]
+        },
+        {
+          "text": "Porsiyon 30 g olarak kayıtlı.",
+          "cites": ["F17"]
+        },
+        {
+          "text": "İçindekiler listesinde mısır unu, pirinç unu ve şeker yer alıyor.",
+          "cites": ["F2"]
+        }
+      ],
+      "evidence": ["F17", "F2"]
+    },
+    "BIS-003-A|overview": {
+      "level": "info",
+      "headline": "Ortak hat, eksik alerjen beyanı, geçerli helal belgesi",
+      "sentences": [
+        {
+          "text": "Ürün, 14 Kasım 2026'da gluten ve susam içeren başka bir ürünün üretildiği hatta üretilmiş; aradaki temizlik yalnız gözle kontrol edilmiş, alerjen testi yapılmamış.",
+          "cites": ["F13", "F14", "C1"]
+        },
+        {
+          "text": "Ürünün alerjen beyanı eksik olarak işaretlenmiş ve bu parti için laboratuvar analiz raporu yok.",
+          "cites": ["F4", "F16", "C3"]
+        },
+        {
+          "text": "Ürünü kapsayan helal belgesi geçerli; 100 g'da 74 g karbonhidrat ve 14 g şeker var.",
+          "cites": ["F15", "F17", "C4"]
+        }
+      ],
+      "evidence": ["F13", "F14", "F4", "F15", "F17", "C1"]
+    }
+  }
+}

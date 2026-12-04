@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "KRK-001-A|gluten": {
+      "level": "contains",
+      "headline": "Gluten içerir: buğday unu kullanılmış",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında ürünün gluten içerdiği yazıyor.", "cites": ["F3", "C2"]},
+        {"text": "İçindekiler listesinde buğday unu ilk sırada geçiyor.", "cites": ["F2"]},
+        {"text": "Graf kayıtlarına göre Tanevra Karatay Öğütme Tesisi'nde işlenen buğday unu partisi bu ürünün üretimine girdi olarak kullanılmış.", "cites": ["F5", "F9"]}
+      ],
+      "evidence": ["F3", "F2", "F9", "F5", "C2"]
+    },
+    "KRK-001-A|milk": {
+      "level": "possible",
+      "headline": "Süt bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Etikette 'eser miktarda süt içerebilir' önlem beyanı bulunuyor, bu yüzden süt bulaşma ihtimali var.", "cites": ["F4", "C1"]},
+        {"text": "İçindekiler listesinde ve alerjen beyanında süt geçmiyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün yer aldığı üretim topluluğunda süt de işleniyor ve kayıtlı 2 hat geçiş temizliğinin hiçbiri alerjen testiyle doğrulanmamış.", "cites": ["R1"]}
+      ],
+      "evidence": ["F4", "R1", "C1", "F2"]
+    },
+    "KRK-001-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında ve içindekiler listesinde fındık ya da sert kabuklu meyve geçmiyor; önlem beyanı yalnız süt için.", "cites": ["F3", "F2", "F4"]},
+        {"text": "Üreticinin tesisine bağlı toplulukta fındık işleyen başka ürünler kayıtlı, ancak bu ürünün hattıyla bağlantıları kayıtlarda bulunmadı.", "cites": ["R3", "F18", "R1"]},
+        {"text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.", "cites": ["F23"]}
+      ],
+      "evidence": ["F3", "F2", "F4", "R1", "R3", "F23"]
+    },
+    "KRK-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında ve içindekiler listesinde yer fıstığı geçmiyor; önlem beyanı yalnız süt için.", "cites": ["F3", "F2", "F4"]},
+        {"text": "Ürünün üretim topluluğunda ve unun işlendiği değirmende yer fıstığı işlendiğine dair kayıt bulunmadı.", "cites": ["R1", "F21"]},
+        {"text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.", "cites": ["F23"]}
+      ],
+      "evidence": ["F3", "F2", "F4", "R1", "F21", "F23"]
+    },
+    "KRK-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında ve içindekiler listesinde yumurta geçmiyor; önlem beyanı yalnız süt için.", "cites": ["F3", "F2", "F4"]},
+        {"text": "Ürünün üretim topluluğu ve üretildiği tesisle ilgili kayıtlarda işlenen alerjenler arasında yumurta bulunmadı.", "cites": ["R1", "R3"]},
+        {"text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.", "cites": ["F23"]}
+      ],
+      "evidence": ["F3", "F2", "F4", "R1", "R3", "F23"]
+    },
+    "KRK-001-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Mizan Helal Belgelendirme A.Ş.'nin helal belgesi bu ürünü ve ürünün üretildiği Velnora Selçuklu Atıştırmalık Tesisi'ni kapsıyor.", "cites": ["F22", "C1", "F6"]},
+        {"text": "Belgenin geçerlilik bitişi 28 Şubat 2027 ve kayıtlara göre belge bugün geçerli.", "cites": ["F22", "C2"]},
+        {"text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonucu uygun olarak kaydedilmiş.", "cites": ["F22", "C1"]}
+      ],
+      "evidence": ["F22", "C1", "C2", "F6"]
+    },
+    "KRK-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 64 g karbonhidrat, 6.0 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre ürünün 100 g'ında 64 g karbonhidrat, 6.0 g şeker ve 4.0 g lif var.", "cites": ["F24"]},
+        {"text": "Porsiyon büyüklüğü 30 g olarak kayıtlı.", "cites": ["F24"]},
+        {"text": "İçindekiler listesinde buğday unu ve şeker geçiyor; bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F2", "F23"]}
+      ],
+      "evidence": ["F24", "F2", "F23"]
+    },
+    "KRK-001-A|overview": {
+      "level": "info",
+      "headline": "Gluten ve susam içerir, süt bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Tanelio Susamlı Çubuk 14 Kasım 2026'da Velnora Çıtır ürünler hattında üretilmiş ve etikette gluten ile susam içerdiği yazıyor.", "cites": ["F1", "F18", "F3"]},
+        {"text": "Etikette süt için önlem beyanı var ve üretim topluluğundaki hat temizliklerinin hiçbiri alerjen testiyle doğrulanmamış, bu yüzden süt bulaşma ihtimali var.", "cites": ["F4", "R1"]},
+        {"text": "Helal belgesi 28 Şubat 2027'ye kadar geçerli, 100 g'da 64 g karbonhidrat ve 6.0 g şeker var; bu parti için laboratuvar analizi kayıtlarda bulunmadı.", "cites": ["F22", "F24", "F23"]}
+      ],
+      "evidence": ["F3", "F4", "R1", "F22", "F24", "F23"]
+    }
+  }
+}

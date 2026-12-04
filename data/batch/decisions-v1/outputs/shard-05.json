@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "BIS-004-A|gluten": {
+      "level": "contains",
+      "headline": "Gluten içerir",
+      "sentences": [
+        {"text": "Etikette gluten içerdiği beyan ediliyor ve içindekiler listesinin başında buğday unu var.", "cites": ["F3", "F2"]},
+        {"text": "Tanevra Karatay Öğütme Tesisi'nde işlenen buğday unu partisi bu ürünün üretimine girdi olarak bağlı.", "cites": ["F4", "F8"]},
+        {"text": "Üretim kaydında da alerjen içeren girdiler arasında buğday unu gösteriliyor.", "cites": ["C2"]}
+      ],
+      "evidence": ["F3", "F2", "F8", "C2", "F4"]
+    },
+    "BIS-004-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir",
+      "sentences": [
+        {"text": "Etikette süt içerdiği beyan ediliyor ve içindekiler listesinde süt tozu var.", "cites": ["F3", "F2"]},
+        {"text": "Yelmira Bolu Süt Tozu Kurutma Ünitesi'nde işlenen süt tozu partisi bu ürünün üretimine girdi olarak bağlı.", "cites": ["F16", "F7"]},
+        {"text": "Üretim kaydında da alerjen içeren girdiler arasında süt tozu gösteriliyor.", "cites": ["C1"]}
+      ],
+      "evidence": ["F3", "F2", "F7", "C1", "F16"]
+    },
+    "BIS-004-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette yalnız gluten ve süt beyan ediliyor; fındık için içerik ya da önlem beyanı kayıtlarda bulunmadı.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta 10 Kasım 2026'da üretilen Kakaolu Krem'in alerjen beyanında fındık yok, yalnız eser miktarda fındık içerebileceği uyarısı var.", "cites": ["F20", "C1"]},
+        {"text": "12 Kasım 2026 hat geçiş temizliği protein yüzey testiyle doğrulanmış; tesiste fındık işlense de bu ürünün hattında fındık içeren ürün kaydı bulunmadı.", "cites": ["F21", "R1"]}
+      ],
+      "evidence": ["F3", "F20", "F21", "C1", "R1"]
+    },
+    "BIS-004-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette yalnız gluten ve süt beyan ediliyor; içindekiler listesinde yer fıstığı geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta 10 Kasım 2026'da üretilen Kakaolu Krem'in beyanında yer fıstığı yok ve 12 Kasım 2026 hat temizliği protein yüzey testiyle doğrulanmış.", "cites": ["F20", "F21"]},
+        {"text": "Unun işlendiği tesiste ayrıca başka bir buğday unu partisi ve yulaf ezmesi işleniyor; yer fıstığı kayıtlarda bulunmadı.", "cites": ["F22"]}
+      ],
+      "evidence": ["F3", "F2", "F20", "F21", "F22"]
+    },
+    "BIS-004-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etikette yalnız gluten ve süt beyan ediliyor; içindekiler listesinde yumurta geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta 10 Kasım 2026'da üretilen Kakaolu Krem'in beyanında yumurta yok ve 12 Kasım 2026 hat temizliği protein yüzey testiyle doğrulanmış.", "cites": ["F20", "F21"]},
+        {"text": "Bu parti için laboratuvar analiz raporu da kayıtlarda bulunmadı.", "cites": ["F25"]}
+      ],
+      "evidence": ["F3", "F2", "F20", "F21", "F25"]
+    },
+    "BIS-004-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Ürünü kapsayan helal belgesi bugün geçerli; geçerlilik bitişi 28 Şubat 2027.", "cites": ["F23", "C1"]},
+        {"text": "Belge Lorvena Petibör ürününü ve Gebze Bisküvi ve Çikolata Tesisi'ni kapsıyor; son denetim 15 Eylül 2026'da yapılmış ve sonuç uygun.", "cites": ["C1", "F23"]},
+        {"text": "Kayıtlı kritik kontrol noktası: hayvansal kaynaklı yağ kullanılmıyor.", "cites": ["F24", "C2"]}
+      ],
+      "evidence": ["F23", "C1", "C2", "F24"]
+    },
+    "BIS-004-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 74 g karbonhidrat, 22 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre 100 g'da 74 g karbonhidrat, 22 g şeker ve 2.5 g lif var.", "cites": ["F26"]},
+        {"text": "Porsiyon 30 g olarak kayıtlı.", "cites": ["F26"]},
+        {"text": "İçindekiler listesinde şeker ve glikoz-fruktoz şurubu yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F26", "F2"]
+    },
+    "BIS-004-A|overview": {
+      "level": "info",
+      "headline": "Gluten ve süt içerir; helal belgesi geçerli",
+      "sentences": [
+        {"text": "Etikette gluten ve süt içerdiği beyan ediliyor; 100 g'da 74 g karbonhidrat ve 22 g şeker var.", "cites": ["F3", "F26"]},
+        {"text": "Aynı hatta 10 Kasım 2026'da gluten, süt ve soya içeren Kakaolu Krem üretilmiş; 12 Kasım 2026 hat temizliği protein yüzey testiyle doğrulanmış.", "cites": ["F20", "F21"]},
+        {"text": "Ürünü kapsayan helal belgesi 28 Şubat 2027'ye kadar geçerli; bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F23", "F25"]}
+      ],
+      "evidence": ["F3", "F23", "F20", "F21", "F26", "F25"]
+    }
+  }
+}

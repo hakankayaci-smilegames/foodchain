@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "CPS-003-A|gluten": {
+      "level": "contains",
+      "headline": "Bu ürün gluten içeriyor",
+      "sentences": [
+        {"text": "Ürün etiketindeki alerjen beyanında gluten içerdiği yazıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesindeki acı biber çeşnisinde buğday unu bulunuyor.", "cites": ["F2", "C2"]},
+        {"text": "Bu partiye ait laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "C1", "C2"]
+    },
+    "CPS-003-A|milk": {
+      "level": "possible",
+      "headline": "Süt bulaşma ihtimali var",
+      "sentences": [
+        {"text": "Etikette \"eser miktarda süt içerebilir\" önlem beyanı var; alerjen beyanında ve içindekilerde süt geçmiyor.", "cites": ["F4", "F3", "F2"]},
+        {"text": "Ürünün yapıldığı tesiste süt de işleniyor; alerjen testiyle doğrulanmış hat temizliği kaydı yok ve bir hat geçişinde temizlik kaydı hiç bulunmuyor.", "cites": ["R1", "F10"]},
+        {"text": "Bu nedenle bu ürün için süt bulaşma ihtimali var.", "cites": ["F4", "R1"]}
+      ],
+      "evidence": ["F4", "R1", "C1", "F10"]
+    },
+    "CPS-003-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız gluten, önlem beyanında yalnız süt yer alıyor; fındık ya da sert kabuklu meyve geçmiyor.", "cites": ["F3", "F4"]},
+        {"text": "İçindekiler listesinde ve tesiste işlenen alerjenler arasında fındık kayıtlarda bulunmadı.", "cites": ["F2", "R1"]},
+        {"text": "Bu partiye ait laboratuvar analiz raporu da kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F4", "F2", "R1", "F16"]
+    },
+    "CPS-003-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız gluten, önlem beyanında yalnız süt yer alıyor; yer fıstığı geçmiyor.", "cites": ["F3", "F4"]},
+        {"text": "İçindekiler listesinde ve tesiste işlenen alerjenler arasında yer fıstığı kayıtlarda bulunmadı.", "cites": ["F2", "R1"]},
+        {"text": "Bu partiye ait laboratuvar analiz raporu da kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F4", "F2", "R1", "F16"]
+    },
+    "CPS-003-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız gluten, önlem beyanında yalnız süt yer alıyor; yumurta geçmiyor.", "cites": ["F3", "F4"]},
+        {"text": "İçindekiler listesinde ve tesiste işlenen alerjenler arasında yumurta kayıtlarda bulunmadı.", "cites": ["F2", "R1"]},
+        {"text": "Bu partiye ait laboratuvar analiz raporu da kayıtlarda bulunmadı.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F4", "F2", "R1", "F16"]
+    },
+    "CPS-003-A|halal": {
+      "level": "unverified",
+      "headline": "Helal belgesi doğrulanamadı",
+      "sentences": [
+        {"text": "Bu ürün için kayıtlı bir helal belgesi kayıtlarda bulunmadı.", "cites": ["F15"]},
+        {"text": "Tesisin topluluk raporundaki sertifika notlarında da bu ürün için helal belgesi olmadığı yazıyor.", "cites": ["R1"]},
+        {"text": "Bu yüzden ürünün helal durumu doğrulanamadı.", "cites": ["F15", "R1"]}
+      ],
+      "evidence": ["F15", "R1"]
+    },
+    "CPS-003-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 52 g karbonhidrat, 2.2 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre ürünün 100 g'ında 52 g karbonhidrat, 2.2 g şeker ve 4.4 g lif var.", "cites": ["F17"]},
+        {"text": "Kayıtlı porsiyon miktarı 30 g.", "cites": ["F17"]},
+        {"text": "İçindekiler listesindeki acı biber çeşnisinde şeker de yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F17", "F2"]
+    },
+    "CPS-003-A|overview": {
+      "level": "info",
+      "headline": "Gluten içerir, süt uyarısı var, helal belgesi yok",
+      "sentences": [
+        {"text": "Acı biber çeşnili patates cipsi 19 Kasım 2026'da Niğde'deki cips tesisinde üretilmiş ve 22 Kasım 2026'da mağazaya sevk edilmiş.", "cites": ["F1", "F5", "F10", "F13", "F14"]},
+        {"text": "Etikette gluten içerdiği ve eser miktarda süt içerebileceği yazıyor; tesiste gluten ve süt işleniyor.", "cites": ["F3", "F4", "R1"]},
+        {"text": "Bu ürün için helal belgesi ve bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F15", "F16"]}
+      ],
+      "evidence": ["F3", "F4", "R1", "F15", "F16", "F1"]
+    }
+  }
+}

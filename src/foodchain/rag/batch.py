@@ -256,8 +256,13 @@ def import_decisions(run: str) -> dict:
             "level": level, "headline": (raw.get("headline") or "").strip() if isinstance(raw, dict) else "",
             "sentences": [{"text": s.text, "cites": s.cites} for s in (result.sentences if result else [])],
             "evidence": evidence,
-            "facts": {f.id: f.text for f in packet.facts},
-            "fact_meta": {f.id: {"kind": f.kind, "source_id": f.source_id, "node_ids": f.node_ids} for f in packet.facts},
+            "facts": {f.id: f.text for f in packet.facts} | {u.id: u.text for u in packet.units}
+                     | {r["id"]: r["summary"] for r in packet.reports},
+            "fact_meta": {f.id: {"kind": f.kind, "source_id": f.source_id, "node_ids": f.node_ids} for f in packet.facts}
+                         | {u.id: {"kind": "document", "source_id": u.document_id, "node_ids": [], "title": u.title}
+                            for u in packet.units}
+                         | {r["id"]: {"kind": "community", "source_id": None, "node_ids": [], "title": r["title"]}
+                            for r in packet.reports},
             "audit": {"rule_level": job.meta["rule_level"], "agree": agree},
             "hops": packet.graph_hops,
         }

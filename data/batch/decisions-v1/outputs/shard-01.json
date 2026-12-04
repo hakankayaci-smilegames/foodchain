@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "AYR-001-A|gluten": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda gluten bulgusu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesi yoğurt, su ve tuzdan oluşuyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta önceki üretim süt içeren Yelmira Tam Yağlı Süt'tü ve araya yapılan temizlik protein yüzey testiyle doğrulandı.", "cites": ["F11", "F12"]},
+        {"text": "Tesiste işlenen alerjen olarak yalnız süt kayıtlı; gluten ile bir hammadde, hat ya da tesis bağlantısı kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F11", "F12"]
+    },
+    "AYR-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir: etiket ve içindekilerde var",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanına göre ürün süt içerir.", "cites": ["F3", "C6"]},
+        {"text": "İçindekiler listesinde pastörize inek sütünden yapılan yoğurt yer alıyor.", "cites": ["F2"]},
+        {"text": "Graf, üretimde kullanılan hammaddenin bir çiğ inek sütü partisi olduğunu ve bunun alerjen içeren girdi olarak kayıtlı olduğunu gösteriyor.", "cites": ["F5", "C6"]}
+      ],
+      "evidence": ["F3", "F2", "F5", "C6"]
+    },
+    "AYR-001-A|nuts": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda fındık/sert kabuklu bulgusu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesi yoğurt, su ve tuzdan oluşuyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta önceki üretim süt içeren Yelmira Tam Yağlı Süt'tü ve araya yapılan temizlik protein yüzey testiyle doğrulandı.", "cites": ["F11", "F12"]},
+        {"text": "Tesiste işlenen alerjen olarak yalnız süt kayıtlı; fındık ya da sert kabuklu meyveyle bir bağlantı kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F11", "F12"]
+    },
+    "AYR-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda yer fıstığı bulgusu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesi yoğurt, su ve tuzdan oluşuyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta önceki üretim süt içeren Yelmira Tam Yağlı Süt'tü ve araya yapılan temizlik protein yüzey testiyle doğrulandı.", "cites": ["F11", "F12"]},
+        {"text": "Tesiste işlenen alerjen olarak yalnız süt kayıtlı; yer fıstığıyla bir bağlantı kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F11", "F12"]
+    },
+    "AYR-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Kayıtlarda yumurta bulgusu yok",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında yalnız süt yer alıyor; içindekiler listesi yoğurt, su ve tuzdan oluşuyor.", "cites": ["F3", "F2"]},
+        {"text": "Aynı hatta önceki üretim süt içeren Yelmira Tam Yağlı Süt'tü ve araya yapılan temizlik protein yüzey testiyle doğrulandı.", "cites": ["F11", "F12"]},
+        {"text": "Tesiste işlenen alerjen olarak yalnız süt kayıtlı; yumurtayla bir bağlantı kayıtlarda bulunmadı.", "cites": ["R1"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F11", "F12"]
+    },
+    "AYR-001-A|halal": {
+      "level": "certified",
+      "headline": "Geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Ürün, Mizan Helal Belgelendirme A.Ş. tarafından verilen ve Yelmira Ayran'ı kapsayan ürün bazlı bir helal belgesine sahip.", "cites": ["F13", "C1"]},
+        {"text": "Belgenin geçerlilik bitişi 28 Şubat 2027 ve bugünkü durumu geçerli olarak kayıtlı.", "cites": ["F13", "C2"]},
+        {"text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonucu uygun bulunmuş.", "cites": ["F13", "C2"]}
+      ],
+      "evidence": ["F13", "C1", "C2"]
+    },
+    "AYR-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 2.5 g karbonhidrat, 2.5 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre 100 g'da 2.5 g karbonhidrat ve 2.5 g şeker var; lif 0.0 g.", "cites": ["F15"]},
+        {"text": "Porsiyon 300 g olarak kayıtlı; içindekiler listesi yoğurt, su ve tuzdan oluşuyor.", "cites": ["F15", "F2"]},
+        {"text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F14"]}
+      ],
+      "evidence": ["F15", "F2", "F14"]
+    },
+    "AYR-001-A|overview": {
+      "level": "info",
+      "headline": "Ayran: süt beyanlı, helal belgesi geçerli",
+      "sentences": [
+        {"text": "Ürün Yelmira · Bolu Süt İşleme Tesisi'nde üretildi (üretim 28 Kasım 2026) ve 1 Aralık 2026 tarihli sevkiyatla Rafelya · Selçuklu mağazasına teslim edildi.", "cites": ["F1", "F4", "F9", "F10"]},
+        {"text": "Etiket süt beyan ediyor; aynı hatta önce süt içeren bir ürün üretilmiş ve araya yapılan temizlik protein yüzey testiyle doğrulanmış.", "cites": ["F3", "F11", "F12"]},
+        {"text": "Ürünü kapsayan helal belgesi geçerli (bitiş 28 Şubat 2027); bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F13", "F14"]}
+      ],
+      "evidence": ["F3", "F13", "F12", "F11", "F1", "F9"]
+    }
+  }
+}

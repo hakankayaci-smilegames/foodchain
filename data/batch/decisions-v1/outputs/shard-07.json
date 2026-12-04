@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "CIK-001-A|gluten": {
+      "level": "possible",
+      "headline": "Gluten bulaşma ihtimali var",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve alerjen beyanında gluten geçmiyor, ancak etikette eser miktarda gluten içerebileceği uyarısı var.", "cites": ["F2", "F3", "F4"]},
+        {"text": "Aynı hatta 5 Kasım 2026 tarihinde gluten içeren Nobira Fındıklı Gofret üretilmiş; ardından yapılan temizlik yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş.", "cites": ["F19", "F20", "C4"]},
+        {"text": "Bu nedenle bu çikolatada gluten bulaşma ihtimali bulunuyor.", "cites": ["F19", "F20", "F4"]}
+      ],
+      "evidence": ["F19", "F20", "F4", "C4", "R1"]
+    },
+    "CIK-001-A|milk": {
+      "level": "contains",
+      "headline": "Bu ürün süt içerir",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanında süt yer alıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde süt tozu (%18) ve peynir altı suyu tozu bulunuyor.", "cites": ["F2"]},
+        {"text": "Üretim kaydına göre bu partide süt tozu hammaddesi kullanılmış.", "cites": ["F8", "C6"]}
+      ],
+      "evidence": ["F3", "F2", "F8", "C6", "C1"]
+    },
+    "CIK-001-A|nuts": {
+      "level": "possible",
+      "headline": "Fındık bulaşma ihtimali var",
+      "sentences": [
+        {"text": "İçindekiler listesinde fındık geçmiyor, ancak etikette eser miktarda fındık içerebileceği uyarısı var.", "cites": ["F2", "F4"]},
+        {"text": "Aynı hatta 5 Kasım 2026 tarihinde fındık içeren Nobira Fındıklı Gofret üretilmiş; ardından yapılan temizlik yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş.", "cites": ["F19", "F20", "C5"]},
+        {"text": "Bu nedenle bu çikolatada fındık bulaşma ihtimali bulunuyor.", "cites": ["F19", "F20", "F4"]}
+      ],
+      "evidence": ["F19", "F20", "F4", "C5", "C4"]
+    },
+    "CIK-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde, alerjen beyanında ve önlem beyanında yer fıstığı geçmiyor.", "cites": ["F2", "F3", "F4"]},
+        {"text": "5 Kasım 2026 tarihinde aynı hatta üretilen gofretin alerjenleri ve tesiste işlenen alerjenler arasında da yer fıstığı kayıtlı değil.", "cites": ["F19", "R1"]},
+        {"text": "Bu sonuç yalnız kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F23"]}
+      ],
+      "evidence": ["F3", "F4", "F19", "R1", "F23"]
+    },
+    "CIK-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde, alerjen beyanında ve önlem beyanında yumurta geçmiyor.", "cites": ["F2", "F3", "F4"]},
+        {"text": "5 Kasım 2026 tarihinde aynı hatta üretilen gofretin alerjenleri ve tesiste işlenen alerjenler arasında da yumurta kayıtlı değil.", "cites": ["F19", "R1"]},
+        {"text": "Bu sonuç yalnız kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F23"]}
+      ],
+      "evidence": ["F3", "F2", "F4", "F19", "R1", "F23"]
+    },
+    "CIK-001-A|halal": {
+      "level": "unverified",
+      "headline": "Helal belgesi ürünü kapsamıyor",
+      "sentences": [
+        {"text": "Üretim tesisinin geçerliliği 28 Şubat 2027'de bitecek bir helal belgesi var, ancak belge yalnız tesisi kapsıyor.", "cites": ["F21", "C2"]},
+        {"text": "Belgenin ürün listesinde Nobira Sütlü Tablet yer almıyor; ürün belge kapsamı dışında.", "cites": ["F22", "C1"]},
+        {"text": "Bu nedenle ürünün helal durumu kayıtlarla doğrulanamadı.", "cites": ["F21", "F22"]}
+      ],
+      "evidence": ["F21", "F22", "C1", "C2", "R1"]
+    },
+    "CIK-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 57 g karbonhidrat, 55 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre bu çikolatanın 100 g'ında 57 g karbonhidrat, 55 g şeker ve 1.8 g lif var.", "cites": ["F24"]},
+        {"text": "Porsiyon büyüklüğü 25 g olarak kayıtlı.", "cites": ["F24"]},
+        {"text": "İçindekiler listesi şekerle başlıyor ve üretimde şeker hammaddesi kullanılmış.", "cites": ["F2", "F7"]}
+      ],
+      "evidence": ["F24", "F2", "F7"]
+    },
+    "CIK-001-A|overview": {
+      "level": "info",
+      "headline": "Süt ve soya içerir; fındık, gluten bulaşma ihtimali",
+      "sentences": [
+        {"text": "Etiket süt ve soya içerdiğini, önlem beyanı ise eser miktarda fındık ve gluten içerebileceğini söylüyor.", "cites": ["F3", "F4"]},
+        {"text": "Aynı hatta 5 Kasım 2026 tarihinde gluten, süt, fındık ve soya içeren bir gofret üretilmiş; aradaki temizlik yalnız gözle kontrol edilmiş, alerjen kalıntısı test edilmemiş.", "cites": ["F19", "F20", "C2"]},
+        {"text": "Tesisin helal belgesi bu ürünü kapsamıyor; ürünün 100 g'ında 57 g karbonhidrat ve 55 g şeker var.", "cites": ["F21", "F22", "F24"]}
+      ],
+      "evidence": ["F19", "F20", "F3", "F4", "F21", "F24"]
+    }
+  }
+}

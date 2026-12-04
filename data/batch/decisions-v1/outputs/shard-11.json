@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "GOF-001-A|gluten": {
+      "level": "contains",
+      "headline": "Gluten içeriyor",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında gluten yer alıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde buğday unu geçiyor.", "cites": ["F2"]},
+        {"text": "Üretime bir buğday unu partisi girdi olarak bağlanmış ve üretim kaydı bunu alerjen içeren girdi olarak gösteriyor.", "cites": ["F10", "C5"]}
+      ],
+      "evidence": ["F3", "F2", "F10", "C5", "C1"]
+    },
+    "GOF-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içeriyor",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında süt yer alıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde süt tozu ve peynir altı suyu tozu geçiyor.", "cites": ["F2"]},
+        {"text": "Üretime bir süt tozu partisi girdi olarak bağlanmış ve bu parti Bolu'daki süt tozu kurutma ünitesinde işlenmiş.", "cites": ["F9", "F21", "C4"]}
+      ],
+      "evidence": ["F3", "F2", "F9", "C4", "F21"]
+    },
+    "GOF-001-A|nuts": {
+      "level": "contains",
+      "headline": "Fındık içeriyor",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında fındık yer alıyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinde fındık (%12) olarak geçiyor.", "cites": ["F2"]},
+        {"text": "Üretime bir fındık partisi girdi olarak bağlanmış ve bu parti Giresun'daki kırma ve kavurma tesisinde işlenmiş.", "cites": ["F6", "F22", "C4"]}
+      ],
+      "evidence": ["F3", "F2", "F6", "C4", "F22"]
+    },
+    "GOF-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında ve içindekiler listesinde yer fıstığı geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjenler fındık, gluten, soya ve süt olarak kayıtlı; yer fıstığı bu kayıtlarda bulunmadı.", "cites": ["R1", "F17"]},
+        {"text": "Fındığın işlendiği tedarikçi tesiste kayıtlı hammadde yalnız fındık; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["R3", "F22"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "R3", "F17"]
+    },
+    "GOF-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanında ve içindekiler listesinde yumurta geçmiyor.", "cites": ["F3", "F2"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjenler fındık, gluten, soya ve süt olarak kayıtlı; yumurta bu kayıtlarda bulunmadı.", "cites": ["R1", "F17"]},
+        {"text": "Üretim kaydındaki alerjenli girdiler buğday unu, fındık ve süt tozu; bu sonuç yalnız kayıtlarda bulgu olmadığını gösterir.", "cites": ["C4"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "C4", "F17"]
+    },
+    "GOF-001-A|halal": {
+      "level": "certified",
+      "headline": "Helal belgesi geçerli",
+      "sentences": [
+        {"text": "Mizan Helal Belgelendirme A.Ş. tarafından düzenlenen belge ürünü kapsıyor ve geçerlilik bitişi 28 Şubat 2027.", "cites": ["F27", "C1"]},
+        {"text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonucu uygun olarak kayıtlı.", "cites": ["F27", "C1"]},
+        {"text": "Kayıtlı kontrol noktalarına göre peynir altı suyu tozu helal belgeli tedarikçiden geliyor, emülgatör ise bitkisel kaynaklı.", "cites": ["F28", "F29", "C2"]}
+      ],
+      "evidence": ["F27", "C1", "C2", "F28", "F29"]
+    },
+    "GOF-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 60 g karbonhidrat, 40 g şeker",
+      "sentences": [
+        {"text": "Kayda göre ürünün 100 g'ında 60 g karbonhidrat, 40 g şeker ve 2.6 g lif var.", "cites": ["F31"]},
+        {"text": "Porsiyon 36 g olarak kayıtlı; paket gramajı da 36 g.", "cites": ["F31", "C3"]},
+        {"text": "İçindekiler listesi şekerle başlıyor ve listede buğday unu da yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F31", "F2", "C3"]
+    },
+    "GOF-001-A|overview": {
+      "level": "info",
+      "headline": "Nobira Fındıklı Gofret kayıt özeti",
+      "sentences": [
+        {"text": "Ürün 5 Kasım 2026'da Lorvena Gebze tesisinin gofret ve çikolata hattında üretilmiş, 8 Kasım 2026'da Rafelya Selçuklu mağazasına sevk edilmiş.", "cites": ["F1", "F17", "F24", "F25"]},
+        {"text": "Etiket gluten, süt, fındık ve soya içerdiğini beyan ediyor; 100 g'da 60 g karbonhidrat ve 40 g şeker var.", "cites": ["F3", "F31"]},
+        {"text": "Ürünü kapsayan helal belgesinin geçerlilik bitişi 28 Şubat 2027; laboratuvarda aflatoksin B1 0.6 µg/kg ölçülmüş.", "cites": ["F27", "F30"]}
+      ],
+      "evidence": ["F3", "F27", "F31", "F30", "F17", "F1"]
+    }
+  }
+}

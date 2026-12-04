@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "PNR-001-A|gluten": {
+      "level": "no_finding",
+      "headline": "Gluten için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve etiket alerjen beyanında gluten kaynağı kayıtlarda bulunmadı; etiket yalnız süt beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjen olarak yalnız süt kayıtlı; kayıtlı 2 hat geçiş temizliğinin 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F10"]},
+        {"text": "Bu sonuç yalnız mevcut kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu yok.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F10", "F16"]
+    },
+    "PNR-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir: etiket ve içindekiler beyanı var",
+      "sentences": [
+        {"text": "Etiketin alerjen beyanı ürünün süt içerdiğini bildiriyor.", "cites": ["F3", "C4"]},
+        {"text": "İçindekiler listesinde pastörize inek sütü geçiyor.", "cites": ["F2", "C1"]},
+        {"text": "Üretim kaydına göre üretimde çiğ inek sütü partisi kullanılmış ve bu girdi alerjen içeren girdi olarak kayıtlı.", "cites": ["F5", "C1"]}
+      ],
+      "evidence": ["F3", "F2", "F5", "C1", "C4"]
+    },
+    "PNR-001-A|nuts": {
+      "level": "no_finding",
+      "headline": "Fındık/sert kabuklu için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve etiket alerjen beyanında fındık ya da sert kabuklu meyve kayıtlarda bulunmadı; etiket yalnız süt beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjen olarak yalnız süt kayıtlı; kayıtlı 2 hat geçiş temizliğinin 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F10"]},
+        {"text": "Bu sonuç yalnız mevcut kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu yok.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F10", "F16"]
+    },
+    "PNR-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve etiket alerjen beyanında yer fıstığı kayıtlarda bulunmadı; etikette önlem beyanı da kayıtlı değil.", "cites": ["F2", "F3", "C4"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjen olarak yalnız süt kayıtlı; kayıtlı 2 hat geçiş temizliğinin 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F10"]},
+        {"text": "Bu sonuç yalnız mevcut kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu yok.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "C4", "R1", "F16"]
+    },
+    "PNR-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve etiket alerjen beyanında yumurta kayıtlarda bulunmadı; etiket yalnız süt beyan ediyor.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjen olarak yalnız süt kayıtlı; kayıtlı 2 hat geçiş temizliğinin 2'si de alerjen testiyle doğrulanmış.", "cites": ["R1", "F10"]},
+        {"text": "Bu sonuç yalnız mevcut kayıtlara dayanıyor; bu parti için laboratuvar analiz raporu yok.", "cites": ["F16"]}
+      ],
+      "evidence": ["F3", "F2", "R1", "F10", "F16"]
+    },
+    "PNR-001-A|halal": {
+      "level": "unverified",
+      "headline": "Helal doğrulanamadı: belgenin süresi dolmuş",
+      "sentences": [
+        {"text": "Ürünü kapsayan bir helal belgesi kayıtlı, ancak geçerlilik bitişi 31 Ekim 2026 ve kayıtlara göre süresi dolmuş.", "cites": ["F14", "C1", "C2"]},
+        {"text": "Belgenin son denetimi 20 Ekim 2025 tarihinde yapılmış ve sonucu uygun, fakat bugün geçerli bir helal belgesi kayıtlarda bulunmadı.", "cites": ["F14", "C1"]},
+        {"text": "Kayıtlı kontrol noktasına göre peynir mayası mikrobiyal kaynaklı; hayvansal şirden mayası kullanılmıyor.", "cites": ["F15", "C2"]}
+      ],
+      "evidence": ["F14", "C1", "C2", "F15"]
+    },
+    "PNR-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 1.5 g karbonhidrat ve 1.5 g şeker",
+      "sentences": [
+        {"text": "Besin değeri kaydına göre ürünün 100 g'ında 1.5 g karbonhidrat ve 1.5 g şeker var.", "cites": ["F17"]},
+        {"text": "Lif değeri 100 g'da 0.0 g, porsiyon büyüklüğü ise 30 g olarak kayıtlı.", "cites": ["F17"]},
+        {"text": "İçindekiler listesinde pastörize inek sütü, tuz, peynir mayası, peynir kültürü ve kalsiyum klorür yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F17", "F2"]
+    },
+    "PNR-001-A|overview": {
+      "level": "info",
+      "headline": "Beyaz peynir: süt içerir, helal belgesi süresi dolmuş",
+      "sentences": [
+        {"text": "Tam yağlı inek beyaz peyniri, 15 Kasım 2026 tarihinde Bolu'daki süt işleme tesisinin yoğurt ve peynir hattında üretilmiş ve etiketinde süt içerir beyanı var.", "cites": ["F1", "F10", "F3"]},
+        {"text": "Ürünü kapsayan helal belgesinin geçerlilik bitişi 31 Ekim 2026 olduğu için süresi dolmuş; bu parti için laboratuvar analiz raporu yok.", "cites": ["F14", "F16"]},
+        {"text": "Peynir mayası partisinin tarla/üretici kaynağı kayıtlı değil; parti +2 / +6 °C soğuk zincirle Rafelya Selçuklu mağazasına teslim edilmiş.", "cites": ["F11", "F13", "C2"]}
+      ],
+      "evidence": ["F3", "F14", "F16", "F11", "F10", "R1"]
+    }
+  }
+}

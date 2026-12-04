@@ -1,0 +1,85 @@
+{
+  "producer": "claude-code/claude-opus-5-5",
+  "answers": {
+    "KRM-001-A|gluten": {
+      "level": "contains",
+      "headline": "Gluten içerir (buğday unu)",
+      "sentences": [
+        {"text": "Etikette ürünün gluten içerdiği beyan ediliyor.", "cites": ["F3", "C1"]},
+        {"text": "İçindekiler listesinin ilk maddesi buğday unu.", "cites": ["F2"]},
+        {"text": "Graf kayıtlarına göre üretime giren buğday unu partisi Tanevra Karatay Öğütme Tesisi'nde işlenmiş ve üretim kaydında alerjen içeren girdi olarak geçiyor.", "cites": ["F10", "F5", "C2"]}
+      ],
+      "evidence": ["F3", "F2", "F10", "C2", "F5"]
+    },
+    "KRM-001-A|milk": {
+      "level": "contains",
+      "headline": "Süt içerir (süt tozu)",
+      "sentences": [
+        {"text": "Etikette ürünün süt içerdiği beyan ediliyor.", "cites": ["F3", "C4"]},
+        {"text": "İçindekiler listesinde süt tozu yer alıyor.", "cites": ["F2"]},
+        {"text": "Graf kayıtlarına göre üretime giren süt tozu partisi Yelmira Bolu Süt Tozu Kurutma Ünitesi'nde işlenmiş ve üretim kaydında alerjen içeren girdi olarak geçiyor.", "cites": ["F9", "F20", "C3"]}
+      ],
+      "evidence": ["F3", "F2", "F9", "C3", "F20"]
+    },
+    "KRM-001-A|nuts": {
+      "level": "possible",
+      "headline": "Fındık bulaşma ihtimali var",
+      "sentences": [
+        {"text": "İçindekiler listesinde fındık geçmiyor, ancak etikette eser miktarda fındık içerebileceği yazıyor.", "cites": ["F2", "F4", "C1"]},
+        {"text": "Bu önlem beyanı nedeniyle fındık için bulaşma ihtimali var.", "cites": ["F4"]},
+        {"text": "Graf, ürünün üretildiği tesiste Nobira Fındıklı Gofret de üretildiğini ve 2 hat geçiş temizliği kaydından yalnız 1 tanesinin alerjen testiyle doğrulandığını gösteriyor.", "cites": ["R1", "F6", "F16"]}
+      ],
+      "evidence": ["F4", "R1", "C1", "F2", "F16"]
+    },
+    "KRM-001-A|peanut": {
+      "level": "no_finding",
+      "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "Etiketteki alerjen beyanı gluten, süt ve soya; önlem beyanı yalnız fındık için ve yer fıstığı kayıtlarda bulunmadı.", "cites": ["F3", "F4", "F2"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjenler fındık, gluten, soya ve süt olarak kayıtlı; yer fıstığı bu listede yok.", "cites": ["R1"]},
+        {"text": "Bu parti için laboratuvar analiz raporu yok; bu sonuç ürünün yer fıstığı içermediği anlamına gelmez.", "cites": ["F28"]}
+      ],
+      "evidence": ["F3", "F4", "R1", "F2", "F28"]
+    },
+    "KRM-001-A|egg": {
+      "level": "no_finding",
+      "headline": "Yumurta için kayıtlarda bulgu yok",
+      "sentences": [
+        {"text": "İçindekiler listesinde ve etiketteki alerjen beyanında yumurta kayıtlarda bulunmadı; beyan gluten, süt ve soya için.", "cites": ["F2", "F3"]},
+        {"text": "Ürünün üretildiği tesiste işlenen alerjenler fındık, gluten, soya ve süt olarak kayıtlı; yumurta bu listede yok.", "cites": ["R1"]},
+        {"text": "Bu parti için laboratuvar analiz raporu yok; bu sonuç ürünün yumurta içermediği anlamına gelmez.", "cites": ["F28"]}
+      ],
+      "evidence": ["F2", "F3", "R1", "F4", "F28"]
+    },
+    "KRM-001-A|halal": {
+      "level": "certified",
+      "headline": "Ürünü kapsayan geçerli helal belgesi var",
+      "sentences": [
+        {"text": "Mizan Helal Belgelendirme A.Ş.'nin belgesi doğrudan bu ürünü kapsıyor ve geçerlilik bitişi 28 Şubat 2027.", "cites": ["F25", "C2"]},
+        {"text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonuç uygun bulunmuş.", "cites": ["F25", "C1"]},
+        {"text": "Belgede emülgatör soya lesitininin bitkisel kaynaklı olduğu ve aroma vericide alkol bazlı taşıyıcı kullanılmadığı kayıtlı.", "cites": ["F26", "F27", "C3"]}
+      ],
+      "evidence": ["F25", "C2", "C1", "F26", "F27"]
+    },
+    "KRM-001-A|diabetes": {
+      "level": "info",
+      "headline": "100 g'da 68 g karbonhidrat, 34 g şeker",
+      "sentences": [
+        {"text": "Kayıtlara göre ürünün 100 g'ında 68 g karbonhidrat ve 34 g şeker var.", "cites": ["F29"]},
+        {"text": "Lif miktarı 100 g'da 3.0 g, porsiyon büyüklüğü 25 g olarak kayıtlı.", "cites": ["F29"]},
+        {"text": "İçindekiler listesinde şeker ve glikoz şurubu yer alıyor.", "cites": ["F2"]}
+      ],
+      "evidence": ["F29", "F2", "F8"]
+    },
+    "KRM-001-A|overview": {
+      "level": "info",
+      "headline": "Gluten, süt, soya içerir; helal belgesi geçerli",
+      "sentences": [
+        {"text": "Ürün 10 Kasım 2026 tarihinde Lorvena Gebze Bisküvi ve Çikolata Tesisi'nin bisküvi hattında üretilmiş ve 13 Kasım 2026 tarihli sevkiyatla Rafelya Selçuklu mağazasına teslim edilmiş.", "cites": ["F1", "F16", "F22", "F23"]},
+        {"text": "Etikette gluten, süt ve soya içerdiği beyan ediliyor; ayrıca eser miktarda fındık içerebileceği yazıyor.", "cites": ["F3", "F4"]},
+        {"text": "Ürünü kapsayan helal belgesi geçerli, ancak bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.", "cites": ["F25", "F28"]}
+      ],
+      "evidence": ["F3", "F4", "F25", "F28", "F1", "F22"]
+    }
+  }
+}

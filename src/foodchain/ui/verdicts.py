@@ -10,7 +10,7 @@ from PyQt6.QtWidgets import QGridLayout, QHBoxLayout, QPushButton, QSizePolicy, 
 
 from foodchain.analysis import PROFILES
 from foodchain.ui import theme as t
-from foodchain.ui.data import ALLERGEN_TEXT, QUESTIONS, tr_date
+from foodchain.ui.data import ALLERGEN_TEXT, QUESTIONS, llm_evidence, tr_date
 from foodchain.ui.layout import paginate
 from foodchain.ui.lineage import LineageView
 from foodchain.ui.screens import TONE, page, pager
@@ -291,8 +291,9 @@ def verdict_screen(w: "KioskWindow", profile: str, text_page: int = 0, ev_page: 
     left_w.setFixedWidth(th.px(330))
     level_text, fg, bg = LEVEL_STYLE[verdict.level]
     left.addWidget(chip(th, level_text, fg, bg, size=th.caption))
-    left.addWidget(label(th, verdict.headline, th.px(24), color=fg if verdict.level != "no_finding" else t.INK, bold=True))
     llm = w.llm_answer(profile)
+    headline = (llm or {}).get("headline") or verdict.headline
+    left.addWidget(label(th, headline, th.px(24), color=fg if verdict.level != "no_finding" else t.INK, bold=True))
     body_text = " ".join(s["text"] for s in llm["sentences"]) if llm else verdict.text
     pages = paginate(body_text, 330)
     text_page = max(0, min(text_page, len(pages) - 1))
@@ -300,7 +301,7 @@ def verdict_screen(w: "KioskWindow", profile: str, text_page: int = 0, ev_page: 
     text.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
     left.addWidget(text, 1)
     left.addWidget(pager(th, len(pages), text_page, lambda i: w.show_verdict(profile, i, ev_page, push=False), compact=True))
-    origin = ("Yapay zekâ graf kayıtlarından açıkladı; her cümle bir kayda dayanıyor" if llm
+    origin = ("GraphRAG değerlendirmesi · kayıtlardan yapay zekâ ile çıkarıldı; kural motoruyla denetlendi" if llm
               else "Kayıtlardan otomatik değerlendirme")
     left.addWidget(label(th, origin + " · Kişisel tıbbi tavsiye değildir.", th.caption, color=t.MUTED))
     row.addWidget(left_w)
@@ -315,10 +316,11 @@ def verdict_screen(w: "KioskWindow", profile: str, text_page: int = 0, ev_page: 
         jb.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
         head.addWidget(jb)
     right.addLayout(head)
+    evidence = (llm_evidence(llm) if llm and llm.get("fact_meta") else []) or verdict.evidence
     per_page = 5
-    ev_pages = max(1, (len(verdict.evidence) + per_page - 1) // per_page)
+    ev_pages = max(1, (len(evidence) + per_page - 1) // per_page)
     ev_page = max(0, min(ev_page, ev_pages - 1))
-    for item in verdict.evidence[ev_page * per_page:(ev_page + 1) * per_page]:
+    for item in evidence[ev_page * per_page:(ev_page + 1) * per_page]:
         opener = (lambda e=item.evidence_id: w.show_document(e)) if item.evidence_id else None
         right.addWidget(_evidence_row(th, item, opener))
     right.addStretch()
