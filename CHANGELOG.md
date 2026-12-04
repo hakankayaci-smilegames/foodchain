@@ -4,7 +4,7 @@
 
 - `foodchain.rag.batch`: sağlayıcıdan bağımsız toplu iş (export → shard / `--provider` → import); karar, belge ve değerlendirme türleri.
 - Kararlar (`decisions-v1`): 128 karar, Claude Opus 5.5 alt ajanları; 128/128 seviye kural motoruyla aynı, 1 karar bir kez yeniden üretildi. Kiosk profil kartı GraphRAG kararını ve kanıtlarını gösteriyor; geçersiz/eskimişse kural kartına dönüyor.
-- Belgeler (`docs-v1`): 83 belge iskeleti (`foodchain.docgen.skeleton`, kuruluş başına antet), içerik denetimi (iskelette olmayan sayı/kod reddi), `data/shelf-documents.json`; PDF + kiosk PNG bantları (`python -m foodchain.docgen.pdf`, `data/docs/` depoya girmez).
+- Belgeler (`docs-v1`): 83 belge iskeleti (`foodchain.docgen.skeleton`, kuruluş başına antet), içerik denetimi (iskelette olmayan sayı/kod reddi), `data/shelf-documents.json`; PDF + kiosk PNG bantları (`python -m foodchain.docgen.pdf` → `data/docs/`, depoda).
 - Yıldız graf (`foodchain.ui.star`): referans görseldeki 3×3 düzen, renk göstergesi; "Grafta göster" ile profilin kanıtları yanıyor.
 - A/B/C (`eval-v1`): seviye doğruluğu 13/16, 13/16, **15/16**; aynı hat soruları 1/4, 1/4, **4/4** (docs/11).
 - Sabit gösterim tarihi (`clock.today()`, `FOODCHAIN_TODAY`); doğrulayıcı düzeltmesi; Gemini sağlayıcısı.

@@ -8,7 +8,7 @@ Güncelleme: **4 Aralık 2026** (önce §0'ı okuyun; §1–8 3 Aralık devridir
 
 **Pi'ye kopyalama (bu turda yapılamadı — Pi bu ağdan erişilemedi).** Bu bilgisayar Pi ile aynı ağdayken:
 ```bash
-uv run python -m foodchain.docgen.pdf     # data/docs/ yoksa (PDF + PNG, depoya girmez)
+uv run python -m foodchain.docgen.pdf     # yalnız belge içeriği değiştiyse (PDF + PNG depoda)
 rsync -az --delete src tests li@192.168.0.195:foodchain/
 rsync -az data/shelf.json data/shelf-documents.json data/answers li@192.168.0.195:foodchain/data/
 rsync -az --delete --exclude '*.pdf' data/docs li@192.168.0.195:foodchain/data/
