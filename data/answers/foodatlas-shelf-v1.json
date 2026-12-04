@@ -5,9 +5,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -232,9 +236,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -458,9 +466,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -685,9 +697,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -912,9 +928,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -1139,9 +1159,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -1365,9 +1389,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -1595,9 +1623,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:31+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -1833,9 +1865,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -2119,9 +2155,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -2405,9 +2445,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -2694,9 +2738,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -2982,9 +3030,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -3270,9 +3322,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -3556,9 +3612,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -3843,9 +3903,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -4138,9 +4202,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -4424,9 +4492,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -4712,9 +4784,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -4998,9 +5074,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -5286,9 +5366,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -5574,9 +5658,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -5862,9 +5950,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -6149,9 +6241,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -6443,9 +6539,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -6685,9 +6785,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -6927,9 +7031,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -7169,9 +7277,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -7410,9 +7522,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -7651,9 +7767,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -7890,9 +8010,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -8131,9 +8255,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -8382,9 +8510,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -8721,9 +8853,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -9060,9 +9196,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -9400,9 +9540,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -9739,9 +9883,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -10078,9 +10226,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -10417,9 +10569,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -10757,9 +10913,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -11104,9 +11264,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -11464,9 +11628,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -11825,9 +11993,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -12189,9 +12361,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -12555,9 +12731,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -12921,9 +13101,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -13284,9 +13468,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -13647,9 +13835,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -14020,9 +14212,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -14333,9 +14529,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -14642,9 +14842,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -14954,9 +15158,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -15264,9 +15472,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -15575,9 +15787,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -15885,9 +16101,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -16197,9 +16417,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -16516,9 +16740,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -16763,9 +16991,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -17010,9 +17242,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -17255,9 +17491,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -17500,9 +17740,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -17745,9 +17989,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -17988,9 +18236,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -18233,9 +18485,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -18486,9 +18742,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -18769,9 +19029,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:39+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -19043,9 +19307,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -19326,9 +19594,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -19609,9 +19881,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -19892,9 +20168,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -20175,9 +20455,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -20457,9 +20741,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -20748,9 +21036,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -20989,9 +21281,9 @@
    "digest": "50087e1151c9d24e0359bf7a5997c1961ef73ec5843f966eadf710bd831e754d",
    "provider": "claude-code",
    "model": "claude-opus-5-5",
-   "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
-   "valid": false,
+   "run": "decisions-v1-retry",
+   "created": "2026-12-04T10:31:41+00:00",
+   "valid": true,
    "attempts": [
     {
      "run": "decisions-v1",
@@ -21001,39 +21293,51 @@
        ""
       ]
      ]
+    },
+    {
+     "run": "decisions-v1",
+     "errors": [
+      [
+       "level_conflict",
+       ""
+      ]
+     ]
+    },
+    {
+     "run": "decisions-v1-retry",
+     "errors": []
     }
    ],
    "level": "possible",
    "headline": "Süt bulaşma ihtimali var",
    "sentences": [
     {
-     "text": "Etikette \"eser miktarda süt içerebilir\" önlem beyanı var; alerjen beyanında ve içindekilerde süt geçmiyor.",
+     "text": "Etikette \"eser miktarda süt içerebilir\" önlem beyanı bulunduğu için bu üründe süt bulaşma ihtimali var.",
      "cites": [
       "F4",
-      "F3",
-      "F2"
+      "C1"
      ]
     },
     {
-     "text": "Ürünün yapıldığı tesiste süt de işleniyor; alerjen testiyle doğrulanmış hat temizliği kaydı yok ve bir hat geçişinde temizlik kaydı hiç bulunmuyor.",
+     "text": "İçindekiler listesinde ve etiket alerjen beyanında süt geçmiyor; beyan edilen alerjen yalnızca gluten.",
      "cites": [
-      "R1",
-      "F10"
+      "F2",
+      "F3"
      ]
     },
     {
-     "text": "Bu nedenle bu ürün için süt bulaşma ihtimali var.",
+     "text": "Ürünün üretildiği tesiste süt de işleniyor ve hat geçişlerinde alerjen testiyle doğrulanmış temizlik kaydı bulunmadı.",
      "cites": [
-      "F4",
       "R1"
      ]
     }
    ],
    "evidence": [
     "F4",
-    "R1",
     "C1",
-    "F10"
+    "R1",
+    "F3",
+    "F2"
    ],
    "facts": {
     "F1": "Ürün: Kumbel Acı Biberli (Acı biber çeşnili patates cipsi), parti CPS-003-A, üretim 19 Kasım 2026.",
@@ -21239,9 +21543,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -21482,9 +21790,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -21725,9 +22037,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -21968,9 +22284,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -22207,9 +22527,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -22451,9 +22775,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -22706,9 +23034,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -23088,9 +23420,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -23471,9 +23807,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -23854,9 +24194,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -24237,9 +24581,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -24619,9 +24967,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -25003,9 +25355,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -25388,9 +25744,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -25780,9 +26140,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -26142,9 +26506,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -26504,9 +26872,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -26867,9 +27239,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -27228,9 +27604,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -27588,9 +27968,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -27951,9 +28335,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -28314,9 +28702,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -28685,9 +29077,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -28927,9 +29323,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -29170,9 +29570,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -29412,9 +29816,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -29655,9 +30063,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -29897,9 +30309,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -30140,9 +30556,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -30383,9 +30803,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -30635,9 +31059,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -30859,9 +31287,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -31080,9 +31512,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -31304,9 +31740,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -31528,9 +31968,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -31752,9 +32196,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -31974,9 +32422,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -32199,9 +32651,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -32430,9 +32886,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -32699,9 +33159,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -32966,9 +33430,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -33235,9 +33703,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -33504,9 +33976,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -33773,9 +34249,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -34041,9 +34521,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -34310,9 +34794,13 @@
    "provider": "claude-code",
    "model": "claude-opus-5-5",
    "run": "decisions-v1",
-   "created": "2026-12-04T09:52:32+00:00",
+   "created": "2026-12-04T10:30:40+00:00",
    "valid": true,
    "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    },
     {
      "run": "decisions-v1",
      "errors": []
@@ -34579,6 +35067,2602 @@
     "downstream": 2,
     "lateral": 4,
     "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|gluten": {
+   "digest": "c661286a259bddf19ea148342dee2c2b635154044c97dbb634012deed0455de8",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "contains",
+   "headline": "Gluten içerir: buğday unu kullanılmış",
+   "sentences": [
+    {
+     "text": "Etiketin alerjen beyanında ürünün gluten içerdiği yazıyor.",
+     "cites": [
+      "F3",
+      "C2"
+     ]
+    },
+    {
+     "text": "İçindekiler listesinde buğday unu ilk sırada geçiyor.",
+     "cites": [
+      "F2"
+     ]
+    },
+    {
+     "text": "Graf kayıtlarına göre Tanevra Karatay Öğütme Tesisi'nde işlenen buğday unu partisi bu ürünün üretimine girdi olarak kullanılmış.",
+     "cites": [
+      "F5",
+      "F9"
+     ]
+    }
+   ],
+   "evidence": [
+    "F3",
+    "F2",
+    "F9",
+    "F5",
+    "C2"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Çölyak / gluten): Gluten içerir.",
+    "C1": "bonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir. Kayıt alanı | Değer\nParti | KRK-001-A\nÜrün | Tanelio Susamlı Çubuk (Susamlı tuzlu kraker)\nÜretim tarihi | 14 Kasım 2026\nSon tüketim tarihi | 11 Ağustos 2027\nTesis parti kodu | -01-001-261114-A\nMiktar | 3000 paket, birim başına 150 g\nHat | Velnora · Çıtır ürünler hattı 2\nVardiya / saat | 3. vardiya, 07:40–14:30\nİzlenen girdi partileri | HM-UN--01, HM-SUSAM--01, HM-AYCICE--01\nAlerjen / önlem beyanı | Gluten, susam içerir / Eser miktarda süt içerebilir Bu belge sentetik bir kayıttır. Metal dedektör ve gramaj kontrollerinin sonuçları bu kayıtta yer almamaktadır; sonuçlar kayıtlı değildir. Onaylayan: Üretim Sorumlusu",
+    "C2": "a saat 07:40'ta başlamış ve 14:30'da tamamlanmıştır. Hat hızı 41 paket/dk olarak kaydedilmiştir. Metal dedektör kontrol sayısı 12, gramaj kontrol numune sayısı 20 olarak kayda geçmiştir. Hatta görev alan operatör sayısı 7'dir. İzlenen girdiler ve etiket beyanları\nİzlenen girdiler: Buğday unu partisi HM-UN--01, Susam partisi HM-SUSAM--01, Ayçiçek yağı partisi HM-AYCICE--01. Alerjen içeren izlenen girdiler: Buğday unu, Susam. Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir.",
+    "C3": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C4": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C5": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C6": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [],
+     "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [],
+     "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "contains",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|milk": {
+   "digest": "3fa7523be16beb303473216b57168500ea587b480761ae99870a3ee18a2d0533",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "possible",
+   "headline": "Süt bulaşma ihtimali var",
+   "sentences": [
+    {
+     "text": "Etikette 'eser miktarda süt içerebilir' önlem beyanı bulunuyor, bu yüzden süt bulaşma ihtimali var.",
+     "cites": [
+      "F4",
+      "C1"
+     ]
+    },
+    {
+     "text": "İçindekiler listesinde ve alerjen beyanında süt geçmiyor.",
+     "cites": [
+      "F2",
+      "F3"
+     ]
+    },
+    {
+     "text": "Ürünün yer aldığı üretim topluluğunda süt de işleniyor ve kayıtlı 2 hat geçiş temizliğinin hiçbiri alerjen testiyle doğrulanmamış.",
+     "cites": [
+      "R1"
+     ]
+    }
+   ],
+   "evidence": [
+    "F4",
+    "R1",
+    "C1",
+    "F2"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Süt alerjisi): Süt bulaşma ihtimali var.",
+    "C1": "bonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir. Kayıt alanı | Değer\nParti | KRK-001-A\nÜrün | Tanelio Susamlı Çubuk (Susamlı tuzlu kraker)\nÜretim tarihi | 14 Kasım 2026\nSon tüketim tarihi | 11 Ağustos 2027\nTesis parti kodu | -01-001-261114-A\nMiktar | 3000 paket, birim başına 150 g\nHat | Velnora · Çıtır ürünler hattı 2\nVardiya / saat | 3. vardiya, 07:40–14:30\nİzlenen girdi partileri | HM-UN--01, HM-SUSAM--01, HM-AYCICE--01\nAlerjen / önlem beyanı | Gluten, susam içerir / Eser miktarda süt içerebilir Bu belge sentetik bir kayıttır. Metal dedektör ve gramaj kontrollerinin sonuçları bu kayıtta yer almamaktadır; sonuçlar kayıtlı değildir. Onaylayan: Üretim Sorumlusu",
+    "C2": "Üretim Kaydı – Tanelio Susamlı Çubuk / KRK-001-A Üretim bilgileri\nBelge No: VEL-UK-2026-6498. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş., Fabrikalar Caddesi No:42, Selçuklu/Konya. Tel: 0 (332) 465 31 79. Velnora · Selçuklu Atıştırmalık Tesisi'nde 14 Kasım 2026 tarihinde Velnora · Çıtır ürünler hattı 2 üzerinde Tanelio Susamlı Çubuk (Susamlı tuzlu kraker) üretilmiştir. Bitmiş parti KRK-001-A, tesis parti kodu -01-001-261114-A; miktar 3000 paket, birim başına 150 g. Son tüketim tarihi: 11 Ağustos 2027. Hat ve vardiya kayıtları\nÜretim 3. vardiyada saat 07:40'ta başlamış ve 14:30'da tamamlanmıştır. Hat hızı 41 paket/dk olarak kaydedilmiştir.",
+    "C3": "lge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir. Alan | Kayıtlı Değer\nParti | UN-01\nHammadde | Buğday unu partisi UN-01\nKaynak | Hasvera Kooperatifi · Konya buğday parseli HV-42\nİşleyen tesis | Tanevra · Karatay Öğütme Tesisi\nAraç plakası | 42 BHN 5451\nGeliş saati | 13:30\nÜrün sıcaklığı | 19 °C\nNem | %9,6\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo C-9 Bu belge sentetik kayıt olarak işaretlenmiştir. Bu belge laboratuvar analiz raporu veya uygunluk onayı yerine geçmez. Onaylayan: Hammadde kabul sorumlusu",
+    "C4": "a saat 07:40'ta başlamış ve 14:30'da tamamlanmıştır. Hat hızı 41 paket/dk olarak kaydedilmiştir. Metal dedektör kontrol sayısı 12, gramaj kontrol numune sayısı 20 olarak kayda geçmiştir. Hatta görev alan operatör sayısı 7'dir. İzlenen girdiler ve etiket beyanları\nİzlenen girdiler: Buğday unu partisi HM-UN--01, Susam partisi HM-SUSAM--01, Ayçiçek yağı partisi HM-AYCICE--01. Alerjen içeren izlenen girdiler: Buğday unu, Susam. Etiket içerik beyanı: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker. Alerjen beyanı: gluten, susam içerir. Önlem beyanı: eser miktarda süt içerebilir.",
+    "C5": "nde Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma Bilgileri\nTaşıma, Rotiva Lojistik A.Ş. tarafından 42 BCK 3076 plakalı araçla yapılmıştır. Çıkış saati 05:50, varış saati 17:30 olarak kaydedilmiştir. Yük 4 palet hâlinde taşınmıştır. Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 12–17 °C. Teslim\nÜrünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır. Parti | Ürün | Miktar | Palet sayısı | Taşıma sıcaklığı\nKRK-001-A | Tanelio Susamlı Çubuk | 600 paket | 4 | ortam sıcaklığı 12–17 °C Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir. Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır.",
+    "C6": "rak kaydedilmiştir. Ambalaj bilgisi 25 kg kraft torba, depo yeri Depo C-9 olarak belirtilmiştir. Teslim alma işlemi Hammadde kabul sorumlusu tarafından yapılmıştır. Öğütme ve Parti İlişkilendirmesi\nKabul edilen buğday, Tanevra · Karatay Öğütme Tesisi'nde UN-01 buğday unu partisiyle (Buğday unu partisi UN-01) ilişkilendirilmiştir. Bu belge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir.",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [],
+     "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [],
+     "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-UN-01",
+     "node_ids": [],
+     "title": "Tanevra · UN-01 hammadde kabul ve öğütme kaydı"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [],
+     "title": "Tanelio · Tanelio Susamlı Çubuk / KRK-001-A üretim kaydı"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [],
+     "title": "Rotiva · Tanelio Susamlı Çubuk / KRK-001-A sevk irsaliyesi"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-UN-01",
+     "node_ids": [],
+     "title": "Tanevra · UN-01 hammadde kabul ve öğütme kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "possible",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|nuts": {
+   "digest": "2732f26692f70443544b2c011feba48aeef2a5a09b23bbf8dc65722440b89762",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "no_finding",
+   "headline": "Fındık için kayıtlarda bulgu yok",
+   "sentences": [
+    {
+     "text": "Etiketin alerjen beyanında ve içindekiler listesinde fındık ya da sert kabuklu meyve geçmiyor; önlem beyanı yalnız süt için.",
+     "cites": [
+      "F3",
+      "F2",
+      "F4"
+     ]
+    },
+    {
+     "text": "Üreticinin tesisine bağlı toplulukta fındık işleyen başka ürünler kayıtlı, ancak bu ürünün hattıyla bağlantıları kayıtlarda bulunmadı.",
+     "cites": [
+      "R3",
+      "F18",
+      "R1"
+     ]
+    },
+    {
+     "text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.",
+     "cites": [
+      "F23"
+     ]
+    }
+   ],
+   "evidence": [
+    "F3",
+    "F2",
+    "F4",
+    "R1",
+    "R3",
+    "F23"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Fındık / sert kabuklu): Kayıtlarda fındık / sert kabuklu meyve bulgusu yok.",
+    "C1": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C2": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C3": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C4": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "C5": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE--01 Kayıt ve Düzenleyen Bilgileri\nBu hammadde kabul kaydı, İstasyon Caddesi No:60, Ortahisar/Trabzon adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-2722 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (462) 874 57 60. Hammadde ve Parti Bilgileri\nKabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE--01. Kayıtlı miktar: 1200 kg. Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Teslim Alma ve Kabul Kontrolleri\nParti, 14 URD 8871 plakalı araçla 25 Ekim 2026 tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+    "C6": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "no_finding",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|peanut": {
+   "digest": "a86c9ce553e6de33d614402c37437f9fc47f9201252b37baf168ed322836a31c",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "no_finding",
+   "headline": "Yer fıstığı için kayıtlarda bulgu yok",
+   "sentences": [
+    {
+     "text": "Etiketin alerjen beyanında ve içindekiler listesinde yer fıstığı geçmiyor; önlem beyanı yalnız süt için.",
+     "cites": [
+      "F3",
+      "F2",
+      "F4"
+     ]
+    },
+    {
+     "text": "Ürünün üretim topluluğunda ve unun işlendiği değirmende yer fıstığı işlendiğine dair kayıt bulunmadı.",
+     "cites": [
+      "R1",
+      "F21"
+     ]
+    },
+    {
+     "text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.",
+     "cites": [
+      "F23"
+     ]
+    }
+   ],
+   "evidence": [
+    "F3",
+    "F2",
+    "F4",
+    "R1",
+    "F21",
+    "F23"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Yer fıstığı): Kayıtlarda yer fıstığı bulgusu yok.",
+    "C1": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "C2": "lama\nHammadde 26 GR 2598 plakalı araçla tesise ulaşmış, geliş saati 11:50 olarak kaydedilmiştir. Teslim alma sırasında ürün sıcaklığı 12 °C, nem %11,8 olarak kaydedilmiştir. Parti 50 kg jüt çuval ambalajda Hammadde kabul sorumlusu tarafından teslim alınmış ve Depo B-5 alanına yerleştirilmiştir. Kalem | Kayıtlı değer\nParti numarası | HM-SUSAM--01\nHammadde | Susam\nMiktar | 1200 kg\nKabul tarihi / geliş saati | 25 Ekim 2026 / 11:50\nKaynak | Kalesu · Antalya Serik susam tarlası\nİşleyen tesis | Kalesu · Antalya Susam Kavurma Tesisi\nAraç plakası | 26 GR 2598\nÜrün sıcaklığı / nem | 12 °C / %11,8\nAmbalaj | 50 kg jüt çuval\nDepo yeri | Depo B-5",
+    "C3": "ama\nHammadde 42 UVY 1218 plakalı araçla tesise ulaşmış, geliş saati 14:30 olarak kaydedilmiştir. Teslim alma sırasında ürün sıcaklığı 15 °C, nem %9,4 olarak kaydedilmiştir. Parti 25 kg kraft torba ambalajda Hammadde kabul sorumlusu tarafından teslim alınmış ve Depo B-7 alanına yerleştirilmiştir. Kalem | Kayıtlı değer\nParti numarası | HM-UN--01\nHammadde | Buğday unu\nMiktar | 1200 kg\nKabul tarihi / geliş saati | 25 Ekim 2026 / 14:30\nKaynak | Hasvera Kooperatifi · Karaman buğday parseli HV-57\nİşleyen tesis | Tanevra · Karatay Öğütme Tesisi\nAraç plakası | 42 UVY 1218\nÜrün sıcaklığı / nem | 15 °C / %9,4\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo B-7",
+    "C4": "sırasında kaydedilen bilgiler\nHammadde 42 MR 6135 plakalı araçla saat 13:30'da tesise gelmiştir. Kabulde ürün sıcaklığı 22 °C, nem %11,4 olarak kaydedilmiştir. Ambalaj şekli 1000 kg big-bag olup parti Depo A-1 alanına yerleştirilmiştir. Teslim alan: Hammadde kabul sorumlusu. Kayıt alanı | Değer\nParti | HM-YULAF--01\nHammadde | Yulaf ezmesi\nMiktar | 1200 kg\nKabul tarihi | 28 Ekim 2026\nKaynak | Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12\nİşleyen tesis | Tanevra · Karatay Öğütme Tesisi\nAraç plakası | 42 MR 6135\nGeliş saati | 13:30\nÜrün sıcaklığı / Nem | 22 °C / %11,4\nAmbalaj / Depo yeri | 1000 kg big-bag / Depo A-1 Bu belge sentetik bir kayıttır.",
+    "C5": "lge hammadde kaynağı ve öğütme kaydıdır; laboratuvar analiz raporu veya uygunluk onayı değildir. Alan | Kayıtlı Değer\nParti | UN-01\nHammadde | Buğday unu partisi UN-01\nKaynak | Hasvera Kooperatifi · Konya buğday parseli HV-42\nİşleyen tesis | Tanevra · Karatay Öğütme Tesisi\nAraç plakası | 42 BHN 5451\nGeliş saati | 13:30\nÜrün sıcaklığı | 19 °C\nNem | %9,6\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo C-9 Bu belge sentetik kayıt olarak işaretlenmiştir. Bu belge laboratuvar analiz raporu veya uygunluk onayı yerine geçmez. Onaylayan: Hammadde kabul sorumlusu",
+    "C6": "| 26 GR 2598\nÜrün sıcaklığı / nem | 12 °C / %11,8\nAmbalaj | 50 kg jüt çuval\nDepo yeri | Depo B-5 Bu belge SENTETİK KAYIT olarak düzenlenmiştir; gerçek bir sevkiyatı temsil etmez. Kayıt, parti numarası ile ilişkilendirilerek işletmenin izlenebilirlik dosyasında saklanır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [],
+     "title": "Susam · HM-SUSAM--01 hammadde kabul kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [],
+     "title": "Buğday unu · HM-UN--01 hammadde kabul kaydı"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [],
+     "title": "Yulaf ezmesi · HM-YULAF--01 hammadde kabul kaydı"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-UN-01",
+     "node_ids": [],
+     "title": "Tanevra · UN-01 hammadde kabul ve öğütme kaydı"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [],
+     "title": "Susam · HM-SUSAM--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "no_finding",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|egg": {
+   "digest": "094e2defd137a903dd1f53c64f834c6751747b720c19bcd11c30a5e7fc56b676",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "no_finding",
+   "headline": "Yumurta için kayıtlarda bulgu yok",
+   "sentences": [
+    {
+     "text": "Etiketin alerjen beyanında ve içindekiler listesinde yumurta geçmiyor; önlem beyanı yalnız süt için.",
+     "cites": [
+      "F3",
+      "F2",
+      "F4"
+     ]
+    },
+    {
+     "text": "Ürünün üretim topluluğu ve üretildiği tesisle ilgili kayıtlarda işlenen alerjenler arasında yumurta bulunmadı.",
+     "cites": [
+      "R1",
+      "R3"
+     ]
+    },
+    {
+     "text": "Bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı, bu yüzden sonuç yalnız mevcut kayıtlara dayanıyor.",
+     "cites": [
+      "F23"
+     ]
+    }
+   ],
+   "evidence": [
+    "F3",
+    "F2",
+    "F4",
+    "R1",
+    "R3",
+    "F23"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Yumurta): Kayıtlarda yumurta bulgusu yok.",
+    "C1": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C2": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C3": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C4": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "C5": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE--01 Kayıt ve Düzenleyen Bilgileri\nBu hammadde kabul kaydı, İstasyon Caddesi No:60, Ortahisar/Trabzon adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-2722 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (462) 874 57 60. Hammadde ve Parti Bilgileri\nKabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE--01. Kayıtlı miktar: 1200 kg. Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Teslim Alma ve Kabul Kontrolleri\nParti, 14 URD 8871 plakalı araçla 25 Ekim 2026 tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+    "C6": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "no_finding",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|halal": {
+   "digest": "a43a525e784a504ef06f3095160ddc32d1895de90fb80bb8bce4b8694b0f833c",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "certified",
+   "headline": "Ürünü kapsayan geçerli helal belgesi var",
+   "sentences": [
+    {
+     "text": "Mizan Helal Belgelendirme A.Ş.'nin helal belgesi bu ürünü ve ürünün üretildiği Velnora Selçuklu Atıştırmalık Tesisi'ni kapsıyor.",
+     "cites": [
+      "F22",
+      "C1",
+      "F6"
+     ]
+    },
+    {
+     "text": "Belgenin geçerlilik bitişi 28 Şubat 2027 ve kayıtlara göre belge bugün geçerli.",
+     "cites": [
+      "F22",
+      "C2"
+     ]
+    },
+    {
+     "text": "Son denetim 15 Eylül 2026 tarihinde yapılmış ve sonucu uygun olarak kaydedilmiş.",
+     "cites": [
+      "F22",
+      "C1"
+     ]
+    }
+   ],
+   "evidence": [
+    "F22",
+    "C1",
+    "C2",
+    "F6"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "Kural motoru kararı (Helal): Helal belgesi geçerli.",
+    "C1": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C2": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "C3": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C4": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C5": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE--01 Kayıt ve Düzenleyen Bilgileri\nBu hammadde kabul kaydı, İstasyon Caddesi No:60, Ortahisar/Trabzon adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-2722 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (462) 874 57 60. Hammadde ve Parti Bilgileri\nKabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE--01. Kayıtlı miktar: 1200 kg. Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Teslim Alma ve Kabul Kontrolleri\nParti, 14 URD 8871 plakalı araçla 25 Ekim 2026 tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+    "C6": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "certified",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 4,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|diabetes": {
+   "digest": "8cbb15c34bd081c6205135955e4f8027633e29f684e5137fad8270f9c7767ba8",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "info",
+   "headline": "100 g'da 64 g karbonhidrat, 6.0 g şeker",
+   "sentences": [
+    {
+     "text": "Kayıtlara göre ürünün 100 g'ında 64 g karbonhidrat, 6.0 g şeker ve 4.0 g lif var.",
+     "cites": [
+      "F24"
+     ]
+    },
+    {
+     "text": "Porsiyon büyüklüğü 30 g olarak kayıtlı.",
+     "cites": [
+      "F24"
+     ]
+    },
+    {
+     "text": "İçindekiler listesinde buğday unu ve şeker geçiyor; bu parti için laboratuvar analiz raporu kayıtlarda bulunmadı.",
+     "cites": [
+      "F2",
+      "F23"
+     ]
+    }
+   ],
+   "evidence": [
+    "F24",
+    "F2",
+    "F23"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "100 g'da 64 g karbonhidrat, 6.0 g şeker, 4.0 g lif; porsiyon 30 g.",
+    "F25": "Kural motoru kararı (Diyabet (karbonhidrat)): Porsiyonda 19,2 g karbonhidrat.",
+    "C1": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C2": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C3": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C4": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "C5": "Hammadde Kabul Kaydı · Ayçiçek yağı · HM-AYCICE--01 Kayıt ve Düzenleyen Bilgileri\nBu hammadde kabul kaydı, İstasyon Caddesi No:60, Ortahisar/Trabzon adresindeki Meriçyağ Rafineri tarafından MER-HK-2026-2722 belge numarası ile 25 Ekim 2026 tarihinde düzenlenmiştir. İletişim: 0 (462) 874 57 60. Hammadde ve Parti Bilgileri\nKabul edilen hammadde: Ayçiçek yağı. Parti numarası: HM-AYCICE--01. Kayıtlı miktar: 1200 kg. Parti, Ergene Kooperatifi · Edirne ayçiçeği tarlası kaynağından alınmış ve Meriçyağ · Edirne Rafineri tarafından işlenmiştir. Teslim Alma ve Kabul Kontrolleri\nParti, 14 URD 8871 plakalı araçla 25 Ekim 2026 tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır.",
+    "C6": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F25": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "info",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 5,
+    "derived": 2
+   }
+  },
+  "KRK-001-A|overview": {
+   "digest": "b98c39d246f48b40dd696c56c7b1fee0724d5ff0202cda949c1bdc296602bc60",
+   "provider": "claude-code",
+   "model": "claude-opus-5-5",
+   "run": "decisions-v1",
+   "created": "2026-12-04T10:30:40+00:00",
+   "valid": true,
+   "attempts": [
+    {
+     "run": "decisions-v1",
+     "errors": []
+    }
+   ],
+   "level": "info",
+   "headline": "Gluten ve susam içerir, süt bulaşma ihtimali var",
+   "sentences": [
+    {
+     "text": "Tanelio Susamlı Çubuk 14 Kasım 2026'da Velnora Çıtır ürünler hattında üretilmiş ve etikette gluten ile susam içerdiği yazıyor.",
+     "cites": [
+      "F1",
+      "F18",
+      "F3"
+     ]
+    },
+    {
+     "text": "Etikette süt için önlem beyanı var ve üretim topluluğundaki hat temizliklerinin hiçbiri alerjen testiyle doğrulanmamış, bu yüzden süt bulaşma ihtimali var.",
+     "cites": [
+      "F4",
+      "R1"
+     ]
+    },
+    {
+     "text": "Helal belgesi 28 Şubat 2027'ye kadar geçerli, 100 g'da 64 g karbonhidrat ve 6.0 g şeker var; bu parti için laboratuvar analizi kayıtlarda bulunmadı.",
+     "cites": [
+      "F22",
+      "F24",
+      "F23"
+     ]
+    }
+   ],
+   "evidence": [
+    "F3",
+    "F4",
+    "R1",
+    "F22",
+    "F24",
+    "F23"
+   ],
+   "facts": {
+    "F1": "Ürün: Tanelio Susamlı Çubuk (Susamlı tuzlu kraker), parti KRK-001-A, üretim 14 Kasım 2026.",
+    "F2": "İçindekiler: buğday unu, bitkisel yağ (ayçiçek), susam (%6), tuz, maya, kabartıcı (sodyum bikarbonat), şeker.",
+    "F3": "Etiket alerjen beyanı: gluten, susam içerir.",
+    "F4": "Önlem beyanı: eser miktarda süt içerebilir.",
+    "F5": "Tanevra · Karatay Öğütme Tesisi → Buğday unu partisi HM-UN--01 (işleme).",
+    "F6": "Velnora · Selçuklu Atıştırmalık Tesisi → Velnora · Çıtır ürünler hattı 2 (tesis hattı).",
+    "F7": "Ayçiçek yağı partisi HM-AYCICE--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F8": "Susam partisi HM-SUSAM--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F9": "Buğday unu partisi HM-UN--01 → Tanelio · Susamlı Çubuk üretimi / A (üretim girdisi).",
+    "F10": "Hasvera Kooperatifi · Karaman buğday parseli HV-57 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F11": "Ergene Kooperatifi · Edirne ayçiçeği tarlası → Meriçyağ · Edirne Rafineri (hasat teslimi).",
+    "F12": "Kalesu · Antalya Serik susam tarlası → Kalesu · Antalya Susam Kavurma Tesisi (hasat teslimi).",
+    "F13": "Yaylaönü Kooperatifi · Erzurum yulaf tarlası Y-12 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F14": "Hasvera Kooperatifi · Konya buğday parseli HV-42 → Tanevra · Karatay Öğütme Tesisi (hasat teslimi).",
+    "F15": "Meriçyağ · Edirne Rafineri → Ayçiçek yağı partisi HM-AYCICE--01 (işleme).",
+    "F16": "Kalesu · Antalya Susam Kavurma Tesisi → Susam partisi HM-SUSAM--01 (işleme).",
+    "F17": "Tanelio · Susamlı Çubuk üretimi / A → Tanelio Susamlı Çubuk · parti A (üretim çıktısı).",
+    "F18": "Velnora · Çıtır ürünler hattı 2 → Tanelio · Susamlı Çubuk üretimi / A (hatta üretim).",
+    "F19": "Tanelio Susamlı Çubuk · parti A → Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A (sevkiyat, 17 Kasım 2026).",
+    "F20": "Rotiva · Tanelio Susamlı Çubuk sevkiyatı / A → Rafelya · Selçuklu mağazası (teslim).",
+    "F21": "Tanevra · Karatay Öğütme Tesisi tesisinde ayrıca şunlar işleniyor: Buğday unu partisi UN-01, Yulaf ezmesi.",
+    "F22": "Helal belgesi MZN-H-26-1444 (Mizan Helal Belgelendirme A.Ş.): kapsam ürün, geçerlilik bitişi 28 Şubat 2027, son denetim 15 Eylül 2026 (uygun). Bugünkü durum: helal belgesi geçerli.",
+    "F23": "Bu parti için laboratuvar analiz raporu yok.",
+    "F24": "100 g'da 64 g karbonhidrat, 6.0 g şeker, 4.0 g lif; porsiyon 30 g.",
+    "F25": "Kural motoru kararı (Genel bakış): Bu ürün hakkında kayıtlar ne diyor?.",
+    "C1": "vi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir. Üretim hattı | Ürün aileleri\nVelnora · Bisküvi hattı 1 | bisküvi\nVelnora · Çıtır ürünler hattı 2 | çıtır bisküvi, kraker Bu belge, kayıt metnindeki SENTETİK KAYIT ibaresi uyarınca kurgusal bir tesis kaydıdır. Belge tarihi kayıtlı değildir. Onaylayan: Kalite Güvence Müdürü",
+    "C2": "nde Rafelya Selçuklu mağazasına teslim edilmiştir. Taşıma Bilgileri\nTaşıma, Rotiva Lojistik A.Ş. tarafından 42 BCK 3076 plakalı araçla yapılmıştır. Çıkış saati 05:50, varış saati 17:30 olarak kaydedilmiştir. Yük 4 palet hâlinde taşınmıştır. Taşıma ortam sıcaklığı kayıtlıdır; kayıtlı değer: ortam sıcaklığı 12–17 °C. Teslim\nÜrünler teslim noktasında Mağaza mal kabul görevlisi tarafından teslim alınmıştır. Parti | Ürün | Miktar | Palet sayısı | Taşıma sıcaklığı\nKRK-001-A | Tanelio Susamlı Çubuk | 600 paket | 4 | ortam sıcaklığı 12–17 °C Bu belge sentetik kayıttır; taşıyıcının sevk kayıtlarına dayanılarak düzenlenmiştir. Taşıma sıcaklığı bilgisi taşıyıcı kaydından aynen aktarılmıştır.",
+    "C3": "Tesis ve Hat Kaydı – Velnora · Selçuklu Atıştırmalık Tesisi Kayıt ve işletme bilgileri\nBelge No: VEL-TK-2026-6140. Belge tarihi kayıtlı değildir. Düzenleyen: Velnora Atıştırmalık Gıda A.Ş. (üretici), Fabrikalar Caddesi No:42, Selçuklu/Konya, Tel: 0 (332) 465 31 79. Tesis: Velnora · Selçuklu Atıştırmalık Tesisi. Tesis rolü: üretim (manufacturing). İşletme kayıt no: 42-54951. Kapalı alan: 5500 metrekare. Çalışan sayısı: 64. Kayıtlı üretim hatları\nVelnora Selçuklu tesisinde kayıtlı üretim hatları şunlardır: Velnora · Bisküvi hattı 1 (bisküvi); Velnora · Çıtır ürünler hattı 2 (çıtır bisküvi, kraker). Hatlarda üretilen ürün aileleri aşağıdaki tabloda kayıttaki haliyle gösterilmiştir.",
+    "C4": "Helal Uygunluk Belgesi · MZN-H-26-1444 Belge ve Belgelendirme Kuruluşu Bilgileri\nMZN-H-26-1444 numaralı helal uygunluk belgesi, Mizan Helal Belgelendirme A.Ş. (sicil no: HS-4669) tarafından 1 Mart 2026 tarihinde düzenlenmiştir. Belgenin geçerlilik bitiş tarihi 28 Şubat 2027'dir. Kuruluş adresi: Fabrikalar Caddesi No:48, Merkez/Bolu. Telefon: 0 (374) 485 44 34. Belge Kapsamı\nBelge ürün kapsamında düzenlenmiştir. Belge, Tanelio Susamlı Çubuk ürününü ve Velnora · Selçuklu Atıştırmalık Tesisi tesisini kapsar. Denetim ve Kritik Kontrol Noktaları\nSon denetim 15 Eylül 2026 tarihinde yapılmıştır; denetim sonucu: uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir.",
+    "C5": "uygun. Denetim ekibi: 4 kişi; denetim süresi: 1 gün. Kritik kontrol noktaları kayıtlı değildir. Dayanak: OIC/SMIIC 1 helal gıda genel kuralları (temsilî atıf). Alan | Kayıtlı bilgi\nBelge no | MZN-H-26-1444\nBelgelendirme kuruluşu | Mizan Helal Belgelendirme A.Ş. Tesis | Velnora · Selçuklu Atıştırmalık Tesisi\nKapsam | Ürün\nKapsanan ürün | Tanelio Susamlı Çubuk\nDüzenleme tarihi | 1 Mart 2026\nGeçerlilik bitişi | 28 Şubat 2027\nSon denetim tarihi | 15 Eylül 2026\nSon denetim sonucu | uygun\nKritik kontrol noktaları | Kayıtlı değildir Bu belge sentetik (kurgusal) bir kayıttır. Belgenin dayanağı OIC/SMIIC 1 helal gıda genel kurallarıdır (temsilî atıf). Onaylayan: Belgelendirme Müdürü",
+    "C6": "tarihinde saat 10:30'da tesise ulaşmış ve Hammadde kabul sorumlusu tarafından teslim alınmıştır. Kabulde ürün sıcaklığı 16 °C, nem %12,2 olarak kaydedilmiştir. Ambalaj: 25 kg kraft torba. Parti Depo A-4 alanına yerleştirilmiştir. Kabul değerlendirme sonucu kayıtlı değildir. Kontrol kalemi | Kayıt\nParti No | HM-AYCICE--01\nHammadde | Ayçiçek yağı\nMiktar | 1200 kg\nKabul tarihi | 25 Ekim 2026\nGeliş saati | 10:30\nAraç plakası | 14 URD 8871\nÜrün sıcaklığı | 16 °C\nNem | %12,2\nAmbalaj | 25 kg kraft torba\nDepo yeri | Depo A-4 Bu kayıt sentetik (kurgusal) bir kayda dayanmaktadır. Kaynak ve işleyen tesis bilgileri parti kaydından olduğu gibi aktarılmıştır. Onaylayan: Hammadde kabul sorumlusu",
+    "R1": "2 ürün: Mivora Yulaflı, Tanelio Susamlı Çubuk. Bu toplulukta işlenen alerjenler: gluten, susam, süt. 2 üretim hattı; 2 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış. İzlenen hammaddeler: Buğday unu, Susam, Yulaf ezmesi.",
+    "R2": "3 ürün: Kumbel Klasik Tuzlu, Kumbel Peynirli Mısır, Kumbel Acı Biberli. Bu toplulukta işlenen alerjenler: gluten, süt. 2 üretim hattı; 0 hat geçiş temizliği kaydı, bunların 0 tanesi alerjen testiyle doğrulanmış; 1 geçişte temizlik kaydı yok. İzlenen hammaddeler: Ayçiçek yağı, Mısır unu, Patates. Sertifika notları: Kumbel Acı Biberli: helal belgesi yok.",
+    "R3": "3 ürün: Mivora Luniva, Mivora Kavrino, Tanelio Pofira. Bu toplulukta işlenen alerjenler: fındık, gluten, süt. İzlenen hammaddeler: Buğday unu partisi UN-01, Fındık partisi FINDIK-01, Mısır unu MISIR-01, Pirinç unu PIRINC-01, Süt tozu partisi SUT-01. 4 hammadde partisinin tarla/üretici kaynağı kayıtlı değil."
+   },
+   "fact_meta": {
+    "F1": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A"
+     ]
+    },
+    "F2": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F3": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F4": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F5": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN--01"
+     ]
+    },
+    "F6": {
+     "kind": "lineage",
+     "source_id": "EV-FAB-01",
+     "node_ids": [
+      "FAB-01",
+      "VL-HAT-02"
+     ]
+    },
+    "F7": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-AYCICE--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F8": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-SUSAM--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F9": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "HM-UN--01",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F10": {
+     "kind": "lineage",
+     "source_id": "EV-HM-UN--01",
+     "node_ids": [
+      "KAYNAK-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F11": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "KAYNAK-07",
+      "TEDARIK-05"
+     ]
+    },
+    "F12": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "KAYNAK-09",
+      "TEDARIK-08"
+     ]
+    },
+    "F13": {
+     "kind": "lineage",
+     "source_id": "EV-HM-YULAF--01",
+     "node_ids": [
+      "KAYNAK-10",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F14": {
+     "kind": "lineage",
+     "source_id": "EV-UN-01",
+     "node_ids": [
+      "TARLA-01",
+      "DEGIRMEN-01"
+     ]
+    },
+    "F15": {
+     "kind": "lineage",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [
+      "TEDARIK-05",
+      "HM-AYCICE--01"
+     ]
+    },
+    "F16": {
+     "kind": "lineage",
+     "source_id": "EV-HM-SUSAM--01",
+     "node_ids": [
+      "TEDARIK-08",
+      "HM-SUSAM--01"
+     ]
+    },
+    "F17": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "URETIM-KRK-001-A",
+      "KRK-001-A"
+     ]
+    },
+    "F18": {
+     "kind": "lineage",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": [
+      "VL-HAT-02",
+      "URETIM-KRK-001-A"
+     ]
+    },
+    "F19": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "KRK-001-A",
+      "SEVK-KRK-001-A"
+     ]
+    },
+    "F20": {
+     "kind": "lineage",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [
+      "SEVK-KRK-001-A",
+      "MARKET-01"
+     ]
+    },
+    "F21": {
+     "kind": "supplier",
+     "source_id": null,
+     "node_ids": [
+      "DEGIRMEN-01",
+      "HM-UN-LRV",
+      "HM-YULAF--01",
+      "UN-01"
+     ]
+    },
+    "F22": {
+     "kind": "certificate",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": []
+    },
+    "F23": {
+     "kind": "absence",
+     "source_id": null,
+     "node_ids": []
+    },
+    "F24": {
+     "kind": "label",
+     "source_id": "EV-KRK-001-A",
+     "node_ids": []
+    },
+    "F25": {
+     "kind": "verdict",
+     "source_id": null,
+     "node_ids": []
+    },
+    "C1": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C2": {
+     "kind": "document",
+     "source_id": "EV-SEVK-KRK-001-A",
+     "node_ids": [],
+     "title": "Rotiva · Tanelio Susamlı Çubuk / KRK-001-A sevk irsaliyesi"
+    },
+    "C3": {
+     "kind": "document",
+     "source_id": "EV-FAB-01",
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi tesis ve hat kaydı"
+    },
+    "C4": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C5": {
+     "kind": "document",
+     "source_id": "EV-HLL-KRK-001",
+     "node_ids": [],
+     "title": "Mizan Helal Belgelendirme A.Ş. · MZN-H-26-1444 helal uygunluk belgesi"
+    },
+    "C6": {
+     "kind": "document",
+     "source_id": "EV-HM-AYCICE--01",
+     "node_ids": [],
+     "title": "Ayçiçek yağı · HM-AYCICE--01 hammadde kabul kaydı"
+    },
+    "R1": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Bisküvi hattı 1"
+    },
+    "R2": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Kumbel · Niğde Cips Tesisi"
+    },
+    "R3": {
+     "kind": "community",
+     "source_id": null,
+     "node_ids": [],
+     "title": "Velnora · Selçuklu Atıştırmalık Tesisi"
+    }
+   },
+   "audit": {
+    "rule_level": "info",
+    "agree": true
+   },
+   "hops": {
+    "upstream": 14,
+    "downstream": 2,
+    "lateral": 2,
+    "label": 5,
     "derived": 2
    }
   }
