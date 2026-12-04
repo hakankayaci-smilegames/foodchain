@@ -90,7 +90,7 @@ Pi'de Qt'nin Wayland eklentisi yok; XWayland (xcb) kullanılır. `FOODCHAIN_UI_A
 ## 6. Bilinen sınırlar ve dikkat
 
 - **LLM bağlanmadı**: sağlayıcı (Claude / OpenAI) ve anahtar kullanıcıdan bekleniyor. Profil kartındaki açıklamalar şimdilik kalıp cümle ("Kayıtlardan otomatik değerlendirme" etiketiyle).
-- **Pi düşük voltaj sürüyor**: 4 Aralık'ta kullanıcı çözüldüğünü bildirdi, ancak SSH ile ölçümde (çalışma süresi 54 dk) `get_throttled=0x50005` üç kez okundu: şu an düşük voltaj ve kısma var. Resmî 5,1 V / 2,5 A adaptör ve kısa, kalın USB kablosu gerekli; çözüldü sayılması için `0x0` görülmeli.
+- **Pi düşük voltaj sürüyor**: 4 Aralık'ta kullanıcı çözüldüğünü bildirdi, ancak SSH ile ölçümde (çalışma süresi 54 dk) `get_throttled=0x50005` üç kez okundu: şu an düşük voltaj ve kısma var. Resmî 5,1 V / 2,5 A adaptör ve kısa, kalın USB kablosu gerekli; çözüldü sayılması için `0x0` görülmeli. Kullanıcı kararı (4 Aralık): eldeki en iyi adaptörle devam ediliyor; kısma nedeniyle Pi'de süreler biraz uzayabilir, ani kapanmaya karşı kioskun otomatik yeniden başlatılması (adım 5) önem kazanır.
 - **7" dokunmatik ekran** henüz takılıp denenmedi (şu an HDMI 1280×720 + fare). Tasarım 800×480 tabanlı.
 - Otomatik başlatma (açılışta kiosk) yok.
 - Eski Tkinter kiosk (`foodchain/kiosk.py`) depoda duruyor.
