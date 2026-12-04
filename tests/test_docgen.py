@@ -112,3 +112,31 @@ def test_document_jobs_round_trip(tmp_path):
     assert r["skeleton_in_user"]
     assert r["summary"]["valid"] == 1 and r["summary"]["rejected"] == ["EV-TMZ-LRV-HAT-2-01"]
     assert r["stored"] == ["EV-SEVK-CIK-001-A"] and r["kind"] == "shipment"
+
+
+PDF_SCRIPT = r"""
+import json, sys
+from pathlib import Path
+from foodchain.docgen import pdf
+out = Path(sys.argv[1])
+path = pdf.render_pdf("EV-HM-KAKAO-LRV", out / "EV-HM-KAKAO-LRV.pdf")
+pages = pdf.rasterize(path, out / "EV-HM-KAKAO-LRV", dpi=60)
+print(json.dumps({"pdf": str(path), "pages": [str(p) for p in pages]}))
+"""
+
+
+def test_pdf_has_footer_and_turkish_glyphs(tmp_path):
+    docs = tmp_path / "docs.json"
+    content = dict(DOCS["documents"]["EV-HM-KAKAO-LRV"]["content"],
+                   sections=[{"heading": "İşleme ve Kabul", "paragraphs": ["Kakao partisi işlenip kabul edildi; ağırlık ölçüldü."]}])
+    docs.write_text(json.dumps({"documents": {"EV-HM-KAKAO-LRV": {"skeleton": {}, "content": content}}}, ensure_ascii=False),
+                    encoding="utf-8")
+    env = dict(os.environ, PYTHONPATH=str(ROOT / "src"), FOODCHAIN_DATASET=str(ROOT / "data/shelf.json"),
+               FOODCHAIN_DOCUMENTS=str(docs), FOODCHAIN_DB=str(tmp_path / "shelf.sqlite3"))
+    out = subprocess.run([sys.executable, "-c", PDF_SCRIPT, str(tmp_path)], cwd=ROOT, env=env, capture_output=True, text=True)
+    assert out.returncode == 0, out.stderr[-2000:]
+    r = json.loads(out.stdout.strip().splitlines()[-1])
+    text = subprocess.run(["pdftotext", "-layout", r["pdf"], "-"], capture_output=True, text=True, check=True).stdout
+    assert "SENTETİK ÖRNEK BELGE" in text and "TÜBİTAK 2204-A" in text
+    assert "İşleme ve Kabul" in text and "ağırlık" in text
+    assert r["pages"] and all(Path(p).exists() and p.endswith(".png") for p in r["pages"])

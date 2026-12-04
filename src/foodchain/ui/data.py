@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import os
 import re
 from dataclasses import dataclass, field
 from datetime import date
+from pathlib import Path
 
 from foodchain import app as store
 from foodchain import clock
@@ -78,6 +80,11 @@ class KioskData:
         """matches_manifest | mismatch | missing (local SHA-256 manifest check; not a chain read)."""
         result = verify_document(store.connect, evidence_id)
         return "missing" if result is None else result["integrity_status"]
+
+    def document_pages(self, evidence_id: str) -> list[Path]:
+        """PNG bands of the rendered PDF (data/docs/<id>/s01.png...), or [] to show the text body."""
+        base = Path(os.environ.get("FOODCHAIN_DOCS_DIR", store.ROOT / "data" / "docs"))
+        return sorted((base / evidence_id).glob("s*.png"))
 
     def analyses(self, lot_id: str) -> dict:
         return store.lot_analyses(lot_id)

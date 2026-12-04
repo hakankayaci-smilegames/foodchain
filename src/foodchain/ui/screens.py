@@ -293,25 +293,52 @@ def node_screen(w: "KioskWindow", node_id: str) -> QWidget:
 
 
 # 5. Document (paged) ---------------------------------------------------------------------------
+class PageImage(QWidget):
+    """One rendered band of a PDF page, scaled to fit its box (aspect kept, never cropped)."""
+
+    def __init__(self, path):
+        super().__init__()
+        self.pixmap = QPixmap(str(path))
+        self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
+        self.setMinimumSize(1, 1)
+
+    def paintEvent(self, _event) -> None:  # noqa: N802
+        if self.pixmap.isNull():
+            return
+        scaled = self.pixmap.scaled(self.size(), Qt.AspectRatioMode.KeepAspectRatio,
+                                    Qt.TransformationMode.SmoothTransformation)
+        p = QPainter(self)
+        x, y = (self.width() - scaled.width()) // 2, (self.height() - scaled.height()) // 2
+        p.drawPixmap(x, y, scaled)
+        p.setPen(QPen(QColor(t.LINE), 1))
+        p.drawRect(x, y, scaled.width() - 1, scaled.height() - 1)
+        p.end()
+
+
 def document_screen(w: "KioskWindow", evidence_id: str, page_index: int = 0) -> QWidget:
     th = w.th
     doc = w.data.evidence(evidence_id) or {"title": evidence_id, "body": "Belge bulunamadı."}
     root, body = page(th, top_bar(th, back_button(th, "← Geri", w.back), "Kaynak belge"))
-    pages = paginate(doc.get("body", ""), 640)
+    bands = w.data.document_pages(evidence_id)
+    pages = bands or paginate(doc.get("body", ""), 640)
     page_index = max(0, min(page_index, len(pages) - 1))
-    box_w, box = card(th, padding=20, spacing=10)
+    box_w, box = card(th, padding=12 if bands else 20, spacing=8 if bands else 10)
     head = QHBoxLayout()
-    head.addWidget(label(th, doc.get("title", evidence_id), th.title, bold=True), 1)
+    head.addWidget(label(th, doc.get("title", evidence_id), th.body if bands else th.title, bold=True), 1)
     status = w.data.integrity(evidence_id)
     tone = ("SHA-256 özeti eşleşiyor", "ok") if status == "matches_manifest" else ("Özet eşleşmiyor", "alert")
     head.addWidget(chip(th, tone[0], *TONE[tone[1]], size=th.caption), 0, Qt.AlignmentFlag.AlignTop)
     box.addLayout(head)
-    text = label(th, pages[page_index], th.px(18))
-    text.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
-    box.addWidget(text, 1)
+    if bands:
+        box.addWidget(PageImage(pages[page_index]), 1)
+    else:
+        text = label(th, pages[page_index], th.px(18))
+        text.setAlignment(Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignTop)
+        box.addWidget(text, 1)
     box.addWidget(label(th, "Sentetik belge. Gerçek bir kuruluşa ait değildir.", th.caption, color=t.MUTED))
     body.addWidget(box_w, 1)
-    body.addWidget(pager(th, len(pages), page_index, lambda i: w.show_document(evidence_id, i, push=False)))
+    body.addWidget(pager(th, len(pages), page_index, lambda i: w.show_document(evidence_id, i, push=False),
+                         noun="bölüm" if bands else "sayfa"))
     return root
 
 

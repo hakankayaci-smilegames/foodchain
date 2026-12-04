@@ -98,3 +98,47 @@ def test_tapping_every_button_and_graph_box_raises_nothing(qapp):
     finally:
         window.close()
     assert errors == [], "\n\n".join(errors)
+
+
+def _document_window(qapp):
+    from foodchain.ui.main import KioskWindow
+
+    window = KioskWindow(800, 480)
+    window.resize(800, 480)
+    window.show()
+    window.open_code("FC-BIS-001-A")
+    return window, window.passport["evidence"][0]["id"]
+
+
+def test_document_screen_shows_rendered_page_bands(qapp, tmp_path, monkeypatch):
+    from PyQt6.QtGui import QColor, QImage
+
+    from foodchain.ui.screens import PageImage
+
+    window, evidence = _document_window(qapp)
+    (tmp_path / evidence).mkdir()
+    for n in (1, 2):
+        image = QImage(900, 470, QImage.Format.Format_RGB32)
+        image.fill(QColor("white"))
+        image.save(str(tmp_path / evidence / f"s0{n}.png"))
+    monkeypatch.setenv("FOODCHAIN_DOCS_DIR", str(tmp_path))
+    try:
+        window.show_document(evidence)
+        qapp.processEvents()
+        views = window.stack.currentWidget().findChildren(PageImage)
+        assert len(views) == 1 and not views[0].pixmap.isNull()
+    finally:
+        window.close()
+
+
+def test_document_screen_falls_back_to_text_without_pages(qapp, tmp_path, monkeypatch):
+    from foodchain.ui.screens import PageImage
+
+    window, evidence = _document_window(qapp)
+    monkeypatch.setenv("FOODCHAIN_DOCS_DIR", str(tmp_path))
+    try:
+        window.show_document(evidence)
+        qapp.processEvents()
+        assert window.stack.currentWidget().findChildren(PageImage) == []
+    finally:
+        window.close()
