@@ -278,10 +278,9 @@ def test_nano_serial_protocol_over_a_pty(qapp):
     Nano(None).send(b"R")  # no hardware: silently does nothing
 
 
-def test_spoken_summary_reads_name_allergens_and_date(passport):
+def test_spoken_summary_is_name_and_dangers_only(passport):
     from foodchain import analysis
     from foodchain.ui.hardware import summary_text
 
-    lot = next(n for n in passport["history"] if n["id"] == passport["lot_id"])
-    text = summary_text(passport["product"], lot, analysis.allergen_overview(passport["lot_id"]), str.capitalize)
-    assert text.startswith(passport["product"]["name"]) and "İçerir: Gluten" in text and "Son tüketim tarihi" in text
+    text = summary_text(passport["product"], analysis.allergen_overview(passport["lot_id"]), str.capitalize)
+    assert text.startswith(passport["product"]["name"]) and "İçerir: Gluten" in text and "tarih" not in text

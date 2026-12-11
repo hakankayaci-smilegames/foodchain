@@ -295,8 +295,7 @@ class KioskWindow(QMainWindow):
             if not isinstance(self.stack.currentWidget(), screens.ScanScreen):
                 self.show_scan()
             return self.speaker.say(hardware.IDLE_TEXT)
-        lot = next(n for n in self.passport["history"] if n["id"] == self.passport["lot_id"])
-        self.speaker.say(hardware.summary_text(self.passport["product"], lot, self.overview(), verdicts._name))
+        self.speaker.say(hardware.summary_text(self.passport["product"], self.overview(), verdicts._name))
         if self.idle_timer.isActive():  # listening counts as activity
             self.idle_timer.start(self.idle_timer.interval())
 

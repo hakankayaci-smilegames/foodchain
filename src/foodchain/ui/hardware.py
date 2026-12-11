@@ -98,18 +98,14 @@ class Speaker:
             self._proc.terminate()
 
 
-def summary_text(product: dict, lot: dict, overview: dict[str, list[str]], names) -> str:
-    """What the button reads aloud on a product page: name, allergen banner, best-before date."""
-    from foodchain.ui.data import tr_date
-
+def summary_text(product: dict, overview: dict[str, list[str]], names) -> str:
+    """What the button reads aloud on a product page: a short summary, name and possible dangers."""
     parts = [product.get("name", "Ürün") + "."]
     for level, title in (("contains", "İçerir"), ("possible", "Bulaşma ihtimali"), ("unverified", "Doğrulanamadı")):
         if overview.get(level):
             parts.append(f"{title}: {', '.join(names(a) for a in overview[level])}.")
     if not any(overview.get(k) for k in ("contains", "possible", "unverified")):
-        parts.append("Kayıtlarda alerjen bulgusu yok; bu, içermediğinin kanıtı değildir.")
-    if lot.get("best_before_date"):
-        parts.append(f"Son tüketim tarihi {tr_date(lot['best_before_date'])}.")
+        parts.append("Kayıtlarda alerjen bulgusu yok.")
     return " ".join(parts)
 
 
