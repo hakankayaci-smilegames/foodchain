@@ -3,7 +3,7 @@
 ## 2026-12-11 — Arduino Nano: tarayıcı LED'i, buzzer, sesli anlatım butonu (D29)
 
 - `arduino/scanner/scanner.ino` (Nano: LED D3, aktif buzzer D9, buton D10) ve `arduino/README.md` (devre, protokol `R`/`S`/`E` → Nano, `BTN` → Pi). Nano bu bilgisayarda yüklendi; LED, buzzer ve buton (`BTN`) gerçek kartta denendi.
-- `foodchain.ui.hardware`: Nano seri bağlantısı (pyserial'siz, termios + QSocketNotifier) ve `espeak-ng` ile Türkçe ürün özeti. Kiosk okuma/bekleme ekranında `R`, QR okununca `S`, geçersiz kodda `E` gönderir; butona basınca ürün özeti okunur, ürün yoksa kamera açılır. Nano veya espeak-ng yoksa kiosk eskisi gibi çalışır. pty ile birim testi var; **kiosk + Nano birlikte ve Pi'de denenmedi**.
+- `foodchain.ui.hardware`: Nano seri bağlantısı (pyserial'siz, termios + QSocketNotifier) ve `espeak-ng` ile Türkçe ürün özeti. Kiosk okuma/bekleme ekranında `R`, QR okununca `S`, geçersiz kodda `E` gönderir; butona basınca ürün özeti okunur, ürün yoksa kamera açılır. Nano veya espeak-ng yoksa kiosk eskisi gibi çalışır. pty ile birim testi var. 11 Aralık: Pi 3B'de kiosk + Nano denendi; QR okutunca LED/bi-bip çalıştı, sonradan takılan Nano'ya da bağlanıyor. Sesli okuma hoparlörsüz, **duyularak doğrulanmadı**.
 
 ## 2026-12-04 — Belge okuyucu (D28)
 
