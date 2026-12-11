@@ -85,6 +85,7 @@ Depo özel olduğu için `git clone` GitHub kullanıcı adı ve şifre yerine **
 - Kapat (yeniden açılmaz): `~/Desktop/foodchain/pi/stop.sh` — uzaktan: `ssh li@<pi-ip> '~/Desktop/foodchain/pi/stop.sh'`
 - Otomatik başlatmasız kurulum: `bash pi/install.sh --no-autostart`; kaldırma: `bash pi/install.sh --remove`
 - Kayıt dosyası: `~/.cache/foodchain-kiosk.log`. Açılışta kiosk çökerse 3 sn sonra kendiliğinden yeniden açılır.
+- **Arduino Nano (LED, buzzer, sesli anlatım butonu):** Nano'yu Pi'ye USB ile takın; kiosk ilk `/dev/ttyUSB*`/`ttyACM*` aygıtını kendiliğinden bulur (`FOODCHAIN_NANO=/dev/ttyUSB1` ile seçilir, `FOODCHAIN_NANO=` ile kapatılır). Okuma ekranında LED yanar, QR okununca yanıp söner + bi-bip, rapor ekranında söner. Butona basınca ürün özeti `espeak-ng` ile Türkçe okunur; ürün okutulmadıysa kamera açılır ve nasıl okutulacağı söylenir. Kurulum betiği `espeak-ng` kurar ve kullanıcıyı `dialout` grubuna ekler (oturumu kapatıp açın). Ses için Pi'nin 3,5 mm çıkışına hoparlör takın. Devre ve Nano kodu: [arduino/README.md](arduino/README.md).
 
 ### Raspberry Pi (3 Aralık 2026'da Pi 3B üzerinde denendi)
 

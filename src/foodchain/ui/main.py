@@ -14,7 +14,7 @@ from PyQt6.QtWidgets import QApplication, QLabel, QMainWindow, QStackedWidget, Q
 
 from foodchain.qr import QRWorker
 from foodchain import analysis
-from foodchain.ui import screens, verdicts
+from foodchain.ui import hardware, screens, verdicts
 from foodchain.ui.camera import CameraSource
 from foodchain.ui.data import Answer, KioskData
 from foodchain.ui.layout import TYPE_TITLES, split_label
@@ -36,6 +36,11 @@ class KioskWindow(QMainWindow):
         self.data = data or KioskData()
         self.camera = CameraSource(camera_index)
         self.qr = QRWorker()
+        # No serial hardware in headless renders/tests, even if a Nano is plugged into this machine.
+        offscreen = QApplication.platformName() == "offscreen"
+        self.nano = hardware.Nano(None if offscreen else hardware.find_port())
+        self.nano.button.connect(self.read_aloud)
+        self.speaker = hardware.Speaker()
         self.passport: dict | None = None
         self._answers: dict[str, Answer] = {}
         self.selected_profile: str | None = None  # profile whose evidence the star graph lights up
@@ -116,6 +121,7 @@ class KioskWindow(QMainWindow):
         self.selected_profile = None
         self._answers.clear()
         self._cache.clear()
+        self.nano.send(b"R")
         self._show(screens.idle_screen(self), self.show_idle, push=False, idle_ms=None, depth=DEPTH["IdleScreen"])
 
     def show_scan(self) -> None:
@@ -123,6 +129,7 @@ class KioskWindow(QMainWindow):
         scan = screens.ScanScreen(self)
         self._show(scan, self.show_scan, push=False, idle_ms=SCAN_IDLE_MS, depth=DEPTH["ScanScreen"])
         scan.start()
+        self.nano.send(b"R")
 
     def open_code(self, code: str) -> None:
         try:
@@ -131,7 +138,9 @@ class KioskWindow(QMainWindow):
             current = self.stack.currentWidget()
             if isinstance(current, screens.ScanScreen):
                 current.status.setText(str(exc))
+            self.nano.send(b"E")
             return
+        self.nano.send(b"S")
         self._answers.clear()
         self._cache.clear()
         self.selected_profile = None
@@ -279,10 +288,24 @@ class KioskWindow(QMainWindow):
         self._current = None
         self._show(screens.certificate_screen(self), self.show_certificate, push=False)
 
+    # accessibility button ------------------------------------------------------------------
+    def read_aloud(self) -> None:
+        """Nano button: read the scanned product aloud; before a scan, open the camera and say how."""
+        if self.passport is None:
+            if not isinstance(self.stack.currentWidget(), screens.ScanScreen):
+                self.show_scan()
+            return self.speaker.say(hardware.IDLE_TEXT)
+        lot = next(n for n in self.passport["history"] if n["id"] == self.passport["lot_id"])
+        self.speaker.say(hardware.summary_text(self.passport["product"], lot, self.overview(), verdicts._name))
+        if self.idle_timer.isActive():  # listening counts as activity
+            self.idle_timer.start(self.idle_timer.interval())
+
     # lifecycle ------------------------------------------------------------------------------
     def closeEvent(self, event) -> None:  # noqa: N802
         self.camera.stop()
         self.qr.stop()
+        self.speaker.stop()
+        self.nano.close()
         super().closeEvent(event)
 
 

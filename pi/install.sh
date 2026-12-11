@@ -18,7 +18,9 @@ fi
 echo "1/4 Paketler kuruluyor (sudo şifresi istenebilir)..."
 sudo apt update
 sudo apt install -y python3-opencv python3-networkx python3-fastapi python3-pydantic python3-qrcode \
-    python3-pyzbar python3-pyqt6 python3-httpx python3-pytest fonts-inter
+    python3-pyzbar python3-pyqt6 python3-httpx python3-pytest fonts-inter espeak-ng
+# Arduino Nano (LED/buzzer/button) is a USB serial device: the user needs the dialout group (active after re-login)
+sudo usermod -aG dialout "$USER"
 
 echo "2/4 Betikler çalıştırılabilir yapılıyor..."
 chmod +x "$DIR/pi/kiosk.sh" "$DIR/pi/stop.sh"
