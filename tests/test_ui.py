@@ -277,6 +277,14 @@ def test_nano_serial_protocol_over_a_pty(qapp):
     os.close(slave)
     Nano(None).send(b"R")  # no hardware: silently does nothing
 
+    master, slave = pty.openpty()  # plugged in after start: the next send connects
+    late = Nano(None, find=lambda: os.ttyname(slave))
+    late.send(b"R")
+    assert os.read(master, 8) == b"R"
+    late.close()
+    os.close(master)
+    os.close(slave)
+
 
 def test_spoken_summary_is_name_and_dangers_only(passport):
     from foodchain import analysis

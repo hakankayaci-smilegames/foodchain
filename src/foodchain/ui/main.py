@@ -38,7 +38,8 @@ class KioskWindow(QMainWindow):
         self.qr = QRWorker()
         # No serial hardware in headless renders/tests, even if a Nano is plugged into this machine.
         offscreen = QApplication.platformName() == "offscreen"
-        self.nano = hardware.Nano(None if offscreen else hardware.find_port())
+        self.nano = hardware.Nano(None if offscreen else hardware.find_port(),
+                                 None if offscreen else hardware.find_port)
         self.nano.button.connect(self.read_aloud)
         self.speaker = hardware.Speaker()
         self.passport: dict | None = None

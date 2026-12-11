@@ -27,10 +27,17 @@ def find_port() -> str | None:
 class Nano(QObject):
     button = pyqtSignal()
 
-    def __init__(self, port: str | None):
+    def __init__(self, port: str | None, find=None):
+        """`find` re-looks for the port on each send while disconnected, so a Nano plugged in
+        (or re-plugged) after the kiosk started is picked up. Opening resets the Nano (~2 s boot)."""
         super().__init__()
         self.fd: int | None = None
         self._buf = b""
+        self._find = find
+        self._reported: set[str] = set()
+        self._open(port)
+
+    def _open(self, port: str | None) -> None:
         if not port:
             return
         try:
@@ -41,13 +48,18 @@ class Nano(QObject):
             attrs[4] = attrs[5] = termios.B9600
             termios.tcsetattr(fd, termios.TCSANOW, attrs)
         except OSError as exc:  # missing device or no dialout permission: run without hardware
-            print(f"Nano açılamadı ({port}): {exc}", file=sys.stderr)
+            if port not in self._reported:  # once per port, not on every send
+                self._reported.add(port)
+                print(f"Nano açılamadı ({port}): {exc}", file=sys.stderr)
             return
+        print(f"Nano bağlandı: {port}", file=sys.stderr)
         self.fd = fd
         self._notifier = QSocketNotifier(fd, QSocketNotifier.Type.Read, self)
         self._notifier.activated.connect(self._read)
 
     def send(self, cmd: bytes) -> None:
+        if self.fd is None and self._find:
+            self._open(self._find())
         if self.fd is None:
             return
         try:
